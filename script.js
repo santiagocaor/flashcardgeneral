@@ -8,6 +8,7 @@ let allFlashcards = [];
 let currentFlashcardIndex = 0;
 let filteredFlashcards = [];
 let currentFilter = 'all';
+let currentCategory = 'all';
 let learnedTerms = JSON.parse(localStorage.getItem('learnedTerms')) || [];
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -55,6 +56,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 a["Término en francés"].localeCompare(b["Término en francés"])
             );
             
+            populateCategorySelect();
             applyFilter();
             lucide.createIcons(); // Inicializar iconos Lucide
         } catch (error) {
@@ -67,25 +69,58 @@ document.addEventListener('DOMContentLoaded', () => {
     lucide.createIcons(); // Carga iconos estáticos del index
 });
 
+function populateCategorySelect() {
+    const select = document.getElementById('categorySelect');
+    if (!select) return;
+
+    const catCounts = {};
+    allFlashcards.forEach(card => {
+        const cat = card["categoría"] || 'General';
+        catCounts[cat] = (catCounts[cat] || 0) + 1;
+    });
+
+    const sortedCats = Object.keys(catCounts).sort((a, b) => a.localeCompare(b, 'es'));
+
+    let html = `<option value="all">Todos los temas (${allFlashcards.length})</option>`;
+    sortedCats.forEach(cat => {
+        html += `<option value="${cat}">${cat} (${catCounts[cat]})</option>`;
+    });
+
+    select.innerHTML = html;
+    select.value = currentCategory;
+}
+
+function onCategoryChange(cat) {
+    currentCategory = cat;
+    applyFilter();
+    document.querySelector('.header')?.classList.remove('focus-mode');
+}
+
 function applyFilter() {
-    const query = (document.getElementById('searchInput')?.value || '').toLowerCase();
+    const query = (document.getElementById('searchInput')?.value || '').toLowerCase().trim();
     
     filteredFlashcards = allFlashcards.filter(card => {
         const termFr = (card["Término en francés"] || '').toLowerCase();
         
         // Buscar en el término principal y en todas las definiciones
         const definitionsMatch = card.definiciones ? card.definiciones.some(d => 
-            (d["Término en español"] || '').toLowerCase().includes(query)
+            (d["Término en español"] || '').toLowerCase().includes(query) ||
+            (d["Ejemplo en francés"] || '').toLowerCase().includes(query) ||
+            (d["Ejemplo en español"] || '').toLowerCase().includes(query)
         ) : false;
 
-        const matchesSearch = termFr.includes(query) || definitionsMatch;
-        
+        const matchesSearch = !query || termFr.includes(query) || definitionsMatch;
+        const matchesCategory = (currentCategory === 'all') || (card["categoría"] === currentCategory);
+
+        const isLearned = learnedTerms.includes(card["Término en francés"]);
+        let matchesStatus = true;
         if (currentFilter === 'pending') {
-            return matchesSearch && !learnedTerms.includes(card["Término en francés"]);
+            matchesStatus = !isLearned;
         } else if (currentFilter === 'learned') {
-            return matchesSearch && learnedTerms.includes(card["Término en francés"]);
+            matchesStatus = isLearned;
         }
-        return matchesSearch;
+
+        return matchesSearch && matchesCategory && matchesStatus;
     });
 
     currentFlashcardIndex = 0;
@@ -131,22 +166,25 @@ function showCard() {
     back.style.display = 'flex';
     const card = filteredFlashcards[currentFlashcardIndex];
     const isLearned = learnedTerms.includes(card["Término en francés"]);
+    const cardCat = card["categoría"] || 'General';
 
     // CARA FRONTAL
     front.innerHTML = `
+        <span class="card-category-badge"><i data-lucide="bookmark" style="width:12px;height:12px;"></i>${cardCat}</span>
         <button class="learned-toggle ${isLearned ? 'is-learned' : ''}" 
                 onclick="event.stopPropagation(); toggleLearned('${card["Término en francés"].replace(/'/g, "\\'")}')" title="¿Aprendida?">
             <i data-lucide="${isLearned ? 'check-circle' : 'circle'}"></i>
         </button>
         <h1 class="word-fr speakable" onclick="event.stopPropagation(); speak('${card["Término en francés"].replace(/'/g, "\\'")}')">${card["Término en francés"]}</h1>
     `;
-    lucide.createIcons();
 
     // CARA POSTERIOR (Múltiples definiciones)
     let verbHtml = card.verbo_infinitivo ? ` <span class="word-infinitive-inline">(${card.verbo_infinitivo})</span>` : '';
-    let contentHtml = `<div class="word-fr-small" style="display:flex; justify-content:center; align-items:center; gap:8px;">
-        ${card["Término en francés"]}${verbHtml}
-    </div>`;
+    let contentHtml = `
+        <span class="card-category-badge subtle"><i data-lucide="bookmark" style="width:11px;height:11px;"></i>${cardCat}</span>
+        <div class="word-fr-small" style="display:flex; justify-content:center; align-items:center; gap:8px;">
+            ${card["Término en francés"]}${verbHtml}
+        </div>`;
 
     if (card.definiciones && card.definiciones.length > 0) {
         contentHtml += card.definiciones.map(def => `
@@ -175,6 +213,7 @@ function showCard() {
     }
 
     back.innerHTML = `<div class="card-content" style="width:100%">${contentHtml}</div>`;
+    lucide.createIcons(); // Inicializar iconos en front y back
 
     // Animación de entrada suave
     cardElement.style.animation = 'none';
@@ -271,7 +310,8 @@ function renderStats() {
     const statsView = document.getElementById('statsView');
 
     let categoriesHtml = '';
-    for (const [name, data] of Object.entries(categories)) {
+    const sortedCategories = Object.entries(categories).sort((a, b) => b[1].total - a[1].total);
+    for (const [name, data] of sortedCategories) {
         const catPerc = Math.round((data.learned / data.total) * 100);
         categoriesHtml += `
             <div class="cat-item">

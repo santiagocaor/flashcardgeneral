@@ -56,6 +56,17 @@
       <i data-lucide="search" class="search-icon"></i>
     </div>
 
+    <!-- Selector de Tema / Categoría -->
+    <div class="category-filter-container">
+      <div class="category-select-wrapper">
+        <i data-lucide="bookmark" class="category-select-icon"></i>
+        <select id="categorySelect" class="category-select" onchange="onCategoryChange(this.value)" aria-label="Filtrar por tema">
+          <option value="all">Todos los temas</option>
+        </select>
+        <i data-lucide="chevron-down" class="category-select-chevron"></i>
+      </div>
+    </div>
+
     <div class="flashcard-wrapper" id="flashcardWrapper">
       <div class="flashcard" id="flashcard" onclick="flipCard()">
         <div class="flashcard-front" id="flashcardFront">

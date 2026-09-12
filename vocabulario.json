@@ -2,1580 +2,1781 @@
     {
         "Término en francés": "À ce sujet",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Estándar",
         "definiciones": [
             {
                 "Término en español": "Sobre este tema",
-                "Ejemplo en francés": "Le conseil d'administration a voté à ce sujet hier.",
-                "Ejemplo en español": "La junta directiva votó sobre este tema ayer."
+                "Ejemplo en francés": "Il a donné son avis à ce sujet lors de la réunion.",
+                "Ejemplo en español": "Dio su opinión sobre este tema durante la reunión."
             },
             {
                 "Término en español": "Al respecto",
-                "Ejemplo en francés": "Je n'ai pas encore reçu de commentaires à ce sujet.",
-                "Ejemplo en español": "Aún no he recibido comentarios al respecto."
+                "Ejemplo en francés": "Je n'ai rien à ajouter à ce sujet.",
+                "Ejemplo en español": "No tengo nada que añadir al respecto."
             }
         ]
     },
     {
         "Término en francés": "À chaque fois que",
         "categoría": "Tiempo y Frecuencia",
+        "Registro": "Estándar",
         "definiciones": [
             {
                 "Término en español": "Cada vez que",
-                "Ejemplo en francés": "À chaque fois que je regarde ce film, je pleure.",
-                "Ejemplo en español": "Cada vez que veo esta película, lloro."
+                "Ejemplo en francés": "À chaque fois que je voyage, j'apprends de nouvelles choses.",
+                "Ejemplo en español": "Cada vez que viajo, aprendo cosas nuevas."
             }
         ]
     },
     {
         "Término en francés": "À l'occasion de",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Formal",
         "definiciones": [
             {
-                "Término en español": "Con motivo de / Con ocasión de",
-                "Ejemplo en francés": "Nous organisons une fête à l'occasion de son anniversaire.",
-                "Ejemplo en español": "Estamos organizando una fiesta con motivo de su cumpleaños."
+                "Término en español": "Con motivo de",
+                "Ejemplo en francés": "Une réception sera organisée à l'occasion de son départ.",
+                "Ejemplo en español": "Se organizará una recepción con motivo de su partida."
+            },
+            {
+                "Término en español": "En ocasión de",
+                "Ejemplo en francés": "Nous nous sommes rencontrés à l'occasion d'une conférence.",
+                "Ejemplo en español": "Nos conocimos en ocasión de una conferencia."
             }
         ]
     },
     {
         "Término en francés": "À tout moment",
         "categoría": "Tiempo y Frecuencia",
+        "Registro": "Estándar",
         "definiciones": [
             {
                 "Término en español": "En cualquier momento",
-                "Ejemplo en francés": "Vous pouvez me contacter à tout moment si vous avez une question.",
-                "Ejemplo en español": "Puedes contactarme en cualquier momento si tienes una pregunta."
-            },
-            {
-                "Término en español": "Todo el tiempo (menos común)",
-                "Ejemplo en francés": "Elle est à tout moment en train de réviser pour ses examens.",
-                "Ejemplo en español": "Ella está todo el tiempo repasando para sus exámenes."
+                "Ejemplo en francés": "Vous pouvez me contacter à tout moment.",
+                "Ejemplo en español": "Puedes contactarme en cualquier momento."
             }
         ]
     },
     {
         "Término en francés": "Abaisser",
         "categoría": "Acciones y Movimiento",
-        "verbo_infinitivo": "Abaisser",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Bajar / Reducir",
-                "Ejemplo en francés": "Le médecin lui a conseillé d'abaisser sa consommation de sel.",
-                "Ejemplo en español": "El médico le recomendó reducir su consumo de sal."
+                "Término en español": "Bajar / Disminuir",
+                "Ejemplo en francés": "Il faut abaisser le niveau sonore.",
+                "Ejemplo en español": "Hay que bajar el nivel de sonido."
             },
             {
-                "Término en español": "Bajar (posición física)",
-                "Ejemplo en francés": "Il faut abaisser le levier pour ouvrir la porte.",
-                "Ejemplo en español": "Hay que bajar la palanca para abrir la puerta."
+                "Término en español": "Rebajar / Humillar",
+                "Ejemplo en francés": "Il ne faut jamais abaisser les autres pour réussir.",
+                "Ejemplo en español": "Nunca hay que rebajar a los demás para tener éxito."
             }
         ]
     },
     {
         "Término en francés": "Abîmer",
+        "categoría": "Acciones y Movimiento",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Estropear / Dañar",
-                "Ejemplo en francés": "Fais attention à ne pas abîmer mes chaussures neuves.",
-                "Ejemplo en español": "Ten cuidado de no estropear mis zapatos nuevos."
+                "Término en español": "Dañar / Echar a perder",
+                "Ejemplo en francés": "La pluie a abîmé mes chaussures.",
+                "Ejemplo en español": "La lluvia dañó mis zapatos."
             }
-        ],
-        "categoría": "Acciones y Movimiento"
+        ]
     },
     {
         "Término en francés": "Aborde",
         "categoría": "Conectores y Expresiones",
-        "verbo_infinitivo": "Aborder",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Abordar / Tratar",
-                "Ejemplo en francés": "Le professeur aborde un sujet complexe aujourd'hui.",
-                "Ejemplo en español": "Le profesor aborda un tema complejo hoy."
+                "Término en español": "Aborda / Trata (un tema)",
+                "Ejemplo en francés": "Ce chapitre aborde les règles principales.",
+                "Ejemplo en español": "Este capítulo aborda las reglas principales."
             },
             {
-                "Término en español": "Acercarse",
-                "Ejemplo en francés": "Il m'aborde toujours avec le sourire.",
-                "Ejemplo en español": "Él siempre se me acerca con una sonrisa."
+                "Término en español": "Se acerca a / Aborda (a alguien)",
+                "Ejemplo en francés": "Il aborde les clients avec un grand sourire.",
+                "Ejemplo en español": "Se acerca a los clientes con una gran sonrisa."
             }
         ]
     },
     {
         "Término en francés": "Accueillir",
         "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Acoger / Recibir",
-                "Ejemplo en francés": "Elle va accueillir les nouveaux étudiants à l'aéroport.",
-                "Ejemplo en español": "Ella va a recibir a los nuevos estudiantes en el aeropuerto."
+                "Término en español": "Recibir / Acoger",
+                "Ejemplo en francés": "L'hôtel peut accueillir jusqu'à cent personnes.",
+                "Ejemplo en español": "El hotel puede recibir hasta cien personas."
             },
             {
                 "Término en español": "Dar la bienvenida",
-                "Ejemplo en francés": "L'hôtel est prêt à accueillir ses premiers clients.",
-                "Ejemplo en español": "El hotel está listo para dar la bienvenida a sus primeros clientes."
+                "Ejemplo en francés": "Elle est venue m'accueillir à l'aéroport.",
+                "Ejemplo en español": "Ella vino a darme la bienvenida al aeropuerto."
             }
         ]
     },
     {
         "Término en francés": "Affections",
         "categoría": "Salud, Bienestar y Emociones",
+        "Registro": "Formal",
         "definiciones": [
             {
                 "Término en español": "Afecciones / Enfermedades",
-                "Ejemplo en francés": "Le médecin traite diverses affections respiratoires.",
-                "Ejemplo en español": "El médico trata diversas afecciones respiratorias."
+                "Ejemplo en francés": "Ce médicament traite diverses affections respiratoires.",
+                "Ejemplo en español": "Este medicamento trata diversas afecciones respiratorias."
             },
             {
-                "Término en español": "Afectos / Cariño",
-                "Ejemplo en francés": "Il garde de grandes affections pour sa ville natale.",
-                "Ejemplo en español": "Él guarda grandes afectos por su ciudad natal."
+                "Término en español": "Afectos / Cariños",
+                "Ejemplo en francés": "Il a toujours montré de profondes affections pour sa région.",
+                "Ejemplo en español": "Siempre mostró profundos afectos por su región."
             }
         ]
     },
     {
         "Término en francés": "Afficher",
         "categoría": "Vida Cotidiana y Hogar",
-        "verbo_infinitivo": "Afficher",
+        "Registro": "Estándar",
         "definiciones": [
             {
                 "Término en español": "Mostrar / Exhibir",
-                "Ejemplo en francés": "L'ordinateur met du temps à afficher les résultats de la recherche.",
-                "Ejemplo en español": "El ordenador tarda en mostrar los resultados de la búsqueda."
+                "Ejemplo en francés": "L'écran va afficher les résultats dans quelques secondes.",
+                "Ejemplo en español": "La pantalla mostrará los resultados en unos segundos."
+            },
+            {
+                "Término en español": "Pegar / Publicar (cartel o aviso)",
+                "Ejemplo en francés": "Ils ont affiché une annonce sur la porte.",
+                "Ejemplo en español": "Pegaron un aviso en la puerta."
             }
         ]
     },
     {
         "Término en francés": "Aiguille",
         "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Aguja (f.)",
-                "Ejemplo en francés": "J'ai besoin d'un fil et d'une aiguille pour recoudre ce bouton.",
-                "Ejemplo en español": "Necesito hilo y una aguja para volver a coser este botón."
+                "Término en español": "Aguja (de coser o médica)",
+                "Ejemplo en francés": "L'infirmière utilise une aiguille stérile.",
+                "Ejemplo en español": "La enfermera utiliza una aguja estéril."
+            },
+            {
+                "Término en español": "Manecilla (del reloj)",
+                "Ejemplo en francés": "La grande aiguille indique les minutes.",
+                "Ejemplo en español": "La manecilla grande indica los minutos."
             }
         ]
     },
     {
         "Término en francés": "Ailleurs",
         "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "En otra parte / En otro lugar",
-                "Ejemplo en francés": "Si tu ne trouves pas ce livre ici, cherche ailleurs.",
-                "Ejemplo en español": "Si no encuentras este libro aquí, busca en otra parte."
-            },
-            {
-                "Término en español": "A otro lugar",
-                "Ejemplo en francés": "Ils ont décidé de partir vivre ailleurs.",
-                "Ejemplo en español": "Decidieron irse a vivir a otro lugar."
+                "Término en español": "En otro lugar / En otra parte",
+                "Ejemplo en francés": "Si ce magasin est fermé, nous irons ailleurs.",
+                "Ejemplo en español": "Si esta tienda está cerrada, iremos a otra parte."
             }
         ]
     },
     {
         "Término en francés": "Ajouter",
+        "categoría": "Acciones y Movimiento",
+        "Registro": "Estándar",
         "definiciones": [
             {
                 "Término en español": "Añadir / Agregar",
-                "Ejemplo en francés": "N'oublie pas d'ajouter un peu de sel à la soupe.",
-                "Ejemplo en español": "No olvides añadir un poco de sal a la sopa."
+                "Ejemplo en francés": "Il faut ajouter un peu de sel à la soupe.",
+                "Ejemplo en español": "Hay que agregar un poco de sal a la sopa."
             }
-        ],
-        "categoría": "Acciones y Movimiento"
+        ]
     },
     {
         "Término en francés": "Amende",
         "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Estándar",
         "definiciones": [
             {
                 "Término en español": "Multa",
                 "Ejemplo en francés": "Il a reçu une amende pour excès de vitesse.",
                 "Ejemplo en español": "Recibió una multa por exceso de velocidad."
-            },
-            {
-                "Término en español": "Sanción (financiera)",
-                "Ejemplo en francés": "L'entreprise a dû payer une lourde amende pour non-respect des règles.",
-                "Ejemplo en español": "La empresa tuvo que pagar una fuerte sanción por incumplimiento de las normas."
             }
         ]
     },
     {
         "Término en francés": "Amener",
+        "categoría": "Acciones y Movimiento",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Traer (a una persona)",
-                "Ejemplo en francés": "Tu peux amener ton frère à la fête si tu veux.",
-                "Ejemplo en español": "Puedes traer a tu hermano a la fiesta si quieres."
+                "Término en español": "Traer / Llevar (a una persona o ser vivo)",
+                "Ejemplo en francés": "Je vais amener mon fils à l'école ce matin.",
+                "Ejemplo en español": "Voy a llevar a mi hijo a la escuela esta mañana."
+            },
+            {
+                "Término en español": "Provocar / Conducir a",
+                "Ejemplo en francés": "Cette décision va amener des changements importants.",
+                "Ejemplo en español": "Esta decisión provocará cambios importantes."
             }
-        ],
-        "categoría": "Acciones y Movimiento"
+        ]
     },
     {
         "Término en francés": "Ancien",
         "categoría": "Descripciones y Cualidades",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Antiguo / Anterior",
-                "Ejemplo en francés": "C'est un ancien élève de notre établissement.",
-                "Ejemplo en español": "Es un antiguo alumno de nuestro establecimiento."
+                "Término en español": "Antiguo / Viejo",
+                "Ejemplo en francés": "C'est un meuble ancien de grande valeur.",
+                "Ejemplo en español": "Es un mueble antiguo de gran valor."
+            },
+            {
+                "Término en español": "Ex / Anterior",
+                "Ejemplo en francés": "J'ai croisé mon ancien collègue au centre commercial.",
+                "Ejemplo en español": "Me encontré con mi excompañero en el centro comercial."
             }
         ]
     },
     {
         "Término en francés": "Apaise",
         "categoría": "Salud, Bienestar y Emociones",
-        "verbo_infinitivo": "Apaiser",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Calmar / Apaciguar",
-                "Ejemplo en francés": "La musique douce apaise les bébés.",
-                "Ejemplo en español": "La música suave calma a los bebés."
+                "Término en español": "Calma / Alivia",
+                "Ejemplo en francés": "Cette musique apaise mon anxiété.",
+                "Ejemplo en español": "Esta música calma mi ansiedad."
             }
         ]
     },
     {
         "Término en francés": "Apaiser",
         "categoría": "Salud, Bienestar y Emociones",
-        "verbo_infinitivo": "Apaiser",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Apaciguar / Calmar",
-                "Ejemplo en francés": "Il essaie d'apaiser la colère de son ami avec des excuses.",
-                "Ejemplo en español": "Él intenta apaciguar el enfado de su amigo con disculpas."
+                "Término en español": "Calmar / Tranquilizar",
+                "Ejemplo en francés": "Une tisane chaude aide à apaiser les tensions.",
+                "Ejemplo en español": "Una infusión caliente ayuda a calmar las tensiones."
+            },
+            {
+                "Término en español": "Aliviar (un dolor)",
+                "Ejemplo en francés": "Cette crème permet d'apaiser la brûlure.",
+                "Ejemplo en español": "Esta crema permite aliviar la quemadura."
             }
         ]
     },
     {
         "Término en francés": "Aperçu",
         "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Vistazo / Visión general",
-                "Ejemplo en francés": "Ce document donne un aperçu rapide du projet.",
-                "Ejemplo en español": "Este documento da una visión general rápida del proyecto."
+                "Término en español": "Vista previa / Vistazo",
+                "Ejemplo en francés": "Cliquez ici pour voir un aperçu du document.",
+                "Ejemplo en español": "Haga clic aquí para ver una vista previa del documento."
             },
             {
-                "Término en español": "Vista previa",
-                "Ejemplo en francés": "Cliquez ici pour voir l'aperçu de votre document avant d'imprimer.",
-                "Ejemplo en español": "Haga clic aquí para ver la vista previa de su documento antes de imprimir."
+                "Término en español": "Resumen / Idea general",
+                "Ejemplo en francés": "Ce rapport donne un aperçu complet de la situation.",
+                "Ejemplo en español": "Este informe ofrece una idea general completa de la situación."
             }
         ]
     },
     {
         "Término en francés": "Appoint",
         "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Importe exacto / Cambio justo",
-                "Ejemplo en francés": "Le chauffeur de taxi préfère quand les clients font l'appoint.",
-                "Ejemplo en español": "El taxista prefiere que los clientes paguen con el importe exacto."
+                "Término en español": "Cambio exacto / Suelto",
+                "Ejemplo en francés": "Le chauffeur m'a demandé de faire l'appoint.",
+                "Ejemplo en español": "El conductor me pidió que pagara con el cambio exacto."
+            },
+            {
+                "Término en español": "Apoyo / Suplementario",
+                "Ejemplo en francés": "Nous utilisons un radiateur d'appoint en hiver.",
+                "Ejemplo en español": "Utilizamos un radiador de apoyo en invierno."
             }
         ]
     },
     {
         "Término en francés": "Apporter",
+        "categoría": "Acciones y Movimiento",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Traer (un objeto)",
-                "Ejemplo en francés": "N'oublie pas d'apporter du vin pour le dîner.",
-                "Ejemplo en español": "No olvides traer vino para la cena."
+                "Término en español": "Traer / Llevar (un objeto)",
+                "Ejemplo en francés": "N'oublie pas d'apporter ton ordinateur demain.",
+                "Ejemplo en español": "No olvides traer tu computadora mañana."
+            },
+            {
+                "Término en español": "Aportar / Contribuir",
+                "Ejemplo en francés": "Cette formation va t'apporter de nouvelles compétences.",
+                "Ejemplo en español": "Esta formación te aportará nuevas competencias."
             }
-        ],
-        "categoría": "Acciones y Movimiento"
+        ]
     },
     {
         "Término en francés": "Approprié",
         "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Estándar",
         "definiciones": [
             {
                 "Término en español": "Apropiado / Adecuado",
-                "Ejemplo en francés": "Il est important de porter une tenue appropriée pour l'entretien.",
-                "Ejemplo en español": "Es importante llevar una vestimenta adecuada para la entrevista."
+                "Ejemplo en francés": "Il faut porter une tenue appropriée pour cet événement.",
+                "Ejemplo en español": "Hay que llevar una vestimenta apropiada para este evento."
             }
         ]
     },
     {
         "Término en francés": "Arranger",
-        "verbo_infinitivo": "Arranger",
         "categoría": "Acciones y Movimiento",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Arreglar / Reparar",
-                "Ejemplo en francés": "Le mécanicien va arranger le moteur.",
-                "Ejemplo en español": "El mecánico va a arreglar el motor."
+                "Término en español": "Arreglar / Reparar u ordenar",
+                "Ejemplo en francés": "Je vais arranger mes dossiers avant de partir.",
+                "Ejemplo en español": "Voy a ordenar mis carpetas antes de irme."
             },
             {
-                "Término en español": "Convenir / Acomodar",
-                "Ejemplo en francés": "Cette heure m'arrange parfaitement.",
-                "Ejemplo en español": "Esta hora me conviene perfectamente."
+                "Término en español": "Convenir / Venir bien",
+                "Ejemplo en francés": "Cette heure de rendez-vous m'arrange parfaitement.",
+                "Ejemplo en español": "Esta hora de cita me conviene perfectamente."
             }
         ]
     },
     {
         "Término en francés": "Arriver à",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Estándar",
         "definiciones": [
             {
                 "Término en español": "Lograr / Conseguir",
-                "Ejemplo en francés": "Je n'arrive pas à ouvrir ce bocal de confiture.",
-                "Ejemplo en español": "No logro abrir este bote de mermelada."
+                "Ejemplo en francés": "J'arrive enfin à comprendre la grammaire française.",
+                "Ejemplo en español": "Por fin logro entender la gramática francesa."
+            },
+            {
+                "Término en español": "Llegar a (un lugar)",
+                "Ejemplo en francés": "Nous allons arriver à la gare dans dix minutes.",
+                "Ejemplo en español": "Vamos a llegar a la estación en diez minutos."
             }
         ]
     },
     {
         "Término en francés": "Associer",
         "categoría": "Acciones y Movimiento",
-        "verbo_infinitivo": "Associer",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Vincular / Relacionar",
-                "Ejemplo en francés": "On a tendance à associer le café au manque de sommeil.",
-                "Ejemplo en español": "Se tiende a relacionar el café con la falta de sueño."
+                "Término en español": "Asociar / Relacionar",
+                "Ejemplo en francés": "On associe souvent cette couleur au calme.",
+                "Ejemplo en español": "A menudo se asocia este color con la calma."
             },
             {
-                "Término en español": "Combinar / Juntar",
-                "Ejemplo en francés": "Il a décidé d'associer ces deux couleurs pour repeindre le salon.",
-                "Ejemplo en español": "Decidió combinar estos dos colores para pintar la sala."
+                "Término en español": "Involucrar / Unir",
+                "Ejemplo en francés": "Le directeur souhaite associer l'équipe à cette décision.",
+                "Ejemplo en español": "El director desea involucrar al equipo en esta decisión."
             }
         ]
     },
     {
         "Término en francés": "Atteint",
         "categoría": "Vida Cotidiana y Hogar",
-        "verbo_infinitivo": "Atteindre",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Alcanzado / Logrado",
-                "Ejemplo en francés": "L'objectif a été atteint avec succès.",
-                "Ejemplo en español": "El objetivo ha sido alcanzado con éxito."
+                "Término en español": "Alcanzado / Llegado a",
+                "Ejemplo en francés": "L'entreprise a atteint son objectif annuel.",
+                "Ejemplo en español": "La empresa ha alcanzado su objetivo anual."
             },
             {
                 "Término en español": "Afectado (por una enfermedad)",
-                "Ejemplo en francés": "Il est atteint d'une grippe sévère.",
-                "Ejemplo en español": "Él está afectado por una gripe severa."
+                "Ejemplo en francés": "Le patient est atteint d'une grippe sévère.",
+                "Ejemplo en español": "El paciente está afectado por una gripe severa."
             }
         ]
     },
     {
         "Término en francés": "Attitré",
         "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
         "definiciones": [
             {
-                "Término en español": "Designado, oficial, habitual",
-                "Ejemplo en francés": "Ce boulanger est le fournisseur attitré de la Présidence.",
-                "Ejemplo en español": "Este panadero es el proveedor designado de la Presidencia."
+                "Término en español": "Habitual / Oficial / Asignado",
+                "Ejemplo en francés": "Il a voyagé avec son chauffeur attitré.",
+                "Ejemplo en español": "Viajó con su chofer habitual."
             }
         ]
     },
     {
         "Término en francés": "Au sein de",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Formal",
         "definiciones": [
             {
-                "Término en español": "Dentro de",
-                "Ejemplo en francés": "Il travaille au sein d'une grande empresa internationale.",
-                "Ejemplo en español": "Él trabaja dentro de una gran empresa internacional."
-            },
-            {
-                "Término en español": "En el seno de (más formal)",
-                "Ejemplo en francés": "Cette décision a créé des tensions au sein du conseil d'administration.",
-                "Ejemplo en español": "Esta decisión creó tensiones en el seno del consejo de administración."
+                "Término en español": "En el seno de / Dentro de",
+                "Ejemplo en francés": "Une réunion s'est tenue au sein de l'organisation.",
+                "Ejemplo en español": "Se celebró una reunión dentro de la organización."
             }
         ]
     },
     {
         "Término en francés": "Au sujet de",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Sobre (algo)",
-                "Ejemplo en francés": "Nous avons discuté longuement au sujet de notre voyage futur.",
-                "Ejemplo en español": "Discutimos largamente sobre nuestro futuro viaje."
-            },
-            {
-                "Término en español": "Acerca de",
-                "Ejemplo en francés": "Que savez-vous au sujet de cette nouvelle réglementation?",
-                "Ejemplo en español": "¿Qué saben acerca de esta nueva reglamentación?"
+                "Término en español": "Acerca de / Sobre",
+                "Ejemplo en francés": "Je vous écris au sujet de votre candidature.",
+                "Ejemplo en español": "Le escribo acerca de su candidatura."
             }
         ]
     },
     {
         "Término en francés": "Au-delà",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Estándar",
         "definiciones": [
             {
                 "Término en español": "Más allá",
-                "Ejemplo en francés": "Le sommet de la montagne est au-delà des nuages.",
-                "Ejemplo en español": "La cima de la montaña está más allá de las nubes."
+                "Ejemplo en francés": "Au-delà des montagnes se trouve un magnifique lac.",
+                "Ejemplo en español": "Más allá de las montañas se encuentra un hermoso lago."
             },
             {
-                "Término en español": "Trasciende (en sentido figurado)",
-                "Ejemplo en francés": "Son courage va bien au-delà de toute attente.",
-                "Ejemplo en español": "Su coraje va mucho más allá de cualquier expectativa."
+                "Término en español": "Por encima de / Más de (límites o cifras)",
+                "Ejemplo en francés": "Le coût est allé bien au-delà de nos prévisions.",
+                "Ejemplo en español": "El costo fue mucho más allá de nuestras previsiones."
             }
         ]
     },
     {
         "Término en francés": "Au-devant",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Formal",
         "definiciones": [
             {
-                "Término en español": "Al encuentro",
-                "Ejemplo en francés": "Elle est allée au-devant de ses invités pour les accueillir.",
-                "Ejemplo en español": "Ella fue al encuentro de sus invitados para recibirlos."
+                "Término en español": "Al encuentro de",
+                "Ejemplo en francés": "Il est allé au-devant des invités pour les accueillir.",
+                "Ejemplo en español": "Fue al encuentro de los invitados para recibirlos."
+            },
+            {
+                "Término en español": "Anticiparse a / Hacer frente a",
+                "Ejemplo en francés": "L'entreprise cherche à aller au-devant des besoins des clients.",
+                "Ejemplo en español": "La empresa busca anticiparse a las necesidades de los clientes."
             }
         ]
     },
     {
         "Término en francés": "Auparavant",
         "categoría": "Tiempo y Frecuencia",
+        "Registro": "Formal",
         "definiciones": [
             {
-                "Término en español": "Antes / Anteriormente",
-                "Ejemplo en francés": "J'habite ici maintenant, mais auparavant je vivais au centre-ville.",
-                "Ejemplo en español": "Vivo aquí ahora, pero antes vivía en el centro."
+                "Término en español": "Antes / Previamente",
+                "Ejemplo en francés": "Je n'avais jamais visité cette ville auparavant.",
+                "Ejemplo en español": "Nunca antes había visitado esta ciudad."
             }
         ]
     },
     {
         "Término en francés": "Autour",
         "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
         "definiciones": [
             {
                 "Término en español": "Alrededor",
-                "Ejemplo en francés": "Il y a beaucoup d'arbres autour de la maison.",
-                "Ejemplo en español": "Hay muchos árboles alrededor de la casa."
+                "Ejemplo en francés": "Il y a un grand jardin autour de la maison.",
+                "Ejemplo en español": "Hay un gran jardín alrededor de la casa."
             },
             {
-                "Término en español": "En torno a",
-                "Ejemplo en francés": "La discussion tournait autour de ce projet.",
-                "Ejemplo en español": "La discusión giraba en torno a este proyecto."
+                "Término en español": "Aproximadamente / Alrededor de",
+                "Ejemplo en francés": "Le projet coûte autour de mille dollars.",
+                "Ejemplo en español": "El proyecto cuesta alrededor de mil dólares."
             }
         ]
     },
     {
         "Término en francés": "Avant cela",
         "categoría": "Tiempo y Frecuencia",
+        "Registro": "Estándar",
         "definiciones": [
             {
                 "Término en español": "Antes de eso",
-                "Ejemplo en francés": "J'ai d'abord fini le rapport, avant cela j'avais vérifié les données.",
-                "Ejemplo en español": "Primero terminé el informe, antes de eso había verificado los datos."
-            },
-            {
-                "Término en español": "Anteriormente",
-                "Ejemplo en francés": "Avant cela, la situation était beaucoup plus simple.",
-                "Ejemplo en español": "Anteriormente, la situación era mucho más simple."
+                "Ejemplo en francés": "Nous devons terminer ce rapport avant cela.",
+                "Ejemplo en español": "Debemos terminar este informe antes de eso."
             }
         ]
     },
     {
         "Término en francés": "Avoir affaire à",
         "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Estándar",
         "definiciones": [
             {
                 "Término en español": "Tratar con / Enfrentarse a",
-                "Ejemplo en francés": "Pour ce contrato, vous allez avoir affaire au directeur général.",
-                "Ejemplo en español": "Para este contrato, va a tratar con el director general."
+                "Ejemplo en francés": "Vous allez avoir affaire au directeur des ressources humaines.",
+                "Ejemplo en español": "Vas a tratar con el director de recursos humanos."
             }
         ]
     },
     {
         "Término en francés": "Avoir du mal à",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Costar trabajo / Tener dificultad para",
-                "Ejemplo en francés": "J'ai du mal à me lever tôt quand il fait froid.",
-                "Ejemplo en español": "Me cuesta levantarme temprano cuando hace frío."
+                "Término en español": "Tener dificultad para / Costarle a uno",
+                "Ejemplo en francés": "J'ai du mal à me concentrer avec tout ce bruit.",
+                "Ejemplo en español": "Me cuesta concentrarme con todo este ruido."
             }
         ]
     },
     {
         "Término en francés": "Avoir l'air",
         "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
         "definiciones": [
             {
                 "Término en español": "Parecer / Verse",
-                "Ejemplo en francés": "Tu as l'air fatigué aujourd'hui, tout va bien ?",
-                "Ejemplo en español": "Te ves cansado hoy, ¿todo bien?"
+                "Ejemplo en francés": "Tu as l'air fatigué aujourd'hui.",
+                "Ejemplo en español": "Te ves cansado hoy."
             }
         ]
     },
     {
         "Término en francés": "Avoir mal à",
         "categoría": "Salud, Bienestar y Emociones",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Doler / Tener dolor de",
-                "Ejemplo en francés": "J'ai trop travaillé sur l'ordinateur, j'ai mal à la tête.",
-                "Ejemplo en español": "Trabajé demasiado en la computadora, me duele la cabeza."
+                "Término en español": "Doler / Tener dolor en",
+                "Ejemplo en francés": "J'ai mal à la tête depuis ce matin.",
+                "Ejemplo en español": "Me duele la cabeza desde esta mañana."
             }
         ]
     },
     {
         "Término en francés": "Baignade",
         "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Baño / Acción de nadar",
-                "Ejemplo en francés": "La baignade est interdite sur cette plage aujourd'hui.",
-                "Ejemplo en español": "El baño está prohibido en esta playa hoy."
+                "Término en español": "Baño / Nadada (en agua abierta o piscina)",
+                "Ejemplo en francés": "La baignade est surveillée pendant l'été.",
+                "Ejemplo en español": "El baño está vigilado durante el verano."
             }
         ]
     },
     {
         "Término en francés": "Bâille",
         "categoría": "Salud, Bienestar y Emociones",
-        "verbo_infinitivo": "Bâiller",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Bostezar",
-                "Ejemplo en francés": "Le professeur s'est arrêté quand il a vu que l'élève bâillait.",
-                "Ejemplo en español": "El profesor se detuvo cuando vio que el alumno bostezaba."
+                "Término en español": "Bosteza",
+                "Ejemplo en francés": "L'enfant bâille parce qu'il a sommeil.",
+                "Ejemplo en español": "El niño bosteza porque tiene sueño."
             }
         ]
     },
     {
         "Término en francés": "Bas",
         "categoría": "Descripciones y Cualidades",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Bajo",
-                "Ejemplo en francés": "Le plafond de cette pièce est vraiment très bas.",
-                "Ejemplo en español": "El techo de esta habitación es realmente muy bajo."
+                "Término en español": "Bajo (altura o nivel)",
+                "Ejemplo en francés": "Le plafond de cette pièce est très bas.",
+                "Ejemplo en español": "El techo de esta habitación es muy bajo."
             },
             {
-                "Término en español": "Medias",
-                "Ejemplo en francés": "Elle porte des bas en laine pour ne pas avoir froid.",
-                "Ejemplo en español": "Ella lleva medias de lana para no tener frío."
+                "Término en español": "Medias (prenda de vestir)",
+                "Ejemplo en francés": "Elle porte des bas en laine pour affronter le froid.",
+                "Ejemplo en español": "Ella lleva medias de lana para enfrentar el frío."
             }
         ]
     },
     {
         "Término en francés": "Bassin",
         "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Cuenca / Estanque",
-                "Ejemplo en francés": "Les enfants jouent près du bassin au jardin public.",
-                "Ejemplo en español": "Los niños juegan cerca del estanque en el jardín público."
+                "Término en español": "Estanque / Alberca / Pileta",
+                "Ejemplo en francés": "Les enfants aiment regarder les poissons dans le bassin.",
+                "Ejemplo en español": "A los niños les gusta mirar los peces en el estanque."
             },
             {
-                "Término en español": "Pelvis",
-                "Ejemplo en francés": "Elle s'est blessée au bassin en tombant.",
-                "Ejemplo en español": "Se lastimó la pelvis al caer."
+                "Término en español": "Pelvis (anatomía)",
+                "Ejemplo en francés": "Le médecin a examiné les radios de son bassin.",
+                "Ejemplo en español": "El médico examinó las radiografías de su pelvis."
             }
         ]
     },
     {
         "Término en francés": "Bocal",
         "categoría": "Alimentación y Gastronomía",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Frasco / Tarro",
-                "Ejemplo en francés": "J'ai mis les biscuits dans un bocal en verre.",
-                "Ejemplo en español": "Puse las galletas en un frasco de vidrio."
+                "Término en español": "Frasco de vidrio / Tarro",
+                "Ejemplo en francés": "Elle garde les confitures faites maison dans un bocal.",
+                "Ejemplo en español": "Ella guarda las mermeladas caseras en un frasco de vidrio."
             },
             {
-                "Término en español": "Pecera",
+                "Término en español": "Pecera redonda",
                 "Ejemplo en francés": "Le poisson rouge tourne en rond dans son bocal.",
-                "Ejemplo en español": "El pez de colores da vueltas en su pecera."
+                "Ejemplo en español": "El pez dorado da vueltas en su pecera."
             }
         ]
     },
     {
         "Término en francés": "Bruyant",
         "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
         "definiciones": [
             {
                 "Término en español": "Ruidoso",
-                "Ejemplo en francés": "Le centre-ville est très bruyant pendant les heures de pointe.",
-                "Ejemplo en español": "El centro de la ciudad es muy ruidoso durante las horas punta."
+                "Ejemplo en francés": "Ce quartier est trop bruyant à cause de la circulation.",
+                "Ejemplo en español": "Este barrio es demasiado ruidoso debido al tráfico."
             }
         ]
     },
     {
         "Término en francés": "C'est toujours pareil",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Siempre es lo mismo",
-                "Ejemplo en francés": "Avec les retards de train le matin, c'est toujours pareil.",
-                "Ejemplo en español": "Con los retrasos del tren por la mañana, siempre es lo mismo."
+                "Término en español": "Siempre es lo mismo / Es la misma historia",
+                "Ejemplo en francés": "Le train a encore du retard, c'est toujours pareil.",
+                "Ejemplo en español": "El tren tiene retraso otra vez, siempre es lo mismo."
             }
         ]
     },
     {
         "Término en francés": "Ça alors",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Familiar",
         "definiciones": [
             {
-                "Término en español": "¡Vaya! / ¡No me digas!",
-                "Ejemplo en francés": "Ça alors ! Je ne m'attendais pas du tout à te voir ici.",
-                "Ejemplo en español": "¡Vaya! No esperaba para nada verte aquí."
+                "Término en español": "¡Vaya! / ¡No me digas! (sorpresa)",
+                "Ejemplo en francés": "Ça alors ! Je ne m'attendais pas à te croiser ici.",
+                "Ejemplo en español": "¡Vaya! No me esperaba encontrarte aquí."
             }
         ]
     },
     {
         "Término en francés": "Ça se passe bien",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Estándar",
         "definiciones": [
             {
                 "Término en español": "Va bien / Marcha bien",
-                "Ejemplo en francés": "Mon nouveau travail est prenant, mais ça se passe bien.",
-                "Ejemplo en español": "Mi nuevo trabajo es exigente, pero va bien."
+                "Ejemplo en francés": "Mon nouveau travail commence et tout ça se passe bien.",
+                "Ejemplo en español": "Mi nuevo trabajo empieza y todo va bien."
             }
         ]
     },
     {
         "Término en francés": "Cadre",
         "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Marco",
-                "Ejemplo en francés": "Elle a acheté un joli cadre pour sa photo de famille.",
-                "Ejemplo en español": "Ella compró un lindo marco para su foto familiar."
+                "Término en español": "Marco / Entorno / Contexto",
+                "Ejemplo en francés": "Nous travaillons dans un cadre agréable et lumineux.",
+                "Ejemplo en español": "Trabajamos en un entorno agradable y luminoso."
             },
             {
-                "Término en español": "Entorno / Contexto",
-                "Ejemplo en francés": "Nous travaillons dans un cadre magnifique au bord de la mer.",
-                "Ejemplo en español": "Trabajamos en un entorno magnífico a la orilla del mar."
+                "Término en español": "Ejecutivo / Cargo directivo",
+                "Ejemplo en francés": "Il a été promu au poste de cadre dans l'entreprise.",
+                "Ejemplo en español": "Fue ascendido al puesto de ejecutivo en la empresa."
             }
         ]
     },
     {
         "Término en francés": "Ceci étant dit",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Formal",
         "definiciones": [
             {
-                "Término en español": "Dicho esto",
-                "Ejemplo en francés": "Le projet est difficile, ceci étant dit, nous avons une bonne équipe.",
-                "Ejemplo en español": "El proyecto es difícil, dicho esto, tenemos un buen equipo."
-            },
-            {
-                "Término en español": "Aun así",
-                "Ejemplo en francés": "La réunion a été longue, ceci étant dit, elle était nécessaire.",
-                "Ejemplo en español": "La reunión fue larga, aun así, era necesaria."
+                "Término en español": "Dicho esto / Ahora bien",
+                "Ejemplo en francés": "Le plan est ambitieux ; ceci étant dit, nous manquons de budget.",
+                "Ejemplo en español": "El plan es ambicioso; dicho esto, nos falta presupuesto."
             }
         ]
     },
     {
         "Término en francés": "Cela",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Formal",
         "definiciones": [
             {
-                "Término en español": "Eso / Esto",
-                "Ejemplo en francés": "Cela ne me semble pas correct.",
-                "Ejemplo en español": "Eso no me parece correcto."
-            },
-            {
-                "Término en español": "Aquello",
-                "Ejemplo en francés": "Tout cela appartient au passé.",
-                "Ejemplo en español": "Todo aquello pertenece al pasado."
+                "Término en español": "Eso / Aquello",
+                "Ejemplo en francés": "Cela dépend entièrement de votre décision finale.",
+                "Ejemplo en español": "Eso depende enteramente de su decisión final."
             }
         ]
     },
     {
         "Término en francés": "Celles",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Aquellas / Las que (femenino plural)",
-                "Ejemplo en francés": "Parmi toutes ces fleurs, celles-ci sont mes préférées.",
-                "Ejemplo en español": "Entre todas estas flores, aquellas son mis preferidas."
+                "Término en español": "Aquellas / Las (femenino plural)",
+                "Ejemplo en francés": "Prenez ces clés et laissez celles sur la table.",
+                "Ejemplo en español": "Toma estas llaves y deja aquellas sobre la mesa."
             }
         ]
     },
     {
         "Término en francés": "Celui-ci",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Estándar",
         "definiciones": [
             {
                 "Término en español": "Este / Este de aquí",
-                "Ejemplo en francés": "Parmi tous ces livres, celui-ci est mon préféré.",
-                "Ejemplo en español": "De todos estos libros, este es mi preferido."
+                "Ejemplo en francés": "Quel modèle préfères-tu, celui-ci ou celui-là ?",
+                "Ejemplo en español": "¿Cuál modelo prefieres, este o aquel?"
             }
         ]
     },
     {
         "Término en francés": "Celui-là",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Estándar",
         "definiciones": [
             {
                 "Término en español": "Ese / Aquel",
-                "Ejemplo en francés": "Je préfère celui-là plutôt que celui-ci.",
-                "Ejemplo en español": "Prefiero ese en lugar de este."
+                "Ejemplo en francés": "Je n'aime pas ce livre, donne-moi plutôt celui-là.",
+                "Ejemplo en español": "No me gusta este libro, dame más bien aquel."
             }
         ]
     },
     {
         "Término en francés": "Ceux",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Aquellos / Los que (masculino plural)",
-                "Ejemplo en francés": "Ceux qui n'ont pas de billet ne pourront pas entrer.",
-                "Ejemplo en español": "Aquellos que no tengan entrada no podrán entrar."
+                "Término en español": "Aquellos / Los (masculino plural)",
+                "Ejemplo en francés": "Ceux qui veulent participer doivent s'inscrire avant demain.",
+                "Ejemplo en español": "Aquellos que quieran participar deben inscribirse antes de mañana."
             }
         ]
     },
     {
         "Término en francés": "Collant",
         "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Pegajoso / Medias (f. pl.)",
-                "Ejemplo en francés": "Tes mains sont collantes parce que tu as mangé des bonbons.",
-                "Ejemplo en español": "Tienes las manos pegajosas porque has comido caramelos."
+                "Término en español": "Pegajoso / Adhesivo",
+                "Ejemplo en francés": "Le ruban adhésif est très collant.",
+                "Ejemplo en español": "La cinta adhesiva es muy pegajosa."
+            },
+            {
+                "Término en español": "Medias pantis / Mallas",
+                "Ejemplo en francés": "Elle a acheté une paire de collants épais pour l'hiver.",
+                "Ejemplo en español": "Ella compró un par de medias pantis gruesas para el invierno."
             }
         ]
     },
     {
         "Término en francés": "Colle",
         "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Pegamento (m.) / Cola (f.)",
-                "Ejemplo en francés": "Utilise de la colle forte pour réparer ce vase cassé.",
-                "Ejemplo en español": "Usa pegamento fuerte para reparar ese jarrón roto."
+                "Término en español": "Pegamento / Goma",
+                "Ejemplo en francés": "J'ai besoin d'un tube de colle pour assembler le carton.",
+                "Ejemplo en español": "Necesito un tubo de pegamento para armar el cartón."
+            },
+            {
+                "Término en español": "Pega / Adhiere (verbo)",
+                "Ejemplo en francés": "Cette étiquette colle parfaitement sur le paquet.",
+                "Ejemplo en español": "Esta etiqueta pega perfectamente en el paquete."
             }
         ]
     },
     {
         "Término en francés": "Collier",
         "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Collar (m.)",
-                "Ejemplo en francés": "Elle porte un magnifique collier de perles pour la soirée.",
-                "Ejemplo en español": "Ella lleva un magnífico collar de perlas para la velada."
+                "Término en español": "Collar (joya)",
+                "Ejemplo en francés": "Elle a reçu un collier en argent pour son anniversaire.",
+                "Ejemplo en español": "Ella recibió un collar de plata por su cumpleaños."
+            },
+            {
+                "Término en español": "Collar (de mascota) / Abrazadera",
+                "Ejemplo en francés": "N'oublie pas d'attacher la laisse au collier du chien.",
+                "Ejemplo en español": "No olvides enganchar la correa al collar del perro."
             }
         ]
     },
     {
         "Término en francés": "Coloré",
         "categoría": "Descripciones y Cualidades",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Colorido / Colorido",
-                "Ejemplo en francés": "Elle porte toujours un vêtement très coloré pour égayer sa journée.",
-                "Ejemplo en español": "Ella siempre lleva una prenda muy colorida para alegrar su día."
+                "Término en español": "Colorido / Lleno de color",
+                "Ejemplo en francés": "Ce tableau est très coloré et attire l'attention.",
+                "Ejemplo en español": "Esta pintura es muy colorida y llama la atención."
             }
         ]
     },
     {
         "Término en francés": "Combler",
         "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Llenar / Rellenar",
-                "Ejemplo en francés": "Ils vont combler le fossé avec de la terre.",
-                "Ejemplo en español": "Van a rellenar la fosa con tierra."
+                "Término en español": "Llenar / Rellenar (un hueco o déficit)",
+                "Ejemplo en francés": "Ils ont réussi à combler le retard sur le chantier.",
+                "Ejemplo en español": "Lograron recuperar el retraso en la obra."
             },
             {
-                "Término en español": "Satisfacer / Colmar",
-                "Ejemplo en francés": "Ce cadeau va combler ses attentes.",
-                "Ejemplo en español": "Este regalo va a colmar sus expectativas."
+                "Término en español": "Colmar / Satisfacer (deseos o expectativas)",
+                "Ejemplo en francés": "Cette bonne nouvelle est venue combler ses attentes.",
+                "Ejemplo en español": "Esta buena noticia vino a colmar sus expectativas."
             }
         ]
     },
     {
         "Término en francés": "Comme d'habitude",
         "categoría": "Tiempo y Frecuencia",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Como de costumbre",
-                "Ejemplo en francés": "Il est arrivé en retard, comme d'habitude.",
-                "Ejemplo en español": "Llegó tarde, como de costumbre."
+                "Término en español": "Como de costumbre / Como siempre",
+                "Ejemplo en francés": "Il arrive à l'heure au travail, comme d'habitude.",
+                "Ejemplo en español": "Llega a tiempo al trabajo, como de costumbre."
             }
         ]
     },
     {
         "Término en francés": "Consomme",
-        "verbo_infinitivo": "Consommer",
         "categoría": "Alimentación y Gastronomía",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Consume",
-                "Ejemplo en francés": "Cet appareil consomme beaucoup d'énergie.",
-                "Ejemplo en español": "Este aparato consume mucha energía."
+                "Término en español": "Consume / Gasta (energía, recursos)",
+                "Ejemplo en francés": "Ce véhicule consomme très peu d'essence sur l'autoroute.",
+                "Ejemplo en español": "Este vehículo consume muy poca gasolina en la autopista."
+            },
+            {
+                "Término en español": "Consume / Ingiere (alimentos o bebidas)",
+                "Ejemplo en francés": "Il consomme des produits locaux autant que possible.",
+                "Ejemplo en español": "Él consume productos locales tanto como sea posible."
             }
         ]
     },
     {
         "Término en francés": "Couler",
         "categoría": "Acciones y Movimiento",
-        "verbo_infinitivo": "Couler",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Fluir / Correr / Hundirse",
-                "Ejemplo en francés": "Il adore écouter l'eau de la rivière couler doucement.",
-                "Ejemplo en español": "Le encanta escuchar el agua del río fluir suavemente."
+                "Término en español": "Fluir / Correr (un líquido)",
+                "Ejemplo en francés": "L'eau claire coule le long de la rivière.",
+                "Ejemplo en español": "El agua clara corre a lo largo del río."
+            },
+            {
+                "Término en español": "Hundirse (un barco u objeto)",
+                "Ejemplo en francés": "Le vieux navire a commencé à couler près du port.",
+                "Ejemplo en español": "El viejo barco comenzó a hundirse cerca del puerto."
             }
         ]
     },
     {
         "Término en francés": "Couramment",
         "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Fluidamente / Con fluidez",
-                "Ejemplo en francés": "Elle parle espagnol couramment après son voyage.",
-                "Ejemplo en español": "Ella habla español con fluidez después de su viaje."
+                "Término en español": "Con fluidez (un idioma)",
+                "Ejemplo en francés": "Elle parle couramment français et espagnol.",
+                "Ejemplo en español": "Ella habla francés y español con fluidez."
             },
             {
-                "Término en español": "Corrientemente / Habitualmente",
-                "Ejemplo en francés": "Ce terme est couramment utilisé dans le domaine de la finance.",
-                "Ejemplo en español": "Este término es corrientemente utilizado en el ámbito de las finanzas."
+                "Término en español": "Comúnmente / Frecuentemente",
+                "Ejemplo en francés": "Cette méthode est couramment utilisée dans l'industrie.",
+                "Ejemplo en español": "Este método se utiliza comúnmente en la industria."
             }
         ]
     },
     {
         "Término en francés": "Crotte",
         "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Familiar",
         "definiciones": [
             {
-                "Término en español": "Excremento (f.) / ¡Mierda! (exclamación leve)",
-                "Ejemplo en francés": "Fais attention où tu marches, il y a une crotte de chien.",
-                "Ejemplo en español": "Ten cuidado por dónde pisas, hay un excremento de perro."
+                "Término en español": "Excremento / Caca (de animal o niño)",
+                "Ejemplo en francés": "Attention à ne pas marcher sur une crotte de chien.",
+                "Ejemplo en español": "Cuidado con no pisar una caca de perro."
+            },
+            {
+                "Término en español": "¡Maldición! / ¡Rayos! (interjección suave)",
+                "Ejemplo en francés": "Ah, crotte ! J'ai oublié mes clés au bureau.",
+                "Ejemplo en español": "¡Ah, rayos! Olvidé mis llaves en la oficina."
             }
         ]
     },
     {
         "Término en francés": "Cuit",
         "categoría": "Alimentación y Gastronomía",
-        "verbo_infinitivo": "Cuire",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Cocinar / Cocer",
-                "Ejemplo en francés": "Le chef cuit la viande à basse température para guardar el jus.",
-                "Ejemplo en español": "El chef cocina la carne a baja temperatura para conservar el jugo."
+                "Término en español": "Cocido / Cocinado",
+                "Ejemplo en francés": "Le poulet est bien cuit et prêt à servir.",
+                "Ejemplo en español": "El pollo está bien cocido y listo para servir."
+            },
+            {
+                "Término en español": "Frito / Perdido (en sentido figurado)",
+                "Ejemplo en francés": "S'ils découvrent l'erreur, nous sommes cuits.",
+                "Ejemplo en español": "Si descubren el error, estamos fritos."
             }
         ]
     },
     {
         "Término en francés": "De plus",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Estándar",
         "definiciones": [
             {
                 "Término en español": "Además",
-                "Ejemplo en francés": "Il est intelligent, de plus il est très travailleur.",
-                "Ejemplo en español": "Él es inteligente, además es muy trabajador."
-            },
-            {
-                "Término en español": "Por otra parte",
-                "Ejemplo en francés": "La nourriture était bonne; de plus, l'ambiance était excellente.",
-                "Ejemplo en español": "La comida era buena; por otra parte, el ambiente era excelente."
+                "Ejemplo en francés": "Le trajet est court ; de plus, le billet est abordable.",
+                "Ejemplo en español": "El trayecto es corto; además, el pasaje es económico."
             }
         ]
     },
     {
         "Término en francés": "De sorte que",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Formal",
         "definiciones": [
             {
-                "Término en español": "De modo que",
-                "Ejemplo en francés": "Il a plu toute la journée, de sorte que le match a été annulé.",
-                "Ejemplo en español": "Llovió todo el día, de modo que el partido fue cancelado."
-            },
-            {
-                "Término en español": "De manera que",
-                "Ejemplo en francés": "Il a parlé clairement de sorte que tout le monde comprenne.",
-                "Ejemplo en español": "Habló claramente de manera que todo el mundo entendiera."
+                "Término en español": "De modo que / De manera que",
+                "Ejemplo en francés": "Nous avons réorganisé l'horaire de sorte que chacun puisse participer.",
+                "Ejemplo en español": "Reorganizamos el horario de modo que todos puedan participar."
             }
         ]
     },
     {
         "Término en francés": "Débarquement",
         "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Desembarco",
-                "Ejemplo en francés": "Le débarquement des passagers a commencé à midi.",
-                "Ejemplo en español": "El desembarco de los pasajeros comenzó al mediodía."
+                "Término en español": "Desembarco (pasajeros o tropas)",
+                "Ejemplo en francés": "Le débarquement des passagers se fera par la porte avant.",
+                "Ejemplo en español": "El desembarco de los pasajeros se hará por la puerta delantera."
+            },
+            {
+                "Término en español": "Descarga (de mercancías)",
+                "Ejemplo en francés": "L'équipe supervise le débarquement du matériel sur le quai.",
+                "Ejemplo en español": "El equipo supervisa la descarga del material en el muelle."
             }
         ]
     },
     {
         "Término en francés": "Débarrasser",
         "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Despejar / Quitar",
+                "Término en español": "Despejar / Desocupar (un espacio o mesa)",
                 "Ejemplo en francés": "Peux-tu m'aider à débarrasser la table après le dîner ?",
-                "Ejemplo en español": "¿Puedes ayudarme a recoger la mesa después de la cena?"
+                "Ejemplo en español": "¿Puedes ayudarme a levantar la mesa después de la cena?"
+            },
+            {
+                "Término en español": "Deshacerse de / Librar de",
+                "Ejemplo en francés": "Il veut se débarrasser de ses vieux meubles.",
+                "Ejemplo en español": "Él quiere deshacerse de sus muebles viejos."
             }
         ]
     },
     {
         "Término en francés": "Déchiré",
         "categoría": "Descripciones y Cualidades",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Roto / Desgarrado",
-                "Ejemplo en francés": "Il a jeté son vieux pantalon qui était tout déchiré.",
-                "Ejemplo en español": "Tiró su pantalón viejo que estaba todo roto."
+                "Término en español": "Roto / Rasgado",
+                "Ejemplo en francés": "Il a jeté sa chemise parce qu'elle était déchirée.",
+                "Ejemplo en español": "Tiró su camisa porque estaba rasgada."
+            },
+            {
+                "Término en español": "Desgarrado / Indeciso (emocionalmente)",
+                "Ejemplo en francés": "Elle se sentait déchirée entre deux choix difficiles.",
+                "Ejemplo en español": "Se sentía desgarrada entre dos opciones difíciles."
             }
         ]
     },
     {
         "Término en francés": "Défaire",
         "categoría": "Acciones y Movimiento",
-        "verbo_infinitivo": "Défaire",
+        "Registro": "Estándar",
         "definiciones": [
             {
                 "Término en español": "Deshacer / Desempacar",
-                "Ejemplo en francés": "J'arrive à l'hôtel et je commence à défaire ma valise.",
-                "Ejemplo en español": "Llego al hotel y empiezo a desempacar mi maleta."
+                "Ejemplo en francés": "Je vais défaire ma valise dès mon arrivée à l'hôtel.",
+                "Ejemplo en español": "Voy a desempacar mi maleta en cuanto llegue al hotel."
             },
             {
-                "Término en español": "Soltar / Desatar",
-                "Ejemplo en francés": "Peux-tu m'aider à défaire ce nœud, s'il te plaît ?",
-                "Ejemplo en español": "¿Puedes ayudarme a desatar este nudo, por favor?"
+                "Término en español": "Desatar / Desarmar",
+                "Ejemplo en francés": "Il essaie de défaire le nœud de la corde.",
+                "Ejemplo en español": "Intenta desatar el nudo de la cuerda."
             }
         ]
     },
     {
         "Término en francés": "Défoncer",
         "categoría": "Acciones y Movimiento",
+        "Registro": "Familiar",
         "definiciones": [
             {
-                "Término en español": "Reventar / Destrozar",
-                "Ejemplo en francés": "Les pompiers ont dû défoncer la porte pour entrer.",
-                "Ejemplo en español": "Los bomberos tuvieron que reventar la puerta para entrar."
+                "Término en español": "Reventar / Tumbar / Destrozar",
+                "Ejemplo en francés": "Les voleurs ont défoncé la porte pour entrer.",
+                "Ejemplo en español": "Los ladrones tumbaron la puerta para entrar."
+            },
+            {
+                "Término en español": "Esforzarse al máximo / Darlo todo (se défoncer)",
+                "Ejemplo en francés": "Il s'est défoncé toute la journée pour finir le travail.",
+                "Ejemplo en español": "Se esforzó al máximo todo el día para terminar el trabajo."
             }
         ]
     },
     {
         "Término en francés": "Dégager",
         "categoría": "Acciones y Movimiento",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Despejar",
-                "Ejemplo en francés": "Les pompiers doivent dégager la route après l'accident.",
-                "Ejemplo en español": "Los bomberos deben despejar la carretera después del accidente."
+                "Término en español": "Despejar / Liberar (un paso o vía)",
+                "Ejemplo en francés": "Il faut dégager la neige devant l'entrée de la maison.",
+                "Ejemplo en español": "Hay que despejar la nieve frente a la entrada de la casa."
             },
             {
-                "Término en español": "Emanar / Desprender",
-                "Ejemplo en francés": "Cette fleur dégage une odeur très agréable.",
-                "Ejemplo en español": "Esta flor desprende un olor muy agradable."
+                "Término en español": "Desprender / Emitir (olor, calor o energía)",
+                "Ejemplo en francés": "Cette bougie dégage un parfum agréable.",
+                "Ejemplo en español": "Esta vela desprende un aroma agradable."
             }
         ]
     },
     {
         "Término en francés": "Déguiser",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Disfrazar",
-                "Ejemplo en francés": "Elle adore déguiser ses enfants pour le carnaval.",
-                "Ejemplo en español": "A ella le encanta disfrazar a sus hijos para el carnaval."
+                "Término en español": "Disfrazar / Disfrazarse",
+                "Ejemplo en francés": "Les enfants adorent se déguiser pour l'Halloween.",
+                "Ejemplo en español": "A los niños les encanta disfrazarse para Halloween."
+            },
+            {
+                "Término en español": "Disfrazar / Ocultar (la verdad)",
+                "Ejemplo en francés": "Il a tenté de déguiser la réalité des faits.",
+                "Ejemplo en español": "Intentó disfrazar la realidad de los hechos."
             }
-        ],
-        "categoría": "Vida Cotidiana y Hogar"
+        ]
     },
     {
         "Término en francés": "Dehors",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Fuera / Afuera",
-                "Ejemplo en francés": "Il fait froid, tu devrais rentrer, ne reste pas dehors.",
-                "Ejemplo en español": "Hace frío, deberías entrar, no te quedes afuera."
+                "Término en español": "Afuera / Fuera",
+                "Ejemplo en francés": "Mets ton manteau car il fait froid dehors.",
+                "Ejemplo en español": "Ponte el abrigo porque hace frío afuera."
             }
         ]
     },
     {
         "Término en francés": "Déplorer",
         "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Formal",
         "definiciones": [
             {
                 "Término en español": "Lamentar",
-                "Ejemplo en francés": "Le directeur déplore le manque de ponctualité.",
-                "Ejemplo en español": "El director lamenta la falta de puntualidad."
+                "Ejemplo en francés": "La direction déplore les retards causés par cette panne.",
+                "Ejemplo en español": "La dirección lamenta los retrasos causados por esta avería."
             }
         ]
     },
     {
         "Término en francés": "Devenu",
         "categoría": "Vida Cotidiana y Hogar",
-        "verbo_infinitivo": "Devenir",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Convertido / Llegado a ser",
-                "Ejemplo en francés": "Il est devenu un expert en informatique.",
-                "Ejemplo en español": "Él se ha convertido en un experto en informática."
+                "Término en español": "Convertido en / Vuelto",
+                "Ejemplo en francés": "Avec les années, ce petit village est devenu une ville moderne.",
+                "Ejemplo en español": "Con los años, este pequeño pueblo se convirtió en una ciudad moderna."
             }
         ]
     },
     {
         "Término en francés": "Doux",
         "categoría": "Descripciones y Cualidades",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Dulce / Suave",
-                "Ejemplo en francés": "Cette écharpe en laine est vraiment très douce.",
-                "Ejemplo en español": "Esta bufanda de lana es realmente muy suave."
+                "Término en español": "Suave (al tacto o al oído)",
+                "Ejemplo en francés": "Cette écharpe en laine est très douce.",
+                "Ejemplo en español": "Esta bufanda de lana es muy suave."
+            },
+            {
+                "Término en español": "Templado / Apacible (clima o carácter)",
+                "Ejemplo en francés": "Le climat est particulièrement doux aujourd'hui.",
+                "Ejemplo en español": "El clima está particularmente templado hoy."
             }
         ]
     },
     {
         "Término en francés": "Drôle",
         "categoría": "Salud, Bienestar y Emociones",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Divertido / Gracioso",
-                "Ejemplo en francés": "Ce film est vraiment très drôle.",
-                "Ejemplo en español": "Esta película es realmente muy divertida."
+                "Término en español": "Chistoso / Gracioso",
+                "Ejemplo en francés": "Il a raconté une histoire très drôle pendant la pause.",
+                "Ejemplo en español": "Contó una historia muy chistosa durante el descanso."
             },
             {
                 "Término en español": "Extraño / Raro",
-                "Ejemplo en francés": "C'est une drôle d'idée d'aller nager en hiver.",
-                "Ejemplo en español": "Es una idea extraña ir a nadar en invierno."
+                "Ejemplo en francés": "J'ai entendu un drôle de bruit venant du sous-sol.",
+                "Ejemplo en español": "Escuché un ruido extraño proveniente del sótano."
             }
         ]
     },
     {
         "Término en francés": "Dûment",
         "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
         "definiciones": [
             {
                 "Término en español": "Debidamente",
-                "Ejemplo en francés": "Le contrat a été dûment signé par les deux parties.",
-                "Ejemplo en español": "El contrato ha sido debidamente firmado por ambas partes."
+                "Ejemplo en francés": "Le formulaire doit être dûment rempli et signé.",
+                "Ejemplo en español": "El formulario debe estar debidamente llenado y firmado."
             }
         ]
     },
     {
         "Término en francés": "Échanger",
         "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Intercambiar / Canjear",
-                "Ejemplo en francés": "Nous pouvons échanger nos numéros de téléphone si vous voulez.",
-                "Ejemplo en español": "Podemos intercambiar nuestros números de teléfono si quiere."
+                "Término en español": "Intercambiar / Canjear (objetos)",
+                "Ejemplo en francés": "Puis-je échanger ce chandail contre une autre taille ?",
+                "Ejemplo en español": "¿Puedo cambiar este suéter por otra talla?"
+            },
+            {
+                "Término en español": "Conversar / Compartir ideas",
+                "Ejemplo en francés": "Nous devons échanger sur les prochaines étapes du projet.",
+                "Ejemplo en español": "Debemos conversar sobre los próximos pasos del proyecto."
             }
         ]
     },
     {
         "Término en francés": "Échapper",
         "categoría": "Acciones y Movimiento",
+        "Registro": "Estándar",
         "definiciones": [
             {
                 "Término en español": "Escapar / Evadir",
-                "Ejemplo en francés": "Le voleur a réussi à échapper à la police.",
-                "Ejemplo en español": "El ladrón logró escapar de la policía."
+                "Ejemplo en francés": "Le suspect a réussi à échapper à la police.",
+                "Ejemplo en español": "El sospechoso logró escapar de la policía."
+            },
+            {
+                "Término en español": "Caérsele a uno / Olvidársele (s'échapper)",
+                "Ejemplo en francés": "Le verre m'a échappé des mains et s'est brisé.",
+                "Ejemplo en español": "El vaso se me escapó de las manos y se rompió."
             }
         ]
     },
     {
         "Término en francés": "Échoué à",
         "categoría": "Trabajo, Negocios y Legal",
-        "verbo_infinitivo": "Échouer",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Fracasado en",
-                "Ejemplo en francés": "Le gouvernement a échoué à atteindre ses objectifs économiques.",
-                "Ejemplo en español": "El gobierno ha fracasado en alcanzar sus objetivos económicos."
-            },
-            {
-                "Término en español": "Varado en (para un barco o persona en un lugar)",
-                "Ejemplo en francés": "Le navire a échoué à cause de la tempête.",
-                "Ejemplo en español": "Le navío quedó varado a causa de la tormenta."
+                "Término en español": "Reprobado en / Fracasado en",
+                "Ejemplo en francés": "Il a échoué à son examen de conduite au premier essai.",
+                "Ejemplo en español": "Reprobó su examen de manejo en el primer intento."
             }
         ]
     },
     {
         "Término en francés": "Élu",
         "categoría": "Trabajo, Negocios y Legal",
-        "verbo_infinitivo": "Élire",
+        "Registro": "Estándar",
         "definiciones": [
             {
                 "Término en español": "Elegido / Electo",
-                "Ejemplo en francés": "Il a été élu président l'année dernière.",
-                "Ejemplo en español": "Fue elegido presidente el año pasado."
+                "Ejemplo en francés": "Le nouveau maire a été élu avec une large majorité.",
+                "Ejemplo en español": "El nuevo alcalde fue elegido con una amplia mayoría."
             }
         ]
     },
     {
         "Término en francés": "Embouteillages",
         "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Atascos",
-                "Ejemplo en francés": "Il y a beaucoup d'embouteillages pendant l'heure de pointe.",
-                "Ejemplo en español": "Hay muchos atascos durante la hora pico."
-            },
-            {
-                "Término en español": "Tráfico (congestión)",
-                "Ejemplo en francés": "Nous avons été bloqués par les embouteillages toute la matinée.",
-                "Ejemplo en español": "Estuvimos bloqueados por el tráfico toda la mañana."
+                "Término en español": "Trancón / Congestión vehicular",
+                "Ejemplo en francés": "Il y a d'énormes embouteillages sur le pont à cette heure.",
+                "Ejemplo en español": "Hay un enorme trancón en el puente a esta hora."
             }
         ]
     },
     {
         "Término en francés": "Emmener",
+        "categoría": "Acciones y Movimiento",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Llevar / Acompañar (a una persona)",
+                "Término en español": "Llevar (a una persona o ser vivo)",
                 "Ejemplo en francés": "Je vais emmener les enfants au parc cet après-midi.",
                 "Ejemplo en español": "Voy a llevar a los niños al parque esta tarde."
             }
-        ],
-        "categoría": "Acciones y Movimiento"
+        ]
     },
     {
         "Término en francés": "Empêcher",
         "categoría": "Vida Cotidiana y Hogar",
-        "verbo_infinitivo": "Empêcher",
+        "Registro": "Estándar",
         "definiciones": [
             {
                 "Término en español": "Impedir / Evitar",
-                "Ejemplo en francés": "La pluie ne doit pas nous empêcher de sortir nous promener.",
-                "Ejemplo en español": "La lluvia no debe impedirnos salir a pasear."
+                "Ejemplo en francés": "La tempête va empêcher les vols de décoller.",
+                "Ejemplo en español": "La tormenta va a impedir que los vuelos despeguen."
             }
         ]
     },
     {
         "Término en francés": "Emporter",
+        "categoría": "Acciones y Movimiento",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Llevarse (un objeto)",
-                "Ejemplo en francés": "Je vais prendre une pizza à emporter.",
-                "Ejemplo en español": "Voy a pedir una pizza para llevar."
+                "Término en español": "Llevarse (un objeto consigo)",
+                "Ejemplo en francés": "N'oublie pas d'emporter ton parapluie, il va pleuvoir.",
+                "Ejemplo en español": "No olvides llevarte tu paraguas, va a llover."
+            },
+            {
+                "Término en español": "Para llevar (comida)",
+                "Ejemplo en francés": "Je voudrais un café pour emporter, s'il vous plaît.",
+                "Ejemplo en español": "Quisiera un café para llevar, por favor."
             }
-        ],
-        "categoría": "Acciones y Movimiento"
+        ]
     },
     {
         "Término en francés": "En haut",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Estándar",
         "definiciones": [
             {
                 "Término en español": "Arriba",
-                "Ejemplo en francés": "Mes clés sont restées en haut, dans la chambre.",
-                "Ejemplo en español": "Mis llaves se quedaron arriba, en la habitación."
+                "Ejemplo en francés": "Les chambres se trouvent en haut de l'escalier.",
+                "Ejemplo en español": "Las habitaciones se encuentran arriba de la escalera."
             }
         ]
     },
     {
         "Término en francés": "En mettant l'accent sur",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Formal",
         "definiciones": [
             {
-                "Término en español": "Poniendo el énfasis en",
-                "Ejemplo en francés": "L'étude se concentre sur les résultats, en mettant l'accent sur l'aspect pratique.",
-                "Ejemplo en español": "El estudio se concentra en los resultados, poniendo el énfasis en el aspecto práctico."
-            },
-            {
-                "Término en español": "Haciendo hincapié en",
-                "Ejemplo en francés": "Il a présenté sa proposition en mettant l'accent sur l'importance de l'innovation.",
-                "Ejemplo en español": "Él presentó su propuesta haciendo hincapié en la importancia de la innovación."
+                "Término en español": "Haciendo hincapié en / Enfocándose en",
+                "Ejemplo en francés": "Le cours a été conçu en mettant l'accent sur la pratique orale.",
+                "Ejemplo en español": "El curso fue diseñado haciendo hincapié en la práctica oral."
             }
         ]
     },
     {
         "Término en francés": "Encadre",
-        "verbo_infinitivo": "Encadrer",
         "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Enmarcar",
-                "Ejemplo en francés": "Il encadre le tableau pour le protéger.",
-                "Ejemplo en español": "Él enmarca el cuadro para protegerlo."
+                "Término en español": "Enmarca / Pone un marco",
+                "Ejemplo en francés": "Il encadre la photo de famille pour l'accrocher au mur.",
+                "Ejemplo en español": "Él enmarca la foto familiar para colgarla en la pared."
             },
             {
-                "Término en español": "Supervisar / Dirigir",
-                "Ejemplo en francés": "Le professeur encadre les étudiants pendant le stage.",
-                "Ejemplo en español": "Le professeur supervisa a los estudiantes durante la pasantía."
+                "Término en español": "Supervisa / Dirige (a un equipo o grupo)",
+                "Ejemplo en francés": "Elle encadre les nouveaux stagiaires dans l'entreprise.",
+                "Ejemplo en español": "Ella supervisa a los nuevos practicantes en la empresa."
             }
         ]
     },
     {
         "Término en francés": "Endommager",
-        "verbo_infinitivo": "Endommager",
         "categoría": "Acciones y Movimiento",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Dañar",
-                "Ejemplo en francés": "La grêle peut endommager la carrosserie de la voiture.",
-                "Ejemplo en español": "El granizo puede dañar la carrocería del coche."
-            },
-            {
-                "Término en español": "Estropear",
-                "Ejemplo en francés": "L'humidité risque d'endommager ces documents importants.",
-                "Ejemplo en español": "La humedad corre el riesgo de estropear estos documentos importantes."
+                "Término en español": "Dañar / Deteriorar",
+                "Ejemplo en francés": "L'eau a réussi à endommager le plancher du sous-sol.",
+                "Ejemplo en español": "El agua logró dañar el piso del sótano."
             }
         ]
     },
     {
         "Término en francés": "Entouré",
         "categoría": "Descripciones y Cualidades",
-        "verbo_infinitivo": "Entourer",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Rodeado",
-                "Ejemplo en francés": "Le château est entouré d'un magnifique jardin.",
-                "Ejemplo en español": "El castillo está rodeado de un jardín magnífico."
+                "Término en español": "Rodeado / Cercado",
+                "Ejemplo en francés": "Le chalet est entouré de grands arbres.",
+                "Ejemplo en español": "La cabaña está rodeada de grandes árboles."
             }
         ]
     },
     {
         "Término en francés": "Épais",
         "categoría": "Descripciones y Cualidades",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Espeso / Grueso",
-                "Ejemplo en francés": "En hiver, je porte toujours un pull en laine très épais.",
-                "Ejemplo en español": "En invierno, siempre llevo un jersey de lana muy grueso."
+                "Término en español": "Grueso",
+                "Ejemplo en francés": "Il porte un manteau très épais pour affronter l'hiver.",
+                "Ejemplo en español": "Lleva un abrigo muy grueso para enfrentar el invierno."
+            },
+            {
+                "Término en español": "Espeso / Denso",
+                "Ejemplo en francés": "Un brouillard épais recouvre la route ce matin.",
+                "Ejemplo en español": "Una niebla espesa cubre la carretera esta mañana."
             }
         ]
     },
     {
         "Término en francés": "Essayer",
         "categoría": "Acciones y Movimiento",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Probar / Intentar",
-                "Ejemplo en francés": "Tu devrais essayer cette nouvelle recette de cuisine.",
-                "Ejemplo en español": "Deberías probar esta nueva receta de cocina."
+                "Término en español": "Intentar / Tratar de",
+                "Ejemplo en francés": "Je vais essayer de terminer ce travail avant midi.",
+                "Ejemplo en español": "Voy a intentar terminar este trabajo antes del mediodía."
+            },
+            {
+                "Término en español": "Probarse (ropa) / Probar (un aparato)",
+                "Ejemplo en francés": "Tu devrais essayer ces bottes avant de les acheter.",
+                "Ejemplo en español": "Deberías probarte estas botas antes de comprarlas."
             }
         ]
     },
     {
         "Término en francés": "Éteint",
         "categoría": "Vida Cotidiana y Hogar",
-        "verbo_infinitivo": "Éteindre",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Apagar",
-                "Ejemplo en francés": "N'oublie pas d'éteindre la lumière en partant.",
-                "Ejemplo en español": "No olvides apagar la luz al marcharte."
+                "Término en español": "Apagado",
+                "Ejemplo en francés": "L'écran de l'ordinateur est resté éteint.",
+                "Ejemplo en español": "La pantalla de la computadora se quedó apagada."
+            },
+            {
+                "Término en español": "Extinto / Apagado (fuego o volcán)",
+                "Ejemplo en francés": "Le feu de camp est complètement éteint.",
+                "Ejemplo en español": "La fogata está completamente apagada."
             }
         ]
     },
     {
         "Término en francés": "Être en mesure de",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Formal",
         "definiciones": [
             {
                 "Término en español": "Estar en condiciones de / Ser capaz de",
-                "Ejemplo en francés": "Je ne suis pas en mesure de te répondre tout de suite.",
-                "Ejemplo en español": "No estoy en condiciones de responderte de inmediato."
+                "Ejemplo en francés": "Nous serons en mesure de livrer la commande vendredi.",
+                "Ejemplo en español": "Estaremos en condiciones de entregar el pedido el viernes."
             }
         ]
     },
     {
         "Término en francés": "Être sur le point de",
         "categoría": "Tiempo y Frecuencia",
+        "Registro": "Estándar",
         "definiciones": [
             {
                 "Término en español": "Estar a punto de",
-                "Ejemplo en francés": "Je suis sur le point de sortir, rappelle-moi plus tard.",
-                "Ejemplo en español": "Estoy a punto de salir, llámame más tarde."
+                "Ejemplo en francés": "Le train est sur le point de partir.",
+                "Ejemplo en español": "El train está a punto de salir."
             }
         ]
     },
     {
         "Término en francés": "Étui",
         "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Estuche (m.) / Funda (f.)",
-                "Ejemplo en francés": "N'oublie pas de ranger tes lunettes dans leur étui.",
-                "Ejemplo en español": "No olvides guardar tus gafas en su estuche."
+                "Término en español": "Funda / Estuche",
+                "Ejemplo en francés": "J'ai rangé mes lunettes dans leur étui.",
+                "Ejemplo en español": "Guardé mis lentes en su estuche."
             }
         ]
     },
     {
         "Término en francés": "Eux",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Estándar",
         "definiciones": [
             {
                 "Término en español": "Ellos (pronombre tónico)",
-                "Ejemplo en francés": "Je ne veux pas partir sans eux, ils sont mes meilleurs amis.",
-                "Ejemplo en español": "No quiero irme sin ellos, son mis mejores amigos."
+                "Ejemplo en francés": "Je pars en voyage avec eux la semaine prochaine.",
+                "Ejemplo en español": "Me voy de viaje con ellos la próxima semana."
             }
         ]
     },
     {
         "Término en francés": "Facultatif",
         "categoría": "Descripciones y Cualidades",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Opcional / Facultativo",
-                "Ejemplo en francés": "Le cours de dessin est facultatif pour les élèves de terminale.",
-                "Ejemplo en español": "La clase de dibujo es opcional para los alumnos de último año."
+                "Término en español": "Opcional",
+                "Ejemplo en francés": "La présence à cet atelier est tout à fait facultative.",
+                "Ejemplo en español": "La asistencia a este taller es completamente opcional."
             }
         ]
     },
     {
         "Término en francés": "Frais",
         "categoría": "Descripciones y Cualidades",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Fresco / Reciente",
-                "Ejemplo en francés": "J'aime aller chercher du pain frais tous les matins.",
-                "Ejemplo en español": "Me gusta ir a buscar pan fresco todas las mañanas."
+                "Término en español": "Fresco (alimento o clima)",
+                "Ejemplo en francés": "J'achète du poisson frais au marché local.",
+                "Ejemplo en español": "Compro pescado fresco en el mercado local."
+            },
+            {
+                "Término en español": "Gastos / Costos",
+                "Ejemplo en francés": "L'entreprise rembourse les frais de déplacement.",
+                "Ejemplo en español": "La empresa reembolsa los gastos de viaje."
             }
         ]
     },
     {
         "Término en francés": "Frayeur",
         "categoría": "Salud, Bienestar y Emociones",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Susto / Pavor",
-                "Ejemplo en francés": "J'ai eu une grande frayeur quand le chat a sauté.",
-                "Ejemplo en español": "Me llevé un gran susto cuando el gato saltó."
+                "Término en español": "Susto / Espanto",
+                "Ejemplo en francés": "Ce coup de klaxon m'a causé une belle frayeur.",
+                "Ejemplo en español": "Ese bocinazo me causó un buen susto."
             }
         ]
     },
     {
         "Término en francés": "Glace",
         "categoría": "Alimentación y Gastronomía",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Hielo (m.) / Helado (m.) / Espejo (m.)",
-                "Ejemplo en francés": "Voulez-vous un peu de glace dans votre boisson ?",
-                "Ejemplo en español": "¿Quiere un poco de hielo en su bebida?"
+                "Término en español": "Hielo",
+                "Ejemplo en francés": "Attention à la glace noire sur la chaussée.",
+                "Ejemplo en español": "Cuidado con el hielo negro sobre la calzada."
+            },
+            {
+                "Término en español": "Helado",
+                "Ejemplo en francés": "Les enfants mangent une glace à la vanille.",
+                "Ejemplo en español": "Los niños comen un helado de vainilla."
             }
         ]
     },
     {
         "Término en francés": "Glissant",
         "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Resbaladizo",
-                "Ejemplo en francés": "Attention, le sol est mouillé et très glissant.",
-                "Ejemplo en español": "Cuidado, el suelo está mojado y muy resbaladizo."
+                "Término en español": "Resbaladizo / Resbaloso",
+                "Ejemplo en francés": "Le plancher mouillé est très glissant.",
+                "Ejemplo en español": "El piso mojado está muy resbaloso."
             }
         ]
     },
     {
         "Término en francés": "Gourmand",
         "categoría": "Alimentación y Gastronomía",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Goloso (masculino)",
-                "Ejemplo en francés": "Mon fils est très gourmand, il adore les pâtisseries.",
-                "Ejemplo en español": "Mi hijo es muy goloso, le encantan los dulces."
+                "Término en español": "Goloso / Amante del buen comer",
+                "Ejemplo en francés": "Il est très gourmand et ne refuse jamais un dessert.",
+                "Ejemplo en español": "Es muy goloso y nunca rechaza un postre."
+            },
+            {
+                "Término en español": "Que consume mucho (energía o recursos)",
+                "Ejemplo en francés": "Cette application est trop gourmande en batterie.",
+                "Ejemplo en español": "Esta aplicación consume demasiada batería."
             }
         ]
     },
     {
         "Término en francés": "Goûter",
+        "categoría": "Alimentación y Gastronomía",
+        "Registro": "Estándar",
         "definiciones": [
             {
                 "Término en español": "Probar / Saborear",
-                "Ejemplo en francés": "Tu veux goûter ce gâteau ? Il est délicieux.",
-                "Ejemplo en español": "¿Quieres probar este pastel? Está delicioso."
+                "Ejemplo en francés": "Viens goûter cette sauce pour voir si elle manque de sel.",
+                "Ejemplo en español": "Ven a probar esta salsa para ver si le falta sal."
             },
             {
-                "Término en español": "Merendar",
-                "Ejemplo en francés": "Les enfants vont goûter después del école.",
-                "Ejemplo en español": "Los niños van a merendar después del colegio."
+                "Término en español": "Merienda / Merendar",
+                "Ejemplo en francés": "Les enfants prennent leur goûter après l'école.",
+                "Ejemplo en español": "Los niños toman su merienda después de la escuela."
             }
-        ],
-        "categoría": "Alimentación y Gastronomía"
+        ]
     },
     {
         "Término en francés": "Gros",
         "categoría": "Descripciones y Cualidades",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Gordo / Grande",
-                "Ejemplo en francés": "Il y a un gros problème que nous devons résoudre rapidement.",
-                "Ejemplo en español": "Hay un gran problema que debemos resolver rápidamente."
+                "Término en español": "Grande / Grueso",
+                "Ejemplo en francés": "Il a déposé un gros colis sur la table.",
+                "Ejemplo en español": "Puso un paquete grande sobre la mesa."
+            },
+            {
+                "Término en español": "Gordo",
+                "Ejemplo en francés": "Le vétérinaire a dit que ce chat était un peu trop gros.",
+                "Ejemplo en español": "El veterinario dijo que este gato estaba un poco demasiado gordo."
             }
         ]
     },
     {
         "Término en francés": "Hâte",
         "categoría": "Salud, Bienestar y Emociones",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Prisa",
-                "Ejemplo en francés": "J'ai hâte de te voir demain.",
-                "Ejemplo en español": "Tengo hâte (muchas ganas) de verte mañana."
+                "Término en español": "Prisa / Apuro",
+                "Ejemplo en francés": "Il est parti en toute hâte pour ne pas rater son bus.",
+                "Ejemplo en español": "Se fue a toda prisa para no perder su autobús."
             },
             {
-                "Término en español": "Precipitación",
-                "Ejemplo en francés": "Il a fait son travail avec trop de hâte.",
-                "Ejemplo en español": "Hizo su trabajo con demasiada precipitación."
+                "Término en español": "Ganas / Ansias (avoir hâte de)",
+                "Ejemplo en francés": "J'ai hâte de commencer mes vacances d'été.",
+                "Ejemplo en español": "Tengo muchas ganas de comenzar mis vacaciones de verano."
             }
         ]
     },
     {
         "Término en francés": "Haut",
         "categoría": "Descripciones y Cualidades",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Alto",
-                "Ejemplo en francés": "C'est un bâtiment très haut avec une vue magnifique.",
-                "Ejemplo en español": "Es un edificio muy alto con una vista magnífica."
+                "Término en español": "Alto / Elevado",
+                "Ejemplo en francés": "Cet édifice est très haut et visible de loin.",
+                "Ejemplo en español": "Este edificio es muy alto y visible desde lejos."
             },
             {
-                "Término en español": "Parte de arriba / Top",
-                "Ejemplo en francés": "J'aime beaucoup le haut que tu portes aujourd'hui.",
-                "Ejemplo en español": "Me gusta mucho la parte de arriba que llevas hoy."
+                "Término en español": "Parte superior / Parte de arriba",
+                "Ejemplo en francés": "Range ce dossier tout en haut de l'étagère.",
+                "Ejemplo en español": "Guarda esta carpeta en la parte más alta del estante."
             }
         ]
     },
     {
         "Término en francés": "Hors",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Estándar",
         "definiciones": [
             {
                 "Término en español": "Fuera de",
-                "Ejemplo en francés": "Il est resté hors de la maison pendant toute la journée.",
-                "Ejemplo en español": "Él se quedó fuera de la casa durante todo el día."
+                "Ejemplo en francés": "Le parc d'attractions se trouve hors de la ville.",
+                "Ejemplo en español": "El parque de atracciones se encuentra fuera de la ciudad."
             }
         ]
     },
     {
         "Término en francés": "Il faut qu'il y ait",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Formal",
         "definiciones": [
             {
-                "Término en español": "Es necesario que haya",
-                "Ejemplo en francés": "Il faut qu'il y ait une meilleure communication entre les équipes.",
-                "Ejemplo en español": "Es necesario que haya una mejor comunicación entre los equipos."
-            },
-            {
-                "Término en español": "Debe haber",
-                "Ejemplo en francés": "Pour réussir ce projet, il faut qu'il y ait de la motivation.",
-                "Ejemplo en español": "Para que este proyecto tenga éxito, debe haber motivación."
+                "Término en español": "Es necesario que haya / Debe haber",
+                "Ejemplo en francés": "Il faut qu'il y ait une issue de secours dans la salle.",
+                "Ejemplo en español": "Es necesario que haya una salida de emergencia en la sala."
             }
         ]
     },
     {
         "Término en francés": "Il n'y a plus",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Ya no hay",
-                "Ejemplo en francés": "Il n'y a plus de pain dans la cuisine.",
-                "Ejemplo en español": "Ya no hay pan en la cocina."
+                "Término en español": "Ya no hay / Ya no queda",
+                "Ejemplo en francés": "Il n'y a plus de lait dans le réfrigérateur.",
+                "Ejemplo en español": "Ya no queda leche en el refrigerador."
             }
         ]
     },
     {
         "Término en francés": "Inclure",
         "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Incluir",
-                "Ejemplo en francés": "Le prix total inclut les taxes et les frais de livraison.",
-                "Ejemplo en español": "El precio total incluye los impuestos y los gastos de envío."
-            },
-            {
-                "Término en español": "Abarcar (dependiendo del contexto)",
-                "Ejemplo en francés": "Son domaine d'expertise inclut plusieurs disciplines scientifiques.",
-                "Ejemplo en español": "Su área de especialización abarca varias disciplinas científicas."
+                "Término en español": "Incluir / Adjuntar",
+                "Ejemplo en francés": "N'oubliez pas d'inclure les pièces justificatives dans votre dossier.",
+                "Ejemplo en español": "No olvide incluir los documentos de respaldo en su expediente."
             }
         ]
     },
     {
         "Término en francés": "Interagir",
         "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
         "definiciones": [
             {
                 "Término en español": "Interactuar",
-                "Ejemplo en francés": "Les enfants apprennent à interagir avec les autres à l'école.",
-                "Ejemplo en español": "Los niños aprenden a interactuar con los demás en la escuela."
+                "Ejemplo en francés": "Cette application permet aux étudiants d'interagir facilement en ligne.",
+                "Ejemplo en español": "Esta aplicación permite a los estudiantes interactuar fácilmente en línea."
             }
         ]
     },
     {
         "Término en francés": "Je me suis rendu compte (que/de)",
         "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Me di cuenta (de que)",
-                "Ejemplo en francés": "Je me suis rendu compte que j'avais oublié mon portefeuille à la maison.",
-                "Ejemplo en español": "Me di cuenta de que había olvidado mi billetera en casa."
+                "Término en español": "Me di cuenta (de que/de)",
+                "Ejemplo en francés": "Je me suis rendu compte que j'avais laissé mes clés à la maison.",
+                "Ejemplo en español": "Me di cuenta de que había dejado mis llaves en la casa."
             }
         ]
     },
     {
         "Término en francés": "Je veux bien",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Acepto / Me gustaría",
-                "Ejemplo en francés": "Si tu as du café en trop, je veux bien une tasse.",
-                "Ejemplo en español": "Si te sobra café, acepto una taza."
+                "Término en español": "De acuerdo / Me gustaría / Con gusto",
+                "Ejemplo en francés": "Tu veux un café ? Oui, je veux bien, merci.",
+                "Ejemplo en español": "¿Quieres un café? Sí, con gusto, gracias."
             }
         ]
     },
     {
         "Término en francés": "Joindre",
         "categoría": "Acciones y Movimiento",
-        "verbo_infinitivo": "Joindre",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Contactar / Localizar",
-                "Ejemplo en francés": "Je n'arrive pas à le joindre sur son portable.",
-                "Ejemplo en español": "No logro localizarlo en su móvil."
+                "Término en español": "Contactar / Localizar (a alguien)",
+                "Ejemplo en francés": "Vous pouvez me joindre par courriel ou par téléphone.",
+                "Ejemplo en español": "Puede contactarme por correo electrónico o por teléfono."
             },
             {
-                "Término en español": "Adjuntar",
-                "Ejemplo en francés": "N'oubliez pas de joindre votre CV à l'e-mail.",
-                "Ejemplo en español": "No olvide adjuntar su CV al correo electrónico."
+                "Término en español": "Adjuntar / Unir (documentos u objetos)",
+                "Ejemplo en francés": "Veuillez joindre une copie de votre permis de conduire.",
+                "Ejemplo en español": "Por favor adjunte una copia de su licencia de conducir."
             }
         ]
     },
     {
         "Término en francés": "Joint",
         "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Adjunto",
-                "Ejemplo en francés": "Veuillez trouver le document joint à ce message.",
-                "Ejemplo en español": "Por favor, encuentre el documento adjunto a este mensaje."
+                "Término en español": "Adjunto / Unido",
+                "Ejemplo en francés": "Veuillez consulter le document joint pour plus de détails.",
+                "Ejemplo en español": "Por favor consulte el documento adjunto para más detalles."
             },
             {
-                "Término en español": "Junta / Sello",
-                "Ejemplo en francés": "Il faut changer le joint du robinet car il fuit.",
-                "Ejemplo en español": "Hay que cambiar la junta del grifo porque gotea."
+                "Término en español": "Junta / Sello (mecánica o fontanería)",
+                "Ejemplo en francés": "Le plombier doit remplacer le joint du robinet qui fuit.",
+                "Ejemplo en español": "El plomero debe reemplazar la junta del grifo que gotea."
             }
         ]
     },
     {
         "Término en francés": "Léger",
         "categoría": "Descripciones y Cualidades",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Ligero / Leve",
-                "Ejemplo en francés": "Ce bagage est très léger, je peux le porter facilement.",
-                "Ejemplo en español": "Este equipaje es muy ligero, puedo llevarlo fácilmente."
+                "Término en español": "Ligero / Liviano (poco peso)",
+                "Ejemplo en francés": "Ce manteau est très léger mais protège bien du vent.",
+                "Ejemplo en español": "Este abrigo es muy ligero pero protege bien del viento."
+            },
+            {
+                "Término en español": "Leve / Suave (intensidad)",
+                "Ejemplo en francés": "Il a ressenti une légère douleur au genou après la course.",
+                "Ejemplo en español": "Sintió un leve dolor en la rodilla después de correr."
             }
         ]
     },
     {
         "Término en francés": "Leur",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Su / Sus (de ellos/ellas)",
-                "Ejemplo en francés": "Les voisins ont repeint leur façade pendant l'été.",
-                "Ejemplo en español": "Los vecinos pintaron su fachada durante el verano."
+                "Término en español": "Su / Sus (posesivo)",
+                "Ejemplo en francés": "Ils ont garé leur voiture devant la maison.",
+                "Ejemplo en español": "Ellos estacionaron su carro frente a la casa."
+            },
+            {
+                "Término en español": "Les / A ellos (pronombre indirecto)",
+                "Ejemplo en francés": "Je leur ai envoyé un courriel hier soir.",
+                "Ejemplo en español": "Les envié un correo electrónico anoche."
             }
         ]
     },
     {
         "Término en francés": "Long",
         "categoría": "Descripciones y Cualidades",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Largo",
-                "Ejemplo en francés": "Le trajet en train a été plus long que prévu.",
-                "Ejemplo en español": "El trayecto en tren fue más largo de lo previsto."
+                "Término en español": "Largo (longitud o distancia)",
+                "Ejemplo en francés": "C'est un long couloir avec beaucoup de portes.",
+                "Ejemplo en español": "Es un pasillo largo con muchas puertas."
+            },
+            {
+                "Término en español": "Largo / Demorado (duración o tiempo)",
+                "Ejemplo en francés": "Le trajet en autobus a été très long.",
+                "Ejemplo en español": "El viaje en autobús fue muy largo."
             }
         ]
     },
     {
         "Término en francés": "Longueur",
         "categoría": "Descripciones y Cualidades",
+        "Registro": "Estándar",
         "definiciones": [
             {
                 "Término en español": "Longitud / Largo",
@@ -1583,1111 +1784,1320 @@
                 "Ejemplo en español": "¿Cuál es la longitud de esta mesa?"
             },
             {
-                "Término en español": "Duración / Extensión",
-                "Ejemplo en francés": "La longueur du film a fatigué les spectateurs.",
-                "Ejemplo en español": "La duración de la película cansó a los espectadores."
+                "Término en español": "Lentitud / Prolongación tediosa",
+                "Ejemplo en francés": "Il y a quelques longueurs dans la seconde partie du rapport.",
+                "Ejemplo en español": "Hay cierta lentitud en la segunda parte del informe."
             }
         ]
     },
     {
         "Término en francés": "Lutins",
         "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
         "definiciones": [
             {
                 "Término en español": "Duendes / Gnomos",
-                "Ejemplo en francés": "Les lutins aident le Père Noël à préparer les cadeaux.",
-                "Ejemplo en español": "Los duendes ayudan a Papá Noel a preparar los regalos."
+                "Ejemplo en francés": "Les enfants aiment écouter des histoires de lutins magiques.",
+                "Ejemplo en español": "A los niños les gusta escuchar historias de duendes mágicos."
             }
         ]
     },
     {
         "Término en francés": "Malin",
         "categoría": "Descripciones y Cualidades",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Listo / Astuto",
-                "Ejemplo en francés": "Il a été assez malin pour trouver une solution originale.",
-                "Ejemplo en español": "Fue lo suficientemente astuto para encontrar una solución original."
+                "Término en español": "Listo / Astuto / Ingenioso",
+                "Ejemplo en francés": "C'est une solution très maline pour économiser du temps.",
+                "Ejemplo en español": "Es una solución muy astuta para ahorrar tiempo."
+            },
+            {
+                "Término en español": "Maligno (en medicina o sentido moral)",
+                "Ejemplo en francés": "Les résultats montrent qu'il ne s'agit pas d'une tumeur maligne.",
+                "Ejemplo en español": "Los resultados muestran que no se trata de un tumor maligno."
             }
         ]
     },
     {
         "Término en francés": "Maniable",
         "categoría": "Descripciones y Cualidades",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Manejable",
-                "Ejemplo en francés": "Cette petite voiture est très maniable en ville.",
-                "Ejemplo en español": "Este coche pequeño es muy manejable en la ciudad."
+                "Término en español": "Manejable / Fácil de usar o manipular",
+                "Ejemplo en francés": "Cet outil est léger et très maniable.",
+                "Ejemplo en español": "Esta herramienta es liviana y muy manejable."
+            },
+            {
+                "Término en español": "Dócil / Fácil de tratar (persona)",
+                "Ejemplo en francés": "C'est une personne compréhensive et maniable dans les négociations.",
+                "Ejemplo en español": "Es una persona comprensiva y dócil en las negociaciones."
             }
         ]
     },
     {
         "Término en francés": "Même seul",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Estándar",
         "definiciones": [
             {
                 "Término en español": "Incluso solo / Aun solo",
-                "Ejemplo en francés": "Même seul chez lui, il préfère cuisiner de vrais repas.",
-                "Ejemplo en español": "Incluso solo en su casa, prefiere cocinar comida de verdad."
+                "Ejemplo en francés": "Même seul, il est capable de gérer toute la logistique.",
+                "Ejemplo en español": "Incluso solo, es capaz de gestionar toda la logística."
             }
         ]
     },
     {
         "Término en francés": "Même si",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Aunque / Aun si",
-                "Ejemplo en francés": "Je viendrai même s'il pleut.",
-                "Ejemplo en español": "Vendré aunque llueva."
+                "Término en español": "Aunque / Incluso si",
+                "Ejemplo en francés": "Je vais y aller même s'il pleut beaucoup.",
+                "Ejemplo en español": "Voy a ir aunque llueva mucho."
             }
         ]
     },
     {
         "Término en francés": "Mettre à profit",
         "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
         "definiciones": [
             {
-                "Término en español": "Aprovechar",
-                "Ejemplo en francés": "Il faut mettre à profit toutes les opportunités d'apprentissage.",
-                "Ejemplo en español": "Hay que aprovechar todas las oportunidades de aprendizaje."
-            },
-            {
-                "Término en español": "Sacar partido (de)",
-                "Ejemplo en francés": "Elle a su mettre à profit son expérience passée dans son nouveau rôle.",
-                "Ejemplo en español": "Ella supo sacar partido de su experiencia pasada en su nuevo rol."
+                "Término en español": "Aprovechar / Sacar provecho de",
+                "Ejemplo en francés": "Nous devons mettre à profit ce temps pour réviser le plan.",
+                "Ejemplo en español": "Debemos aprovechar este tiempo para revisar el plan."
             }
         ]
     },
     {
         "Término en francés": "Milieu",
         "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Medio",
-                "Ejemplo en francés": "Le milieu aquatique est essentiel à la survie de nombreuses espèces.",
-                "Ejemplo en español": "El medio acuático es esencial para la supervivencia de muchas especies."
+                "Término en español": "Medio / Centro (posición)",
+                "Ejemplo en francés": "Il a placé le document au milieu de la table.",
+                "Ejemplo en español": "Puso el documento en el medio de la mesa."
             },
             {
-                "Término en español": "Ambiente / Entorno",
-                "Ejemplo en francés": "Il a grandi dans un milieu très artistique et stimulant.",
-                "Ejemplo en español": "Creció en un ambiente muy artístico y estimulante."
+                "Término en español": "Entorno / Ámbito / Ambiente",
+                "Ejemplo en francés": "Il s'adapte très bien à son nouveau milieu de travail.",
+                "Ejemplo en español": "Se adapta muy bien a su nuevo entorno de trabajo."
             }
         ]
     },
     {
         "Término en francés": "Moi, ce qui m'a étonnée",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "A mí, lo que me sorprendió",
-                "Ejemplo en francés": "Moi, ce qui m'a étonnée, c'est la rapidité de sa réaction.",
-                "Ejemplo en español": "A mí, lo que me sorprendió, fue la rapidez de su reacción."
+                "Término en español": "A mí, lo que me sorprendió / extrañó",
+                "Ejemplo en francés": "Moi, ce qui m'a étonnée, c'est la rapidité de leur réponse.",
+                "Ejemplo en español": "A mí, lo que me sorprendió, fue la rapidez de su respuesta."
             }
         ]
     },
     {
         "Término en francés": "N'importe comment",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "De cualquier manera",
-                "Ejemplo en francés": "Il a fait son travail n'importe comment, sans aucune attention aux détails.",
-                "Ejemplo en español": "Hizo su trabajo de cualquier manera, sin ninguna atención a los detalles."
+                "Término en español": "De cualquier manera / Como sea",
+                "Ejemplo en francés": "Tu peux organiser ces dossiers n'importe comment pour l'instant.",
+                "Ejemplo en español": "Puedes organizar estas carpetas de cualquier manera por ahora."
+            },
+            {
+                "Término en español": "Al trancazo / A la ligera / Mal hecho",
+                "Ejemplo en francés": "Ne fais pas ce travail n'importe comment, prends ton temps.",
+                "Ejemplo en español": "No hagas este trabajo al trancazo, tómate tu tiempo."
             }
         ]
     },
     {
-        "Término en francés": "N'importe oú",
+        "Término en francés": "N'importe où",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "En cualquier lugar",
-                "Ejemplo en francés": "On peut trouver de l'eau potable n'importe où dans cette ville.",
-                "Ejemplo en español": "Se puede encontrar agua potable en cualquier lugar de esta ciudad."
+                "Término en español": "En cualquier lugar / En donde sea",
+                "Ejemplo en francés": "Tu peux t'asseoir n'importe où dans la salle.",
+                "Ejemplo en español": "Puedes sentarte en cualquier lugar de la sala."
+            },
+            {
+                "Término en español": "A cualquier parte",
+                "Ejemplo en francés": "Je suis prêt à aller n'importe où pour ce projet.",
+                "Ejemplo en español": "Estoy listo para ir a cualquier parte por este proyecto."
             }
         ]
     },
     {
         "Término en francés": "N'importe quand",
         "categoría": "Tiempo y Frecuencia",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "En cualquier momento",
-                "Ejemplo en francés": "Appelez-moi n'importe quand si vous avez besoin d'aide.",
-                "Ejemplo en español": "Llámeme en cualquier momento si necesita ayuda."
+                "Término en español": "A cualquier hora / En cualquier momento",
+                "Ejemplo en francés": "Tu peux m'appeler n'importe quand si tu as des questions.",
+                "Ejemplo en español": "Puedes llamarme en cualquier momento si tienes preguntas."
             }
         ]
     },
     {
         "Término en francés": "N'importe quel",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Cualquier (masculino singular)",
-                "Ejemplo en francés": "Vous pouvez choisir n'importe quel livre sur cette étagère.",
-                "Ejemplo en español": "Puedes elegir cualquier libro de este estante."
+                "Término en español": "Cualquier / Cualquiera (masculino singular)",
+                "Ejemplo en francés": "Prends n'importe quel crayon sur le bureau.",
+                "Ejemplo en español": "Toma cualquier lápiz sobre el escritorio."
             }
         ]
     },
     {
         "Término en francés": "N'importe quelle",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Cualquier (femenino singular)",
-                "Ejemplo en francés": "Nous accepterons n'importe quelle proposition raisonnable.",
-                "Ejemplo en español": "Aceptaremos cualquier propuesta razonable."
+                "Término en español": "Cualquier / Cualquiera (femenino singular)",
+                "Ejemplo en francés": "Choisis n'importe quelle option dans la liste.",
+                "Ejemplo en español": "Elige cualquier opción de la lista."
             }
         ]
     },
     {
         "Término en francés": "N'importe quelles",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Cualesquiera (femenino plural)",
-                "Ejemplo en francés": "N'importe quelles conditions seront acceptées pour la paix.",
-                "Ejemplo en español": "Cualesquiera condiciones serán aceptadas para la paz."
+                "Término en español": "Cualesquiera / Cualquier (femenino plural)",
+                "Ejemplo en francés": "Tu peux utiliser n'importe quelles clés parmi celles-ci.",
+                "Ejemplo en español": "Puedes usar cualesquiera llaves de estas."
             }
         ]
     },
     {
         "Término en francés": "N'importe quels",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Cualesquiera (masculino plural)",
-                "Ejemplo en francés": "N'importe quels problèmes seront résolus par l'équipe.",
-                "Ejemplo en español": "Cualesquiera problemas serán resueltos por el equipo."
+                "Término en español": "Cualesquiera / Cualquier (masculino plural)",
+                "Ejemplo en francés": "N'importe quels documents officiels feront l'affaire.",
+                "Ejemplo en español": "Cualesquiera documentos oficiales servirán."
             }
         ]
     },
     {
         "Término en francés": "N'importe qui",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Cualquiera (persona)",
-                "Ejemplo en francés": "N'importe qui peut apprendre une langue avec de la pratique.",
-                "Ejemplo en español": "Cualquiera puede aprender un idioma con práctica."
+                "Término en español": "Cualquiera / Quien sea",
+                "Ejemplo en francés": "N'importe qui peut réussir cet exercice avec un peu d'entraînement.",
+                "Ejemplo en español": "Cualquiera puede lograr este ejercicio con un poco de práctica."
             }
         ]
     },
     {
         "Término en francés": "N'importe quoi",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Estándar",
         "definiciones": [
             {
                 "Término en español": "Cualquier cosa",
-                "Ejemplo en francés": "Il mange n'importe quoi quand il a faim.",
-                "Ejemplo en español": "Él come cualquier cosa cuando tiene hambre."
+                "Ejemplo en francés": "Dis-moi si tu as besoin de n'importe quoi.",
+                "Ejemplo en español": "Dime si necesitas cualquier cosa."
             },
             {
-                "Término en español": "Tonterías / disparates (en exclamación)",
-                "Ejemplo en francés": "Arrête de dire n'importe quoi!",
-                "Ejemplo en español": "¡Deja de decir tonterías!"
+                "Término en español": "Tonterías / Disparates",
+                "Ejemplo en francés": "Ce qu'il raconte, c'est du n'importe quoi.",
+                "Ejemplo en español": "Lo que cuenta son puras tonterías."
             }
         ]
     },
     {
         "Término en francés": "Nauséabond",
         "categoría": "Descripciones y Cualidades",
+        "Registro": "Formal",
         "definiciones": [
             {
-                "Término en español": "Nauseabundo / Maloliente",
-                "Ejemplo en francés": "Une odeur nauséabonde se dégageait de la vieille usine.",
-                "Ejemplo en español": "Un olor nauseabundo emanaba de la vieja fábrica."
+                "Término en español": "Nauseabundo / Fétido / Maloliente",
+                "Ejemplo en francés": "Une odeur nauséabonde s'échappe de cette ruelle.",
+                "Ejemplo en español": "Un olor nauseabundo sale de este callejón."
             }
         ]
     },
     {
         "Término en francés": "Ouvrable",
         "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
         "definiciones": [
             {
-                "Término en español": "Laborable / Hábil",
-                "Ejemplo en francés": "Le colis sera livré dans un délai de trois jours ouvrables.",
-                "Ejemplo en español": "El paquete se entregará en un plazo de tres días laborables."
+                "Término en español": "Laborable / Hábil (día de trabajo)",
+                "Ejemplo en francés": "La commande sera expédiée sous trois jours ouvrables.",
+                "Ejemplo en español": "El pedido será despachado en tres días laborables."
             }
         ]
     },
     {
         "Término en francés": "Par la suite",
         "categoría": "Tiempo y Frecuencia",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Más tarde / Posteriormente",
-                "Ejemplo en francés": "Il a commencé comme stagiaire et est devenu directeur par la suite.",
-                "Ejemplo en español": "Empezó como pasante y posteriormente se convirtió en director."
+                "Término en español": "Posteriormente / Más adelante / Después",
+                "Ejemplo en francés": "Nous analyserons les résultats par la suite.",
+                "Ejemplo en español": "Analizaremos los resultados más adelante."
             }
         ]
     },
     {
         "Término en francés": "Par rapport à",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Con respecto a",
-                "Ejemplo en francés": "Il a une attitude différente par rapport à l'année dernière.",
-                "Ejemplo en español": "Él tiene una actitud diferente con respecto al año pasado."
+                "Término en español": "En comparación con / Respecto a",
+                "Ejemplo en francés": "Cette option est plus rentable par rapport à la première.",
+                "Ejemplo en español": "Esta opción es más rentable en comparación con la primera."
             },
             {
-                "Término en español": "En comparación con",
-                "Ejemplo en francés": "Le coût est faible par rapport aux bénéfices attendus.",
-                "Ejemplo en español": "El costo es bajo en comparación con los beneficios esperados."
+                "Término en español": "Con relación a / Respecto de",
+                "Ejemplo en francés": "Je t'appelle par rapport à notre discussion d'hier.",
+                "Ejemplo en español": "Te llamo con relación a nuestra conversación de ayer."
             }
         ]
     },
     {
         "Término en francés": "Parcourir",
         "categoría": "Acciones y Movimiento",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Recorrer / Viajar por",
-                "Ejemplo en francés": "Nous avons parcouru tout le pays en train.",
-                "Ejemplo en español": "Recorrimos todo el país en tren."
+                "Término en español": "Recorrer (distancias o caminos)",
+                "Ejemplo en francés": "Il doit parcourir cinquante kilomètres chaque matin pour aller au bureau.",
+                "Ejemplo en español": "Debe recorrer cincuenta kilómetros cada mañana para ir a la oficina."
             },
             {
-                "Término en español": "Echar un vistazo / Hojear",
-                "Ejemplo en francés": "Je vais parcourir ce document avant la réunion.",
-                "Ejemplo en español": "Voy a echar un vistazo a este documento antes de la reunión."
+                "Término en español": "Echar un vistazo / Ojear (un documento o texto)",
+                "Ejemplo en francés": "J'ai pris le temps de parcourir l'article rapidement.",
+                "Ejemplo en español": "Me tomé el tiempo de ojear el artículo rápidamente."
             }
         ]
     },
     {
         "Término en francés": "Pas cher",
         "categoría": "Descripciones y Cualidades",
+        "Registro": "Estándar",
         "definiciones": [
             {
                 "Término en español": "Barato / Económico",
-                "Ejemplo en francés": "On a trouvé un petit restaurant pas cher près de la gare.",
-                "Ejemplo en español": "Encontramos un restaurante pequeño y barato cerca de la estación."
+                "Ejemplo en francés": "Nous avons trouvé un restaurant pas cher près du centre.",
+                "Ejemplo en español": "Encontramos un restaurante económico cerca del centro."
             }
         ]
     },
     {
         "Término en francés": "Performant",
         "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
         "definiciones": [
             {
                 "Término en español": "Eficiente / De alto rendimiento",
-                "Ejemplo en francés": "Nous avons besoin d'un ordinateur plus performant pour le montage vidéo.",
-                "Ejemplo en español": "Necesitamos un ordenador más eficiente para el montaje de vídeo."
+                "Ejemplo en francés": "Ce nouveau logiciel est particulièrement performant.",
+                "Ejemplo en español": "Este nuevo programa informático es particularmente eficiente."
             }
         ]
     },
     {
         "Término en francés": "Plat",
         "categoría": "Descripciones y Cualidades",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Plato (m.) / Plano (adj.)",
-                "Ejemplo en francés": "La Terre n'est pas plate, mais ce terrain l'est.",
-                "Ejemplo en español": "La Tierra no es plana, pero este terreno sí lo es."
+                "Término en español": "Plano / Llano",
+                "Ejemplo en francés": "Le terrain est plat, ce qui facilite la construction.",
+                "Ejemplo en español": "El terreno es plano, lo que facilita la construcción."
+            },
+            {
+                "Término en español": "Plato (comida o vajilla)",
+                "Ejemplo en francés": "C'est un plat traditionnel très apprécié en hiver.",
+                "Ejemplo en español": "Es un plato tradicional muy apreciado en invierno."
             }
         ]
     },
     {
         "Término en francés": "Pointu",
         "categoría": "Descripciones y Cualidades",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Puntiagudo",
-                "Ejemplo en francés": "Fais attention avec ce couteau, le bout est très pointu.",
-                "Ejemplo en español": "Ten cuidado con ese cuchillo, la punta es muy puntiaguda."
+                "Término en español": "Puntiagudo / Afilado",
+                "Ejemplo en francés": "Fais attention avec ce crayon pointu.",
+                "Ejemplo en español": "Ten cuidado con este lápiz puntiagudo."
+            },
+            {
+                "Término en español": "Especializado / Avanzado (tema o conocimiento)",
+                "Ejemplo en francés": "Il possède une expertise pointue dans ce domaine technique.",
+                "Ejemplo en español": "Tiene una experiencia avanzada en este campo técnico."
             }
         ]
     },
     {
         "Término en francés": "Porter",
+        "categoría": "Acciones y Movimiento",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Llevar (puesto) / Vestir",
-                "Ejemplo en francés": "Elle porte une robe bleue aujourd'hui.",
-                "Ejemplo en español": "Ella lleva un vestido azul hoy."
+                "Término en español": "Llevar / Cargar (peso o un objeto)",
+                "Ejemplo en francés": "Il m'a aidé à porter cette boîte lourde.",
+                "Ejemplo en español": "Me ayudó a cargar esta caja pesada."
             },
             {
-                "Término en español": "Cargar / Soportar",
-                "Ejemplo en francés": "C'est trop lourd, je ne peux pas le porter tout seul.",
-                "Ejemplo en español": "Pesa demasiado, no puedo cargarlo yo solo."
+                "Término en español": "Llevar puesto / Vestir (ropa o accesorios)",
+                "Ejemplo en francés": "Il faut porter un manteau chaud aujourd'hui.",
+                "Ejemplo en español": "Hay que llevar puesto un abrigo caliente hoy."
             }
-        ],
-        "categoría": "Acciones y Movimiento"
+        ]
     },
     {
         "Término en francés": "Porter sur",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Tratar sobre",
-                "Ejemplo en francés": "Le rapport porte sur l'impact environnemental du projet.",
-                "Ejemplo en español": "El informe trata sobre el impacto medioambiental del proyecto."
+                "Término en español": "Tratar sobre / Versar sobre",
+                "Ejemplo en francés": "La discussion va porter sur le budget de l'année.",
+                "Ejemplo en español": "La discusión tratará sobre el presupuesto del año."
             },
             {
-                "Término en español": "Referirse a",
-                "Ejemplo en francés": "Ma question porte sur le chapitre 5 du livre.",
-                "Ejemplo en español": "Mi pregunta se refiere al capítulo 5 del libro."
+                "Término en español": "Recaer en / Apoyarse sobre",
+                "Ejemplo en francés": "Tout le poids va porter sur cette poutre principale.",
+                "Ejemplo en español": "Todo el peso recaerá sobre esta viga principal."
             }
         ]
     },
     {
         "Término en francés": "Prise en charge",
         "categoría": "Salud, Bienestar y Emociones",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Atención / Asistencia (médica o de servicio)",
-                "Ejemplo en francés": "La prise en charge du patient a été très rapide aux urgences.",
-                "Ejemplo en español": "La atención del paciente fue muy rápida en urgencias."
+                "Término en español": "Atención / Cuidado (médico o social)",
+                "Ejemplo en francés": "La prise en charge du patient a été immédiate à l'hôpital.",
+                "Ejemplo en español": "La atención del paciente fue inmediata en el hospital."
             },
             {
-                "Término en español": "Cobertura / Asumir los gastos",
-                "Ejemplo en francés": "L'assurance propose une prise en charge totale des frais de transport.",
-                "Ejemplo en español": "El seguro ofrece una cobertura total de los gastos de transporte."
+                "Término en español": "Cobertura de gastos / Asunción de costos",
+                "Ejemplo en francés": "L'assurance refuse la prise en charge des réparations.",
+                "Ejemplo en español": "El seguro rechaza la cobertura de las reparaciones."
             }
         ]
     },
     {
         "Término en francés": "Quand même",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "De todos modos / Aun así",
-                "Ejemplo en francés": "Il pleut, mais je vais sortir quand même.",
-                "Ejemplo en español": "Está lloviendo, pero voy a salir de todos modos."
+                "Término en español": "De todos modos / A pesar de todo",
+                "Ejemplo en francés": "Il pleut, mais nous allons quand même sortir marcher.",
+                "Ejemplo en español": "Está lloviendo, pero de todos modos vamos a salir a caminar."
             },
             {
-                "Término en español": "¡Por fin! / ¡Vaya!",
-                "Ejemplo en francés": "Tu es arrivé ! Quand même !",
-                "Ejemplo en español": "¡Llegaste! ¡Ya era hora!"
+                "Término en español": "Vaya que sí / Realmente (énfasis)",
+                "Ejemplo en francés": "C'est quand même incroyable d'obtenir ce résultat.",
+                "Ejemplo en español": "Realmente es increíble obtener este resultado."
             }
         ]
     },
     {
         "Término en francés": "Quart de travail",
         "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Estándar",
         "definiciones": [
             {
                 "Término en español": "Turno de trabajo",
-                "Ejemplo en francés": "Mon quart de travail se termine à 17 heures.",
-                "Ejemplo en español": "Mi turno de trabajo termina a las 5 de la tarde."
+                "Ejemplo en francés": "Il termine son quart de travail à vingt-trois heures.",
+                "Ejemplo en español": "Él termina su turno de trabajo a las once de la noche."
             }
         ]
     },
     {
         "Término en francés": "Quiconque",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Formal",
         "definiciones": [
             {
-                "Término en español": "Cualquiera / Quienquiera (pronombre)",
-                "Ejemplo en francés": "Quiconque enfreint les règles sera sanctionné.",
-                "Ejemplo en español": "Cualquiera que infrinja las normas será sancionado."
+                "Término en español": "Cualquiera que / Quienquiera que",
+                "Ejemplo en francés": "Quiconque enfreint le règlement recevra un avertissement.",
+                "Ejemplo en español": "Cualquiera que infrinja el reglamento recibirá una advertencia."
             }
         ]
     },
     {
         "Término en francés": "Raconter",
         "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
         "definiciones": [
             {
                 "Término en español": "Contar / Relatar",
-                "Ejemplo en francés": "Elle adore raconter des histoires à ses petits-enfants.",
-                "Ejemplo en español": "A ella le encanta contar historias a sus nietos."
+                "Ejemplo en francés": "Il aime raconter des anecdotes amusantes pendant la pause.",
+                "Ejemplo en español": "Le gusta contar anécdotas divertidas durante el descanso."
             }
         ]
     },
     {
         "Término en francés": "Ramener",
+        "categoría": "Acciones y Movimiento",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Llevar de vuelta / Acompañar a casa",
-                "Ejemplo en francés": "Il est tard, je vais te ramener chez toi en voiture.",
-                "Ejemplo en español": "Es tarde, te voy a llevar a tu casa en coche."
+                "Término en español": "Regresar con / Llevar de vuelta (a alguien)",
+                "Ejemplo en francés": "Je vais ramener mon fils à la maison après le cours.",
+                "Ejemplo en español": "Voy a llevar a mi hijo de vuelta a la casa después de la clase."
+            },
+            {
+                "Término en español": "Devolver / Reincorporar",
+                "Ejemplo en francés": "Cette mesure vise à ramener le calme dans l'équipe.",
+                "Ejemplo en español": "Esta medida busca devolver la calma al equipo."
             }
-        ],
-        "categoría": "Acciones y Movimiento"
+        ]
     },
     {
         "Término en francés": "Ranger",
-        "verbo_infinitivo": "Ranger",
         "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Ordenar",
-                "Ejemplo en francés": "Tu dois ranger ta chambre avant de sortir.",
-                "Ejemplo en español": "Debes ordenar tu habitación antes de salir."
-            },
-            {
-                "Término en español": "Guardar",
-                "Ejemplo en francés": "Je vais ranger les outils dans le garage.",
-                "Ejemplo en español": "Voy a guardar las herramientas en el garaje."
+                "Término en español": "Ordenar / Acomodar / Guardar",
+                "Ejemplo en francés": "Pense à ranger tes outils dans l'armoire.",
+                "Ejemplo en español": "Recuerda guardar tus herramientas en el armario."
             }
         ]
     },
     {
         "Término en francés": "Rapporter",
+        "categoría": "Acciones y Movimiento",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Devolver / Traer de vuelta",
-                "Ejemplo en francés": "Tu dois rapporter les livres à la bibliothèque demain.",
-                "Ejemplo en español": "Tienes que devolver los libros a la biblioteca mañana."
+                "Término en español": "Traer de vuelta / Devolver (un objeto)",
+                "Ejemplo en francés": "Je dois rapporter ce livre à la bibliothèque aujourd'hui.",
+                "Ejemplo en español": "Debo devolver este libro a la biblioteca hoy."
+            },
+            {
+                "Término en español": "Generar / Producir ganancias",
+                "Ejemplo en francés": "Cet investissement va rapporter de bons bénéfices.",
+                "Ejemplo en español": "Esta inversión va a generar buenas ganancias."
             }
-        ],
-        "categoría": "Acciones y Movimiento"
+        ]
     },
     {
         "Término en francés": "Rassembler",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Reunir / Juntar",
-                "Ejemplo en francés": "Il faut rassembler tous les documents avant la réunion.",
-                "Ejemplo en español": "Hay que reunir todos los documentos antes de la reunión."
+                "Término en español": "Reunir / Agrupar (personas)",
+                "Ejemplo en francés": "Le directeur veut rassembler tout le personnel en salle de réunion.",
+                "Ejemplo en español": "El director quiere reunir a todo el personal en la sala de juntas."
+            },
+            {
+                "Término en español": "Juntar / Recopilar (documentos u objetos)",
+                "Ejemplo en francés": "Il doit rassembler les factures avant de faire la déclaration.",
+                "Ejemplo en español": "Debe recopilar las facturas antes de hacer la declaración."
             }
         ]
     },
     {
         "Término en francés": "Raturé",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Tachado",
-                "Ejemplo en francés": "Ton texte est illisible car il est tout raturé.",
-                "Ejemplo en español": "Tu texto es ilegible porque está todo tachado."
+                "Término en español": "Tachado / Enmendado",
+                "Ejemplo en francés": "Le formulaire raturé ne sera pas accepté par le service.",
+                "Ejemplo en español": "El formulario tachado no será aceptado por el departamento."
             }
-        ],
-        "categoría": "Trabajo, Negocios y Legal"
+        ]
     },
     {
         "Término en francés": "Recoudre",
         "categoría": "Vida Cotidiana y Hogar",
-        "verbo_infinitivo": "Recoudre",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Coser / Volver a coser",
-                "Ejemplo en francés": "Je dois recoudre le bouton de ma chemise qui est tombé.",
-                "Ejemplo en español": "Tengo que coser el botón de mi camisa que se cayó."
+                "Término en español": "Coser de nuevo / Remendar",
+                "Ejemplo en francés": "Elle doit recoudre le bouton de sa veste d'hiver.",
+                "Ejemplo en español": "Ella debe coser de nuevo el botón de su chaqueta de invierno."
+            },
+            {
+                "Término en español": "Suturar (una herida)",
+                "Ejemplo en francés": "Le médecin a dû recoudre la coupure au bras.",
+                "Ejemplo en español": "El médico tuvo que suturar la cortada en el brazo."
             }
         ]
     },
     {
         "Término en francés": "Recueillir",
         "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Recoger / Recolectar (datos, frutos, testimonios)",
-                "Ejemplo en francés": "Nous devons recueillir plus de données pour l'analyse.",
-                "Ejemplo en español": "Debemos recoger más datos para el análisis."
+                "Término en español": "Recoger / Recopilar (datos, firmas, agua)",
+                "Ejemplo en francés": "L'équipe a pu recueillir les commentaires des clients.",
+                "Ejemplo en español": "El equipo pudo recopilar los comentarios de los clientes."
             },
             {
-                "Término en español": "Obtener (información)",
-                "Ejemplo en francés": "La police a réussi à recueillir des informations cruciales.",
-                "Ejemplo en español": "La policía logró obtener información crucial."
+                "Término en español": "Acoger / Dar refugio a",
+                "Ejemplo en francés": "Ils ont décidé de recueillir un chat abandonné.",
+                "Ejemplo en español": "Decidieron acoger a un gato abandonado."
             }
         ]
     },
     {
         "Término en francés": "Réduite",
         "categoría": "Descripciones y Cualidades",
+        "Registro": "Estándar",
         "definiciones": [
             {
                 "Término en español": "Reducida / Disminuida",
-                "Ejemplo en francés": "Les étudiants ont droit à un tarif réduit pour le transport.",
-                "Ejemplo en español": "Los estudiantes tienen derecho a una tarifa reducida para el transporte."
+                "Ejemplo en francés": "La vitesse est réduite dans les zones scolaires.",
+                "Ejemplo en español": "La velocidad está reducida en las zonas escolares."
             }
         ]
     },
     {
         "Término en francés": "Réfléchissant",
         "categoría": "Descripciones y Cualidades",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Reflectante / Reflexivo",
-                "Ejemplo en francés": "Les cyclistes doivent porter un gilet réfléchissant la nuit.",
-                "Ejemplo en español": "Los cyclistas deben llevar un chaleco reflectante por la noche."
+                "Término en español": "Reflectante / Retrorreflectante",
+                "Ejemplo en francés": "Portez une veste dotée de bandes réfléchissantes la nuit.",
+                "Ejemplo en español": "Lleve un chaleco con franjas reflectantes de noche."
+            },
+            {
+                "Término en español": "Reflexivo / Pensativo",
+                "Ejemplo en francés": "Il a adopté une attitude très réfléchissante avant de choisir.",
+                "Ejemplo en español": "Adoptó una actitud muy reflexiva antes de elegir."
             }
         ]
     },
     {
         "Término en francés": "Rejoindre",
         "categoría": "Acciones y Movimiento",
-        "verbo_infinitivo": "Rejoindre",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Reunirse con / Encontrarse con",
-                "Ejemplo en francés": "Je vous rejoins au restaurant dans dix minutes.",
-                "Ejemplo en español": "Me reúno con ustedes en el restaurante en diez minutos."
+                "Término en español": "Unirse a / Integrarse a",
+                "Ejemplo en francés": "Un nouvel ingénieur vient de rejoindre notre équipe.",
+                "Ejemplo en español": "Un nuevo ingeniero acaba de unirse a nuestro equipo."
             },
             {
-                "Término en español": "Unirse a",
-                "Ejemplo en francés": "Il a décidé de rejoindre notre équipe de football.",
-                "Ejemplo en español": "Él decidió unirse a nuestro equipo de fútbol."
+                "Término en español": "Encontrarse con / Alcanzar a",
+                "Ejemplo en francés": "Je vais te rejoindre au restaurant après le travail.",
+                "Ejemplo en español": "Te voy a alcanzar en el restaurante después del trabajo."
             }
         ]
     },
     {
         "Término en francés": "Relier",
         "categoría": "Acciones y Movimiento",
-        "verbo_infinitivo": "Relier",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Conectar / Unir",
-                "Ejemplo en francés": "Ce pont permet de relier les deux rives de la ville.",
-                "Ejemplo en español": "Este puente permite unir las dos orillas de la ciudad."
+                "Término en español": "Conectar / Unir (lugares o puntos)",
+                "Ejemplo en francés": "Ce pont permet de relier les deux rives du fleuve.",
+                "Ejemplo en español": "Este puente permite conectar las dos orillas del río."
             },
             {
-                "Término en español": "Encuadernar",
-                "Ejemplo en francés": "Je vais faire relier mon manuscrit chez l'imprimeur.",
-                "Ejemplo en español": "Voy a mandar a encuadernar mi manuscrito a la imprenta."
+                "Término en español": "Empastar / Encuadernar (un documento)",
+                "Ejemplo en francés": "Il faut relier le rapport final avant la présentation.",
+                "Ejemplo en español": "Hay que encuadernar el informe final antes de la presentación."
             }
         ]
     },
     {
         "Término en francés": "Remarquer",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Notar / Darse cuenta",
-                "Ejemplo en francés": "Est-ce que tu as remarqué son nuevo style ?",
-                "Ejemplo en español": "¿Has notado su nuevo estilo?"
+                "Término en español": "Notar / Darse cuenta de",
+                "Ejemplo en francés": "J'ai remarqué un changement dans son comportement.",
+                "Ejemplo en español": "Noté un cambio en su comportamiento."
+            },
+            {
+                "Término en español": "Hacer notar / Señalar",
+                "Ejemplo en francés": "Le professeur a fait remarquer une erreur dans le calcul.",
+                "Ejemplo en español": "El profesor hizo notar un error en el cálculo."
             }
-        ],
-        "categoría": "Vida Cotidiana y Hogar"
+        ]
     },
     {
         "Término en francés": "Remettre",
         "categoría": "Acciones y Movimiento",
-        "verbo_infinitivo": "Remettre",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Entregar",
-                "Ejemplo en francés": "Le gagnant doit remettre son prix à la fin de la cérémonie.",
-                "Ejemplo en español": "El ganador debe entregar su premio al final de la ceremonia."
+                "Término en español": "Poner de nuevo / Volver a colocar",
+                "Ejemplo en francés": "N'oublie pas de remettre le couvercle sur la boîte.",
+                "Ejemplo en español": "No olvides poner de nuevo la tapa sobre la caja."
             },
             {
                 "Término en español": "Posponer / Aplazar",
-                "Ejemplo en francés": "On a dû remettre la réunion à la semaine prochaine.",
-                "Ejemplo en español": "Tuvimos que posponer la reunión para la semana que viene."
+                "Ejemplo en francés": "Nous devons remettre la réunion à la semaine prochaine.",
+                "Ejemplo en español": "Debemos posponer la reunión para la próxima semana."
             }
         ]
     },
     {
         "Término en francés": "Rentrée",
         "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Inicio del curso escolar / Regreso",
-                "Ejemplo en francés": "La rentrée des classes a lieu chaque année en septembre.",
-                "Ejemplo en español": "El inicio del curso escolar tiene lugar cada año en septiembre."
+                "Término en español": "Regreso a clases / Regreso laboral",
+                "Ejemplo en francés": "Les achats scolaires sont prêts pour la rentrée de septembre.",
+                "Ejemplo en español": "Las compras escolares están listas para el regreso a clases de septiembre."
+            },
+            {
+                "Término en español": "Regreso / Entrada (a casa o lugar)",
+                "Ejemplo en francés": "La rentrée à la maison s'est faite tard à cause du trafic.",
+                "Ejemplo en español": "El regreso a casa se hizo tarde por el tráfico."
             }
         ]
     },
     {
         "Término en francés": "Repose sur",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Se basa en",
-                "Ejemplo en francés": "Notre succès repose sur une stratégie claire et une bonne exécution.",
-                "Ejemplo en español": "Nuestro éxito se basa en una estrategia clara y una buena ejecución."
+                "Término en español": "Se apoya en / Descansa sobre (físicamente)",
+                "Ejemplo en francés": "Le pont repose sur des piliers en béton armé.",
+                "Ejemplo en español": "El puente se apoya en pilares de concreto armado."
             },
             {
-                "Término en español": "Depende de",
-                "Ejemplo en francés": "La décision repose sur le vote de tous les membres.",
-                "Ejemplo en español": "La decisión depende del voto de todos los miembros."
+                "Término en español": "Se fundamenta en / Depende de",
+                "Ejemplo en francés": "La stratégie repose sur une bonne analyse des données.",
+                "Ejemplo en español": "La estrategia se fundamenta en un buen análisis de los datos."
             }
         ]
     },
     {
         "Término en francés": "Ressembler à",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Parecerse",
-                "Ejemplo en francés": "Il ressemble beaucoup à son père quand il sourit.",
-                "Ejemplo en español": "Él se parece mucho a su padre cuando sonríe."
+                "Término en español": "Parecerse a",
+                "Ejemplo en francés": "Cet enfant ressemble beaucoup à son père.",
+                "Ejemplo en español": "Este niño se parece mucho a su padre."
             }
         ]
     },
     {
         "Término en francés": "Ressort",
         "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Resorte / Muelle",
-                "Ejemplo en francés": "Le ressort de la montre est cassé.",
-                "Ejemplo en español": "El resorte del reloj está roto."
+                "Término en español": "Resorte / Muelle (mecánica)",
+                "Ejemplo en francés": "Le ressort du frein doit être remplacé immédiatement.",
+                "Ejemplo en español": "El resorte del freno debe ser reemplazado de inmediato."
             },
             {
-                "Término en español": "Competencia / Jurisdicción",
-                "Ejemplo en francés": "Cette décision n'est pas de mon ressort.",
-                "Ejemplo en español": "Esta decisión no es de mi competencia."
+                "Término en español": "Competencia / Jurisdicción (ámbito formal)",
+                "Ejemplo en francés": "Cette question n'est pas du ressort de notre service.",
+                "Ejemplo en español": "Este asunto no es de la competencia de nuestro departamento."
             }
         ]
     },
     {
         "Término en francés": "Retenu",
         "categoría": "Trabajo, Negocios y Legal",
-        "verbo_infinitivo": "Retenir",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Seleccionado / Elegido",
-                "Ejemplo en francés": "Son dossier a été retenu pour le poste.",
-                "Ejemplo en español": "Su expediente fue seleccionado para el puesto."
+                "Término en español": "Seleccionado / Aceptado (candidato o propuesta)",
+                "Ejemplo en francés": "Son profil a été retenu pour la seconde entrevue.",
+                "Ejemplo en español": "Su perfil fue seleccionado para la segunda entrevista."
             },
             {
-                "Término en español": "Retenido (información, dinero)",
-                "Ejemplo en francés": "L'information a été retenue par les autorités.",
-                "Ejemplo en español": "La información fue retenida por las autoridades."
+                "Término en español": "Retenido / Retrasado (por una obligación o tráfico)",
+                "Ejemplo en francés": "J'ai été retenu au bureau par un appel urgent.",
+                "Ejemplo en español": "Fui retenido en la oficina por una llamada urgente."
             }
         ]
     },
     {
         "Término en francés": "Retirer",
+        "categoría": "Acciones y Movimiento",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Quitar / Retirar",
-                "Ejemplo en francés": "Tu peux retirer tes chaussures avant d'entrer.",
-                "Ejemplo en español": "Puedes quitarte los zapatos antes de entrar."
+                "Término en español": "Retirar / Quitar",
+                "Ejemplo en francés": "Il faut retirer ses bottes avant d'entrer dans la maison.",
+                "Ejemplo en español": "Hay que quitarse las botas antes de entrar a la casa."
             },
             {
-                "Término en español": "Sacar (dinero)",
-                "Ejemplo en francés": "Je dois m'arrêter à la banque pour retirer de l'argent.",
-                "Ejemplo en español": "Tengo que parar en el banco para sacar dinero."
+                "Término en español": "Retirar (dinero del cajero)",
+                "Ejemplo en francés": "Je dois retirer de l'argent au guichet automatique.",
+                "Ejemplo en español": "Debo retirar dinero en el cajero automático."
             }
-        ],
-        "categoría": "Acciones y Movimiento"
+        ]
     },
     {
         "Término en francés": "Réveil",
         "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Despertador (masculino)",
-                "Ejemplo en francés": "J'ai oublié de régler mon réveil hier soir.",
-                "Ejemplo en español": "Olvidé programar mi despertador anoche."
+                "Término en español": "Despertador (reloj)",
+                "Ejemplo en francés": "Mon réveil sonne tous les matins à six heures.",
+                "Ejemplo en español": "Mi despertador suena todas las mañanas a las seis."
+            },
+            {
+                "Término en español": "Despertar (acción de levantarse)",
+                "Ejemplo en francés": "Le réveil est souvent difficile le lundi matin.",
+                "Ejemplo en español": "El despertar suele ser difícil los lunes por la mañana."
             }
         ]
     },
     {
         "Término en francés": "Réveille",
         "categoría": "Vida Cotidiana y Hogar",
-        "verbo_infinitivo": "Se réveiller",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Despertarse",
-                "Ejemplo en francés": "En vacances, elle se réveille naturellement sans alarme.",
-                "Ejemplo en español": "En vacaciones, ella se despierta de forma natural sin alarma."
+                "Término en español": "Despierta",
+                "Ejemplo en francés": "Le bruit des camions me réveille très tôt.",
+                "Ejemplo en español": "El ruido de los camiones me despierta muy temprano."
             }
         ]
     },
     {
         "Término en francés": "Rigole",
         "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Familiar",
         "definiciones": [
             {
-                "Término en español": "Zanja (f.) / Desagüe (m.) / Canaleta (f.)",
+                "Término en español": "Se ríe / Bromea",
+                "Ejemplo en francés": "Ne te fâche pas, il rigole tout simplement avec toi.",
+                "Ejemplo en español": "No te enojes, simplemente está bromeando contigo."
+            },
+            {
+                "Término en español": "Zanja / Cuneta (término técnico de drenaje)",
                 "Ejemplo en francés": "L'eau de pluie s'écoule rapidement dans la rigole.",
-                "Ejemplo en español": "El agua de lluvia fluye rápidamente por la canaleta."
+                "Ejemplo en español": "El agua de lluvia corre rápidamente por la cuneta."
             }
         ]
     },
     {
         "Término en francés": "Rond",
         "categoría": "Descripciones y Cualidades",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Redondo",
+                "Término en español": "Redondo / Circular",
                 "Ejemplo en francés": "Nous avons acheté une table ronde pour la salle à manger.",
                 "Ejemplo en español": "Compramos una mesa redonda para el comedor."
+            },
+            {
+                "Término en español": "Rotundo / Redondo (cifra o respuesta)",
+                "Ejemplo en francés": "Le compte total est un chiffre rond de cent dollars.",
+                "Ejemplo en español": "La cuenta total es una cifra redonda de cien dólares."
             }
         ]
     },
     {
         "Término en francés": "Roteux",
         "categoría": "Alimentación y Gastronomía",
+        "Registro": "Familiar",
         "definiciones": [
             {
-                "Término en español": "Hot-dog (Jerga de Quebec)",
-                "Ejemplo en francés": "On va manger deux roteux après le match.",
-                "Ejemplo en español": "Vamos a comer dos hot-dogs después del partido."
+                "Término en español": "Perro caliente / Hot dog (coloquialismo quebequense)",
+                "Ejemplo en francés": "On va s'arrêter à la cantine pour manger un bon roteux.",
+                "Ejemplo en español": "Vamos a parar en el puesto de comida a comernos un buen perro caliente."
             }
         ]
     },
     {
         "Término en francés": "Roule",
+        "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Conducir / Ir (en coche)",
-                "Ejemplo en francés": "Il roule trop vite sur cette route.",
-                "Ejemplo en español": "Él conduce demasiado rápido por esta carretera."
+                "Término en español": "Rueda / Conduce / Avanza",
+                "Ejemplo en francés": "Le camion roule lentement sur la route enneigée.",
+                "Ejemplo en español": "El camión avanza lentamente por la carretera nevada."
             },
             {
-                "Término en español": "Funcionar / Ir bien (coloquial)",
-                "Ejemplo en francés": "Ne t'inquiète pas, tout roule como previsto.",
-                "Ejemplo en español": "No te preocupes, todo va sobre ruedas según lo previsto."
+                "Término en español": "Funciona / Marcha (bien)",
+                "Ejemplo en francés": "Ne t'inquiète pas pour le projet, tout roule parfaitement.",
+                "Ejemplo en español": "No te preocupes por el proyecto, todo marcha a la perfección."
             }
-        ],
-        "categoría": "Ciudad, Transporte y Viajes"
+        ]
     },
     {
         "Término en francés": "Routière",
         "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
         "definiciones": [
             {
                 "Término en español": "Vial / De carretera",
-                "Ejemplo en francés": "La sécurité routière est essentielle pour tous.",
-                "Ejemplo en español": "La seguridad vial es esencial para todos."
+                "Ejemplo en francés": "La sécurité routière est une priorité absolue pour tous les usagers.",
+                "Ejemplo en español": "La seguridad vial es una prioridad absoluta para todos los usuarios."
             },
             {
-                "Término en español": "Mapa de carreteras",
-                "Ejemplo en francés": "Il consulte la carte routière avant de partir.",
-                "Ejemplo en español": "Él consulta el mapa de carreteras antes de partir."
+                "Término en español": "Estación de autobuses (gare routière)",
+                "Ejemplo en francés": "Nous devons nous retrouver à la gare routière avant le départ.",
+                "Ejemplo en español": "Debemos encontrarnos en la terminal de autobuses antes de la salida."
             }
         ]
     },
     {
         "Término en francés": "S'afficher",
         "categoría": "Vida Cotidiana y Hogar",
-        "verbo_infinitivo": "Afficher",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Aparecer / Mostrarse",
-                "Ejemplo en francés": "Un message d'erreur vient de s'afficher sur mon bureau.",
-                "Ejemplo en español": "Acaba de aparecer un mensaje de error en mi escritorio."
+                "Término en español": "Mostrarse / Aparecer en pantalla",
+                "Ejemplo en francés": "Le message d'erreur continue de s'afficher sur l'écran.",
+                "Ejemplo en español": "El mensaje de error sigue apareciendo en la pantalla."
+            },
+            {
+                "Término en español": "Exhibirse / Llamar la atención en público",
+                "Ejemplo en francés": "Ils n'aiment pas s'afficher en public lors des événements officiels.",
+                "Ejemplo en español": "No les gusta exhibirse en público durante los eventos oficiales."
             }
         ]
     },
     {
         "Término en francés": "S'agir de",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Formal",
         "definiciones": [
             {
                 "Término en español": "Tratarse de",
-                "Ejemplo en francés": "Il s'agit d'une erreur de compréhension.",
-                "Ejemplo en español": "Se trata de un error de comprensión."
+                "Ejemplo en francés": "Il s'agit d'une procédure obligatoire pour obtenir le permis.",
+                "Ejemplo en español": "Se trata de un procedimiento obligatorio para obtener la licencia."
             }
         ]
     },
     {
         "Término en francés": "S'appuyer",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Apoyarse (físicamente o moralmente)",
-                "Ejemplo en francés": "Le cycliste doit s'appuyer sur ses genoux pour monter la côte.",
-                "Ejemplo en español": "El cyclista debe apoyarse en sus rodillas para subir la cuesta."
+                "Término en español": "Apoyarse (físicamente)",
+                "Ejemplo en francés": "Il a dû s'appuyer sur la rampe pour descendre l'escalier.",
+                "Ejemplo en español": "Tuvo que apoyarse en el barandal para bajar la escalera."
             },
             {
-                "Término en español": "Basarse en",
-                "Ejemplo en francés": "Notre argumentation doit s'appuyer sur des faits solides.",
-                "Ejemplo en español": "Nuestra argumentación debe basarse en hechos sólidos."
+                "Término en español": "Basarse / Respaldarse en",
+                "Ejemplo en francés": "L'analyse doit s'appuyer sur des données concrètes et vérifiées.",
+                "Ejemplo en español": "El análisis debe basarse en datos concretos y verificados."
             }
         ]
     },
     {
         "Término en francés": "S'envoler",
         "categoría": "Acciones y Movimiento",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Echar a volar / Salir volando",
-                "Ejemplo en francés": "Avec ce vent fort, mon chapeau risque de s'envoler.",
-                "Ejemplo en español": "Con este viento tan fuerte, mi sombrero corre el riesgo de salir volando."
+                "Término en español": "Alzar el vuelo / Volar",
+                "Ejemplo en francés": "Les oiseaux commencent à s'envoler vers le sud à l'automne.",
+                "Ejemplo en español": "Las aves comienzan a alzar el vuelo hacia el sur en otoño."
+            },
+            {
+                "Término en español": "Dispararse (precios o cifras) / Desvanecerse",
+                "Ejemplo en francés": "Les coûts des matériaux risquent de s'envoler rapidement.",
+                "Ejemplo en español": "Los costos de los materiales corren el riesgo de dispararse rápidamente."
             }
         ]
     },
     {
         "Término en francés": "S'est mis à",
+        "categoría": "Acciones y Movimiento",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Se puso a / Empezó a",
-                "Ejemplo en francés": "Soudain, il s'est mis à pleuvoir très fort.",
-                "Ejemplo en español": "De repente, se puso a llover muy fuerte."
+                "Término en español": "Se puso a / Comenzó a",
+                "Ejemplo en francés": "Il s'est mis à neiger abondamment en fin de journée.",
+                "Ejemplo en español": "Se puso a nevar abundantemente al final del día."
             }
-        ],
-        "categoría": "Acciones y Movimiento"
+        ]
     },
     {
         "Término en francés": "S'étirer",
         "categoría": "Acciones y Movimiento",
-        "verbo_infinitivo": "S'étirer",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Estirarse",
-                "Ejemplo en francés": "Il est conseillé de s'étirer après une séance de course à pied.",
-                "Ejemplo en español": "Es aconsejable estirarse después de una sesión de carrera."
+                "Término en español": "Estirarse (el cuerpo)",
+                "Ejemplo en francés": "Il faut prendre le temps de bien s'étirer après l'effort physique.",
+                "Ejemplo en español": "Hay que tomarse el tiempo de estirarse bien después del esfuerzo físico."
+            },
+            {
+                "Término en español": "Prolongarse / Extenderse en el tiempo o espacio",
+                "Ejemplo en francés": "La réunion a fini par s'étirer sur toute la matinée.",
+                "Ejemplo en español": "La reunión terminó prolongándose durante toda la mañana."
             }
         ]
     },
     {
         "Término en francés": "Sautiller",
         "categoría": "Acciones y Movimiento",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Corretear / Dar saltitos",
-                "Ejemplo en francés": "L'enfant s'est mis à sautiller de joie en voyant le cadeau.",
-                "Ejemplo en español": "El niño empezó a dar saltitos de alegría al ver el regalo."
+                "Término en español": "Dar saltitos / Brincar repetidamente",
+                "Ejemplo en francés": "L'enfant aimait sautiller sur le trottoir pour se réchauffer.",
+                "Ejemplo en español": "Al niño le gustaba dar saltitos sobre la acera para calentarse."
             }
         ]
     },
     {
         "Término en francés": "Se débarrasser de",
         "categoría": "Vida Cotidiana y Hogar",
-        "verbo_infinitivo": "Se débarrasser de",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Deshacerse de / Librarse de",
-                "Ejemplo en francés": "Il est temps de se débarrasser de ces vieux vêtements.",
-                "Ejemplo en español": "Es hora de deshacerse de esa ropa vieja."
+                "Término en español": "Deshacerse de / Botar",
+                "Ejemplo en francés": "Il est temps de se débarrasser des vieux cartons encombrants.",
+                "Ejemplo en español": "Es hora de deshacerse de las cajas viejas que ocupan espacio."
             }
         ]
     },
     {
         "Término en francés": "Se mettre à",
+        "categoría": "Acciones y Movimiento",
+        "Registro": "Estándar",
         "definiciones": [
             {
                 "Término en español": "Ponerse a / Empezar a",
-                "Ejemplo en francés": "Il faut se mettre à travailler si on veut finir à l'heure.",
-                "Ejemplo en español": "Hay que ponerse a trabajar si queremos terminar a tiempo."
+                "Ejemplo en francés": "Je dois me mettre au travail dès maintenant pour respecter l'échéance.",
+                "Ejemplo en español": "Debo ponerme a trabajar ahora mismo para cumplir con el plazo."
             }
-        ],
-        "categoría": "Acciones y Movimiento"
+        ]
     },
     {
         "Término en francés": "Se rendre",
         "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Ir / Dirigirse",
-                "Ejemplo en francés": "Les voyageurs et les automobilistes tentent de se rendre dans la zone de débarquement.",
-                "Ejemplo en español": "Los viajeros y automovilistas intentan dirigirse a la zona de desembarque."
+                "Término en español": "Ir / Dirigirse a un lugar",
+                "Ejemplo en francés": "Il doit se rendre à Montréal pour une rencontre professionnelle.",
+                "Ejemplo en español": "Debe ir a Montreal para una reunión profesional."
             },
             {
-                "Término en español": "Rendirse",
-                "Ejemplo en francés": "L'ennemi a décidé de se rendre sans condition.",
-                "Ejemplo en español": "El enemigo decidió rendirse sin condiciones."
+                "Término en español": "Rendirse / Darse por vencido",
+                "Ejemplo en francés": "Après plusieurs tentatives infructueuses, il a refusé de se rendre.",
+                "Ejemplo en español": "Después de varios intentos fallidos, se negó a rendirse."
             }
         ]
     },
     {
         "Término en francés": "Séance",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Sesión / Función",
-                "Ejemplo en francés": "La séance parlementaire finit très tard.",
-                "Ejemplo en español": "La sesión parlamentaria terminó muy tarde.."
+                "Término en español": "Sesión (de trabajo, clase o deportiva)",
+                "Ejemplo en francés": "La séance de formation a été très enrichissante pour l'équipe.",
+                "Ejemplo en español": "La sesión de capacitación fue muy enriquecedora para el equipo."
+            },
+            {
+                "Término en español": "Función / Proyección (de cine o teatro)",
+                "Ejemplo en francés": "La prochaine séance du film débute à vingt heures précises.",
+                "Ejemplo en español": "La próxima función de la película comienza a las ocho en punto de la noche."
             }
-        ],
-        "categoría": "Trabajo, Negocios y Legal"
+        ]
     },
     {
         "Término en francés": "Sembler",
         "categoría": "Conectores y Expresiones",
+        "Registro": "Estándar",
         "definiciones": [
             {
                 "Término en español": "Parecer",
-                "Ejemplo en francés": "Cette solution semble être la meilleure.",
-                "Ejemplo en español": "Esta solución parece ser la mejor."
+                "Ejemplo en francés": "La tâche semble plus simple après avoir lu le guide complet.",
+                "Ejemplo en español": "La tarea parece más simple después de leer la guía completa."
             }
         ]
     },
     {
         "Término en francés": "Sent",
         "categoría": "Salud, Bienestar y Emociones",
-        "verbo_infinitivo": "Sentir",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Sentir / Oler",
-                "Ejemplo en francés": "Cette bougie parfumée sent la vanille et la cannelle.",
-                "Ejemplo en español": "Esta vela aromática huele a vainilla y canela."
+                "Término en español": "Huele (a algo)",
+                "Ejemplo en francés": "La soupe aux légumes sent délicieusement bon dans la cuisine.",
+                "Ejemplo en español": "La sopa de verduras huele deliciosamente bien en la cocina."
+            },
+            {
+                "Término en español": "Siente (sensación o percepción)",
+                "Ejemplo en francés": "Il sent le froid pénétrer à travers son manteau trop fin.",
+                "Ejemplo en español": "Siente el frío penetrar a través de su abrigo demasiado delgado."
             }
         ]
     },
     {
         "Término en francés": "Soulage",
         "categoría": "Salud, Bienestar y Emociones",
-        "verbo_infinitivo": "Soulager",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Aliviar / Consolar",
-                "Ejemplo en francés": "Ce médicament soulage rapidement la douleur.",
-                "Ejemplo en español": "Este medicamento alivia rápidamente el dolor."
+                "Término en español": "Alivia / Calma el dolor",
+                "Ejemplo en francés": "Cette pommade soulage rapidement les douleurs musculaires.",
+                "Ejemplo en español": "Esta pomada alivia rápidamente los dolores musculares."
+            },
+            {
+                "Término en español": "Tranquiliza / Quita una preocupación",
+                "Ejemplo en francés": "La confirmation officielle de sa nomination soulage toute la famille.",
+                "Ejemplo en español": "La confirmación oficial de su nombramiento tranquiliza a toda la familia."
             }
         ]
     },
     {
         "Término en francés": "Souligner",
         "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Subrayar / Destacar",
-                "Ejemplo en francés": "Le professeur a voulu souligner l'importance de la grammaire.",
-                "Ejemplo en español": "El profesor quiso destacar la importancia de la gramática."
+                "Término en español": "Subrayar (un texto)",
+                "Ejemplo en francés": "Pense à souligner les mots-clés importants dans tes notes.",
+                "Ejemplo en español": "Recuerda subrayar las palabras clave importantes en tus notas."
+            },
+            {
+                "Término en español": "Resaltar / Destacar (una idea)",
+                "Ejemplo en francés": "Le rapporteur a tenu à souligner les progrès accomplis ce trimestre.",
+                "Ejemplo en español": "El ponente quiso destacar los progresos logrados este trimestre."
             }
         ]
     },
     {
         "Término en francés": "Steamé",
         "categoría": "Alimentación y Gastronomía",
+        "Registro": "Familiar",
         "definiciones": [
             {
-                "Término en español": "Cocinado al vapor (Quebequismo)",
-                "Ejemplo en francés": "Je vais prendre un hot-dog steamé, s'il vous plaît.",
-                "Ejemplo en español": "Voy a querer un hot-dog al vapor, por favor."
+                "Término en español": "Perro caliente al vapor (anglicismo quebequense)",
+                "Ejemplo en francés": "Au casse-croûte, je commande toujours deux steamés avec une frite.",
+                "Ejemplo en español": "En el puesto de comida rápida, siempre pido dos perros calientes al vapor con papas fritas."
             }
         ]
     },
     {
         "Término en francés": "Tempête",
         "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Tormenta",
-                "Ejemplo en francés": "Une forte tempête de neige est prévue ce soir.",
-                "Ejemplo en español": "Se prevé una fuerte tormenta de nieve esta noche."
+                "Término en español": "Tormenta / Temporal",
+                "Ejemplo en francés": "Une forte tempête de neige a paralysé les routes régionales.",
+                "Ejemplo en español": "Una fuerte tormenta de nieve paralizó las carreteras regionales."
             }
         ]
     },
     {
         "Término en francés": "Tenter",
         "categoría": "Acciones y Movimiento",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Intentar / Tentar",
-                "Ejemplo en francés": "Je vais tenter de résoudre ce problème avant demain.",
-                "Ejemplo en español": "Voy a intentar resolver este problema antes de mañana."
+                "Término en español": "Intentar / Tratar de",
+                "Ejemplo en francés": "L'équipe va tenter de résoudre le problème avant la fin du quart.",
+                "Ejemplo en español": "El equipo va a intentar resolver el problema antes del final del turno."
+            },
+            {
+                "Término en español": "Tentar / Provocar apetito o deseo",
+                "Ejemplo en francés": "Une pause café me tente beaucoup après ces heures d'effort.",
+                "Ejemplo en español": "Una pausa para un café me tienta mucho después de estas horas de esfuerzo."
             }
         ]
     },
     {
         "Término en francés": "Tenue",
         "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Atuendo / Ropa",
-                "Ejemplo en francés": "Il porte une tenue décontractée pour la fête.",
-                "Ejemplo en español": "Él lleva un atuendo informal para la fiesta."
+                "Término en español": "Vestimenta / Ropa / Atuendo",
+                "Ejemplo en francés": "Le port d'une tenue de sécurité appropriée est exigé sur ce chantier.",
+                "Ejemplo en español": "El uso de vestimenta de seguridad apropiada es obligatorio en esta obra."
             },
             {
-                "Término en español": "Comportamiento / Actitud",
-                "Ejemplo en francés": "Une tenue correcte est exigée dans cet établissement.",
-                "Ejemplo en español": "Se exige un comportamiento correcto en este establecimiento."
+                "Término en español": "Porte / Estabilidad / Comportamiento",
+                "Ejemplo en francés": "Ce véhicule offre une excellente tenue de route sur chaussée glissante.",
+                "Ejemplo en español": "Este vehículo ofrece una excelente estabilidad vial sobre calzada resbaladiza."
             }
         ]
     },
     {
         "Término en francés": "Tire",
         "categoría": "Acciones y Movimiento",
-        "verbo_infinitivo": "Tirer",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Tirar / Jalar / Correr (cortinas)",
-                "Ejemplo en francés": "Il faut tirer la poignée pour ouvrir cette porte blindée.",
-                "Ejemplo en español": "Hay que tirar del picaporte para abrir esta puerta blindada."
+                "Término en español": "Jala / Tira de (físicamente)",
+                "Ejemplo en francés": "Le camion lourd tire une remorque chargée de marchandises.",
+                "Ejemplo en español": "El camión pesado jala un remolque cargado de mercancías."
+            },
+            {
+                "Término en español": "Miel de arce sobre nieve (tire d'érable, quebequense)",
+                "Ejemplo en francés": "À la cabane à sucre, les enfants adorent déguster la tire d'érable.",
+                "Ejemplo en español": "En la cabaña de azúcar, a los niños les encanta degustar la miel de arce sobre nieve."
             }
         ]
     },
     {
         "Término en francés": "Toasté",
         "categoría": "Alimentación y Gastronomía",
+        "Registro": "Familiar",
         "definiciones": [
             {
-                "Término en español": "Tostado",
-                "Ejemplo en francés": "J'aime manger du pain bien toasté le matin.",
-                "Ejemplo en español": "Me gusta comer pan bien tostado por la mañana."
+                "Término en español": "Tostado (especialmente pan o perro caliente tostado en Quebec)",
+                "Ejemplo en francés": "Il préfère un hot-dog toasté plutôt qu'un pain vapeur.",
+                "Ejemplo en español": "Prefiere un perro caliente con pan tostado antes que uno al vapor."
             }
         ]
     },
     {
         "Término en francés": "Tout de suite",
         "categoría": "Tiempo y Frecuencia",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Enseguida / Inmediatamente",
-                "Ejemplo en francés": "Veuillez me contacter tout de suite après votre arrivée.",
-                "Ejemplo en español": "Por favor, póngase en contacto conmigo enseguida después de su llegada."
+                "Término en español": "De inmediato / Enseguida",
+                "Ejemplo en francés": "Veuillez envoyer votre confirmation tout de suite pour valider l'inscription.",
+                "Ejemplo en español": "Por favor envíe su confirmación de inmediato para validar la inscripción."
             }
         ]
     },
     {
         "Término en francés": "Traiter",
         "categoría": "Trabajo, Negocios y Legal",
-        "verbo_infinitivo": "Traiter",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Tratar / Atender",
-                "Ejemplo en francés": "Le service client va traiter votre demande rapidement.",
-                "Ejemplo en español": "El servicio al cliente tratará su solicitud rápidamente."
+                "Término en español": "Tratar / Procesar (datos, solicitudes o temas)",
+                "Ejemplo en francés": "Le service administratif doit traiter le dossier dans un délai de trois jours.",
+                "Ejemplo en español": "El departamento administrativo debe procesar el expediente en un plazo de tres días."
             },
             {
-                "Término en español": "Procesar",
-                "Ejemplo en francés": "L'ordinateur met du temps à traiter ces données.",
-                "Ejemplo en español": "El ordenador tarda en procesar estos datos."
+                "Término en español": "Tratar (a una persona) / Atender médicamente",
+                "Ejemplo en francés": "Le personnel soignant a su traiter le patient avec beaucoup d'attention.",
+                "Ejemplo en español": "El personal de salud supo atender al paciente con mucha atención."
             }
         ]
     },
     {
         "Término en francés": "Tranchant",
         "categoría": "Descripciones y Cualidades",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Afilado / Cortante",
-                "Ejemplo en francés": "L'outil est si tranchant qu'il faut le manipuler avec prudence.",
-                "Ejemplo en español": "La herramienta está tan afilada que hay que manipularla con precaución."
+                "Término en español": "Afilado / Cortante (filo)",
+                "Ejemplo en francés": "Prenez garde en manipulant cet outil particulièrement tranchant.",
+                "Ejemplo en español": "Tenga cuidado al manipular esta herramienta particularmente afilada."
+            },
+            {
+                "Término en español": "Tajante / Contundente (tono o decisión)",
+                "Ejemplo en francés": "Le superviseur a répondu d'un ton ferme et tranchant.",
+                "Ejemplo en español": "El supervisor respondió con un tono firme y tajante."
             }
         ]
     },
     {
         "Término en francés": "Transmettre",
         "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
         "definiciones": [
             {
-                "Término en español": "Transmitir",
-                "Ejemplo en francés": "Il est important de transmettre nos traditions aux enfants.",
-                "Ejemplo en español": "Es importante transmitir nuestras tradiciones a los niños."
+                "Término en español": "Transmitir / Enviar (información o documentos)",
+                "Ejemplo en francés": "Je vais vous transmettre la documentation technique par courriel.",
+                "Ejemplo en español": "Le voy a transmitir la documentación técnica por correo electrónico."
+            },
+            {
+                "Término en español": "Contagiar / Traspasar (enfermedad o saber)",
+                "Ejemplo en francés": "Il cherche à transmettre ses compétences aux nouveaux arrivants.",
+                "Ejemplo en español": "Busca transmitir sus conocimientos a los recién llegados."
             }
         ]
     },
     {
         "Término en francés": "Venir",
+        "categoría": "Acciones y Movimiento",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Venir",
-                "Ejemplo en francés": "Est-ce que tu veux venir au ciné avec nous ce soir ?",
-                "Ejemplo en español": "¿Quieres venir al cine con nosotros esta noche?"
+                "Término en español": "Venir / Llegar",
+                "Ejemplo en francés": "Pouvez-vous venir à notre bureau lundi matin ?",
+                "Ejemplo en español": "¿Puede usted venir a nuestra oficina el lunes por la mañana?"
+            },
+            {
+                "Término en español": "Acabar de (venir de + infinitivo)",
+                "Ejemplo en francés": "Le responsable vient de signer les documents officiels.",
+                "Ejemplo en español": "El responsable acaba de firmar los documentos oficiales."
             }
-        ],
-        "categoría": "Acciones y Movimiento"
+        ]
     },
     {
         "Término en francés": "Verrouillage",
         "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Bloqueo / Cierre",
-                "Ejemplo en francés": "Le verrouillage automatique des portes est activé.",
-                "Ejemplo en español": "El bloqueo automático de las puertas está activado."
+                "Término en español": "Bloqueo / Cierre con llave",
+                "Ejemplo en francés": "Le verrouillage automatique des portes s'active dès le démarrage.",
+                "Ejemplo en español": "El bloqueo automático de las puertas se activa desde el arranque."
             }
         ]
     },
     {
         "Término en francés": "Verti",
         "categoría": "Salud, Bienestar y Emociones",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Vértigo (forma abreviada/jerga)",
-                "Ejemplo en francés": "J'ai eu un petit verti en regardant en bas.",
-                "Ejemplo en español": "Me dio un pequeño vértigo al mirar hacia abajo."
+                "Término en español": "Vertido / Servido (participio o forma conjugada de vertir / verser)",
+                "Ejemplo en francés": "L'huile usagée a été correctement collectée sans être vertie au sol.",
+                "Ejemplo en español": "El aceite usado fue recolectado adecuadamente sin ser vertido en el suelo."
             }
         ]
     },
     {
         "Término en francés": "Vivant",
         "categoría": "Salud, Bienestar y Emociones",
+        "Registro": "Estándar",
         "definiciones": [
             {
-                "Término en español": "Vivo / Animado",
-                "Ejemplo en francés": "Ce quartier est très vivant, surtout pendant le week-end.",
-                "Ejemplo en español": "Este barrio está muy vivo, especialmente durante el fin de semana."
+                "Término en español": "Vivo / Con vida",
+                "Ejemplo en francés": "Tous les passagers sont sortis vivants et indemnes de l'accident.",
+                "Ejemplo en español": "Todos los pasajeros salieron vivos e ilesos del accidente."
+            },
+            {
+                "Término en español": "Animado / Concurrido",
+                "Ejemplo en francés": "Le centre-ville devient très vivant lors des fins de semaine d'été.",
+                "Ejemplo en español": "El centro de la ciudad se vuelve muy animado durante los fines de semana de verano."
             }
         ]
     }

@@ -158,62 +158,126 @@ function showCard() {
     cardElement.classList.remove('flipped');
 
     if (filteredFlashcards.length === 0) {
-        front.innerHTML = '<p class="no-data">No hay palabras disponibles.</p>';
+        front.innerHTML = `
+            <div class="no-data">
+                <i data-lucide="search-x" style="width:42px;height:42px;margin-bottom:12px;opacity:0.5;"></i>
+                <p>No se encontraron palabras con los filtros actuales.</p>
+            </div>
+        `;
         back.style.display = 'none';
+        lucide.createIcons();
+        updateCounter();
         return;
     }
 
     back.style.display = 'flex';
     const card = filteredFlashcards[currentFlashcardIndex];
     const isLearned = learnedTerms.includes(card["Término en francés"]);
-    const cardCat = card["categoría"] || 'General';
+    const cardCat = card["categoría"] || card["categoria"] || 'General';
+    const cardReg = card["Registro"] || 'Estándar';
+    const regClass = cardReg.toLowerCase() === 'formal' ? 'badge-formal' : (cardReg.toLowerCase() === 'familiar' ? 'badge-familiar' : 'badge-estandar');
+    const cleanWord = (card["Término en francés"] || '').replace(/'/g, "\\'");
+
+    // Equalizer animado HTML
+    const equalizerHtml = `
+        <span class="audio-equalizer" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+        </span>
+    `;
 
     // CARA FRONTAL
     front.innerHTML = `
-        <span class="card-category-badge"><i data-lucide="bookmark" style="width:12px;height:12px;"></i>${cardCat}</span>
-        <button class="learned-toggle ${isLearned ? 'is-learned' : ''}" 
-                onclick="event.stopPropagation(); toggleLearned('${card["Término en francés"].replace(/'/g, "\\'")}')" title="¿Aprendida?">
-            <i data-lucide="${isLearned ? 'check-circle' : 'circle'}"></i>
-        </button>
-        <h1 class="word-fr speakable" onclick="event.stopPropagation(); speak('${card["Término en francés"].replace(/'/g, "\\'")}')">${card["Término en francés"]}</h1>
+        <div class="flashcard-header">
+            <div class="flashcard-badges">
+                <span class="card-category-badge">
+                    <i data-lucide="bookmark" style="width:13px;height:13px;"></i>
+                    <span>${cardCat}</span>
+                </span>
+                ${cardReg ? `<span class="card-register-badge ${regClass}">${cardReg}</span>` : ''}
+            </div>
+            <div class="flashcard-actions">
+                <button class="card-action-btn speak-btn" onclick="event.stopPropagation(); speak('${cleanWord}', this)" title="Escuchar pronunciación">
+                    <i data-lucide="volume-2" style="width:18px;height:18px;"></i>
+                    ${equalizerHtml}
+                </button>
+                <button class="card-action-btn learned-toggle ${isLearned ? 'is-learned' : ''}" 
+                        onclick="event.stopPropagation(); toggleLearned('${cleanWord}')" title="${isLearned ? 'Aprendida' : 'Marcar como aprendida'}">
+                    <i data-lucide="${isLearned ? 'check-circle' : 'circle'}" style="width:19px;height:19px;"></i>
+                </button>
+            </div>
+        </div>
+        <div class="word-fr-container">
+            <h1 class="word-fr speakable" onclick="event.stopPropagation(); speak('${cleanWord}', this)">${card["Término en francés"]}</h1>
+            <div class="card-hint-flip">
+                <i data-lucide="rotate-cw" style="width:13px;height:13px;"></i>
+                <span>Toca la tarjeta para voltear</span>
+            </div>
+        </div>
     `;
 
-    // CARA POSTERIOR (Múltiples definiciones)
+    // CARA POSTERIOR (Múltiples definiciones responsivas)
     let verbHtml = card.verbo_infinitivo ? ` <span class="word-infinitive-inline">(${card.verbo_infinitivo})</span>` : '';
     let contentHtml = `
-        <span class="card-category-badge subtle"><i data-lucide="bookmark" style="width:11px;height:11px;"></i>${cardCat}</span>
+        <div class="flashcard-header">
+            <div class="flashcard-badges">
+                <span class="card-category-badge subtle">
+                    <i data-lucide="bookmark" style="width:12px;height:12px;"></i>
+                    <span>${cardCat}</span>
+                </span>
+                ${cardReg ? `<span class="card-register-badge ${regClass}">${cardReg}</span>` : ''}
+            </div>
+            <div class="flashcard-actions">
+                <button class="card-action-btn speak-btn" onclick="event.stopPropagation(); speak('${cleanWord}', this)" title="Escuchar pronunciación">
+                    <i data-lucide="volume-2" style="width:18px;height:18px;"></i>
+                    ${equalizerHtml}
+                </button>
+                <button class="card-action-btn learned-toggle ${isLearned ? 'is-learned' : ''}" 
+                        onclick="event.stopPropagation(); toggleLearned('${cleanWord}')" title="${isLearned ? 'Aprendida' : 'Marcar como aprendida'}">
+                    <i data-lucide="${isLearned ? 'check-circle' : 'circle'}" style="width:19px;height:19px;"></i>
+                </button>
+            </div>
+        </div>
         <div class="word-fr-small" style="display:flex; justify-content:center; align-items:center; gap:8px;">
-            ${card["Término en francés"]}${verbHtml}
+            <span class="speakable" onclick="event.stopPropagation(); speak('${cleanWord}', this)">${card["Término en francés"]}</span>${verbHtml}
         </div>`;
 
     if (card.definiciones && card.definiciones.length > 0) {
-        contentHtml += card.definiciones.map(def => `
-            <div class="def-block" style="width:100%; margin-bottom: 20px;">
-                <div class="es-container" style="text-align: center; margin-bottom: 12px;">
-                    ${(() => {
-                        const esTerm = def["Término en español"];
-                        const match = esTerm.match(/^(.*?)\s*\((.*?)\)\s*$/); // Detecta paréntesis al final de forma flexible
-                        if (match) {
-                            return `
-                                <div class="word-es">${match[1].trim()}</div>
-                                <div class="word-es-sub">(${match[2].trim()})</div>
-                            `;
-                        }
-                        return `<div class="word-es">${esTerm}</div>`;
-                    })()}
-                </div>
-                <div class="sentence-group">
-                    <div class="sentence-fr-row speakable" onclick="event.stopPropagation(); speak('${def["Ejemplo en francés"].replace(/'/g, "\\'")}')">
-                        <span>${def["Ejemplo en francés"]}</span>
+        contentHtml += card.definiciones.map(def => {
+            const esTerm = def["Término en español"] || '';
+            const frEx = (def["Ejemplo en francés"] || '').replace(/'/g, "\\'");
+            const esEx = def["Ejemplo en español"] || '';
+            const match = esTerm.match(/^(.*?)\s*\((.*?)\)\s*$/);
+
+            let esTermHtml = '';
+            if (match) {
+                esTermHtml = `
+                    <div class="word-es">${match[1].trim()}</div>
+                    <div class="word-es-sub">(${match[2].trim()})</div>
+                `;
+            } else {
+                esTermHtml = `<div class="word-es">${esTerm}</div>`;
+            }
+
+            return `
+                <div class="def-block">
+                    <div class="es-container" style="text-align: center;">
+                        ${esTermHtml}
                     </div>
-                    <div class="sentence-es">${def["Ejemplo en español"]}</div>
+                    ${def["Ejemplo en francés"] ? `
+                    <div class="sentence-group">
+                        <div class="sentence-fr-row speakable" onclick="event.stopPropagation(); speak('${frEx}', this)">
+                            <i data-lucide="volume-2" class="sentence-audio-icon"></i>
+                            <span>${def["Ejemplo en francés"]}</span>
+                        </div>
+                        ${esEx ? `<div class="sentence-es">${esEx}</div>` : ''}
+                    </div>` : ''}
                 </div>
-            </div>
-        `).join('<hr style="margin: 5px 0; opacity: 0.1;">');
+            `;
+        }).join('');
     }
 
-    back.innerHTML = `<div class="card-content" style="width:100%">${contentHtml}</div>`;
-    lucide.createIcons(); // Inicializar iconos en front y back
+    back.innerHTML = `<div class="card-content">${contentHtml}</div>`;
+    lucide.createIcons();
 
     // Animación de entrada suave
     cardElement.style.animation = 'none';
@@ -256,20 +320,88 @@ function toggleLearned(term) {
         learnedTerms = learnedTerms.filter(t => t !== term);
     } else {
         learnedTerms.push(term);
-        // Feedback Háptico de éxito (vibración doble corta)
         if (navigator.vibrate) navigator.vibrate([10, 30, 10]);
     }
     localStorage.setItem('learnedTerms', JSON.stringify(learnedTerms));
     showCard();
 }
 
-function speak(text) {
+function speak(text, triggerEl = null) {
+    if (!('speechSynthesis' in window)) return;
+
     window.speechSynthesis.cancel();
+    document.querySelectorAll('.is-speaking').forEach(el => el.classList.remove('is-speaking'));
+
     const utterance = new SpeechSynthesisUtterance(text);
     utterance.lang = 'fr-FR';
     utterance.rate = 0.9;
+
+    const targets = [];
+    if (triggerEl) {
+        targets.push(triggerEl);
+    }
+
+    // Si estamos pronunciando la palabra principal, iluminar botones y la palabra
+    const currentCard = filteredFlashcards[currentFlashcardIndex];
+    if (currentCard && text === currentCard["Término en francés"]) {
+        const wordEl = document.querySelector('.word-fr');
+        if (wordEl) targets.push(wordEl);
+        document.querySelectorAll('.speak-btn').forEach(btn => targets.push(btn));
+    }
+
+    utterance.onstart = () => {
+        targets.forEach(el => el && el.classList.add('is-speaking'));
+    };
+
+    const cleanup = () => {
+        targets.forEach(el => el && el.classList.remove('is-speaking'));
+    };
+
+    utterance.onend = cleanup;
+    utterance.onerror = cleanup;
+
     window.speechSynthesis.speak(utterance);
 }
+
+// Atajos de teclado para navegación rápida
+document.addEventListener('keydown', (e) => {
+    if (document.activeElement === document.getElementById('searchInput')) return;
+
+    switch (e.key) {
+        case ' ':
+            e.preventDefault();
+            flipCard();
+            break;
+        case 'ArrowRight':
+            e.preventDefault();
+            nextCard();
+            break;
+        case 'ArrowLeft':
+            e.preventDefault();
+            prevCard();
+            break;
+        case 's':
+        case 'S':
+        case 'a':
+        case 'A':
+            if (filteredFlashcards.length > 0) {
+                const card = filteredFlashcards[currentFlashcardIndex];
+                speak(card["Término en francés"]);
+            }
+            break;
+        case 'l':
+        case 'L':
+            if (filteredFlashcards.length > 0) {
+                const card = filteredFlashcards[currentFlashcardIndex];
+                toggleLearned(card["Término en francés"]);
+            }
+            break;
+        case 'r':
+        case 'R':
+            randomCard();
+            break;
+    }
+});
 
 // ESTADÍSTICAS
 function toggleView() {

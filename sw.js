@@ -2,11 +2,11 @@
   Permite usar la app sin internet.
   Siempre intenta traer la versión más nueva; si no hay conexión, usa la última guardada.
 */
-const CACHE = 'vocabulaire-v1';
+const CACHE = 'vocabulaire-v2';
 const BASICOS = [
   './',
   'index.html',
-  'styles.css?v=3.3',
+  'styles.css?v=3.4',
   'script.js?v=3.3',
   'vocabulario.json',
   'manifest.json',

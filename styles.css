@@ -165,10 +165,11 @@ body {
   flex-direction: column;
   align-items: center;
   justify-content: flex-start;
-  padding: env(safe-area-inset-top) 16px env(safe-area-inset-bottom);
+  padding: env(safe-area-inset-top) max(16px, env(safe-area-inset-right)) env(safe-area-inset-bottom) max(16px, env(safe-area-inset-left));
   transition: background-color var(--motion-duration-medium) var(--motion-easing-standard),
               color var(--motion-duration-medium) var(--motion-easing-standard);
   min-height: 100vh;
+  min-height: 100dvh; /* altura real visible en celular */
 }
 
 /* M3 Ambient Mesh Glow */
@@ -449,6 +450,7 @@ body::before {
   flex-grow: 1;
   min-height: 380px;
   max-height: clamp(380px, 60vh, 580px);
+  max-height: clamp(380px, 60dvh, 580px);
   margin: 0 auto 14px;
   cursor: pointer;
   user-select: none;
@@ -570,14 +572,14 @@ body::before {
 }
 
 .card-category-badge.subtle {
-  font-size: 0.72rem;
+  font-size: 0.78rem;
   padding: 4px 10px;
   opacity: 0.9;
 }
 
 /* Badge de Registro (M3 Tonal Chips) */
 .card-register-badge {
-  font-size: 0.68rem;
+  font-size: 0.74rem;
   font-weight: 700;
   padding: 4px 9px;
   border-radius: var(--shape-corner-sm);
@@ -1101,6 +1103,7 @@ body::before {
   .flashcard-wrapper {
     min-height: 360px;
     max-height: 62vh;
+    max-height: 62dvh;
   }
 
   .word-fr {
@@ -1205,4 +1208,82 @@ input:focus-visible,
 #reverseToggle.active {
   background-color: var(--md-sys-color-secondary-container);
   color: var(--md-sys-color-on-secondary-container);
+}
+
+/* ===== Detalles para celular ===== */
+/* Botones de al menos 44 px para tocarlos con el dedo */
+.card-action-btn {
+  width: 44px;
+  height: 44px;
+}
+
+.clear-search-btn {
+  width: 44px;
+  height: 44px;
+}
+
+/* Barra de botones de abajo: deja espacio para la barra de inicio del iPhone */
+.controls {
+  padding-bottom: calc(24px + env(safe-area-inset-bottom));
+}
+
+/* Letras pequeñas un poco más grandes */
+.filter-label {
+  font-size: 0.75rem;
+}
+
+/* Celular acostado: todo más compacto para que la tarjeta y los botones quepan */
+@media (orientation: landscape) and (max-height: 500px) {
+  .header {
+    margin-top: 4px;
+    margin-bottom: 6px;
+  }
+
+  .filter-btn {
+    min-height: 40px;
+    flex-direction: row;
+    gap: 6px;
+  }
+
+  .search-container,
+  .category-filter-container {
+    margin-bottom: 6px;
+  }
+
+  /* Búsqueda y temas lado a lado para dejar más espacio a la tarjeta */
+  #studyContainer {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 10px;
+  }
+
+  #studyContainer > .flashcard-wrapper,
+  #studyContainer > .controls {
+    grid-column: 1 / -1;
+  }
+
+  .flashcard-wrapper {
+    min-height: 0;
+    height: calc(100dvh - 190px);
+    max-height: none;
+    margin-bottom: 6px;
+  }
+
+  .flashcard-front,
+  .flashcard-back {
+    padding: 10px 14px;
+  }
+
+  .card-hint-flip {
+    display: none;
+  }
+
+  .controls {
+    padding-top: 6px;
+    padding-bottom: calc(8px + env(safe-area-inset-bottom));
+  }
+
+  .word-fr {
+    font-size: clamp(1.5rem, 9dvh, 2.4rem);
+  }
 }

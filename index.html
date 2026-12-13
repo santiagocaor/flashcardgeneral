@@ -4,6 +4,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#121318">
+  <meta name="description" content="Tarjetas para estudiar vocabulario en francés">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
   <title>Vocabulaire Français | Tarjetas de estudio</title>
   <!-- Google Fonts: Plus Jakarta Sans & Roboto (Material Design 3) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -12,7 +17,7 @@
     href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Roboto:wght@400;500;700&display=swap"
     rel="stylesheet">
   <!-- Estilos Externos M3 -->
-  <link rel="stylesheet" href="styles.css?v=3.2">
+  <link rel="stylesheet" href="styles.css?v=3.3">
   <!-- Lucide Icons Library -->
   <script src="https://unpkg.com/lucide@1.91.0/dist/umd/lucide.min.js"></script>
 </head>
@@ -94,6 +99,10 @@
         <button class="btn-action" onclick="nextCard()" title="Siguiente" aria-label="Tarjeta siguiente">
           <i data-lucide="chevron-right"></i>
         </button>
+        <button class="btn-action" id="reverseToggle" onclick="toggleReverse()" title="Cambiar a español → francés"
+          aria-label="Practicar de español a francés" aria-pressed="false">
+          <i data-lucide="arrow-left-right"></i>
+        </button>
         <div class="counter-external" id="cardCounter" aria-live="polite">0 / 0</div>
       </div>
     </div>
@@ -101,7 +110,7 @@
   </div>
 
   <!-- Lógica Externa -->
-  <script src="script.js?v=3.2"></script>
+  <script src="script.js?v=3.3"></script>
 </body>
 
 </html>

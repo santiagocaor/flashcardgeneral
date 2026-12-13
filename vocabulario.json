@@ -3103,13 +3103,14 @@
         ]
     },
     {
-        "Término en francés": "Verti",
+        "Término en francés": "Versé",
         "categoría": "Salud, Bienestar y Emociones",
         "Registro": "Estándar",
+        "verbo_infinitivo": "verser",
         "definiciones": [
             {
-                "Término en español": "Vertido / Servido (participio o forma conjugada de vertir / verser)",
-                "Ejemplo en francés": "L'huile usagée a été correctement collectée sans être vertie au sol.",
+                "Término en español": "Vertido / Servido (participio de verser)",
+                "Ejemplo en francés": "L'huile usagée a été correctement collectée sans être versée au sol.",
                 "Ejemplo en español": "El aceite usado fue recolectado adecuadamente sin ser vertido en el suelo."
             }
         ]

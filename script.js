@@ -530,6 +530,8 @@ document.addEventListener('keydown', (e) => {
             break;
         case 's':
         case 'S':
+            // En modo español → francés no pronunciar antes de voltear (sería decir la respuesta)
+            if (reverseMode && !document.getElementById('flashcard').classList.contains('flipped')) break;
             if (filteredFlashcards.length > 0) {
                 const card = filteredFlashcards[currentFlashcardIndex];
                 speak(card["Término en francés"]);

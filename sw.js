@@ -2,12 +2,12 @@
   Permite usar la app sin internet.
   Siempre intenta traer la versión más nueva; si no hay conexión, usa la última guardada.
 */
-const CACHE = 'vocabulaire-v2';
+const CACHE = 'vocabulaire-v3';
 const BASICOS = [
   './',
   'index.html',
-  'styles.css?v=3.4',
-  'script.js?v=3.3',
+  'styles.css?v=3.5',
+  'script.js?v=3.5',
   'vocabulario.json',
   'manifest.json',
   'icons/icon-192.png',
@@ -32,13 +32,15 @@ self.addEventListener('fetch', (event) => {
   event.respondWith(
     fetch(req)
       .then(resp => {
-        if (resp && (resp.ok || resp.type === 'opaque')) {
-          const copy = resp.clone();
-          caches.open(CACHE).then(cache => cache.put(req, copy));
-        }
+        // Una respuesta con error o vacía (como una publicación dañada) no reemplaza la copia buena
+        const empty = resp.type !== 'opaque' && resp.headers.get('content-length') === '0';
+        if (!resp || empty || !(resp.ok || resp.type === 'opaque')) throw new Error('respuesta no válida');
+        const copy = resp.clone();
+        caches.open(CACHE).then(cache => cache.put(req, copy));
         return resp;
       })
       .catch(() => caches.match(req, { ignoreSearch: req.mode === 'navigate' })
-        .then(hit => hit || (req.mode === 'navigate' ? caches.match('index.html') : undefined)))
+        .then(hit => hit || (req.mode === 'navigate' ? caches.match('index.html') : undefined))
+        .then(hit => hit || fetch(req)))
   );
 });

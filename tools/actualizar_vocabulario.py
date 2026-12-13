@@ -56,6 +56,19 @@ def bloques(texto: str):
                 yield fecha, texto[inicio : i + 1]
 
 
+def solo_ascii(texto: str) -> str:
+    """Quita las letras con tilde, como hace Gemini cuando escribe mal un bloque."""
+    return "".join(c for c in texto.lower() if c.isascii())
+
+
+def nombre_danado(b: dict) -> str:
+    """Si el bloque trae las claves sin tildes, devuelve el nombre de la palabra."""
+    for k, v in b.items():
+        if re.fullmatch(r"T\w*rmino en fr\w*s", k) and isinstance(v, str):
+            return v.strip()
+    return ""
+
+
 def validar(b: dict, temas: set, fecha: str) -> tuple[dict | None, str]:
     nombre = str(b.get("Término en francés", "")).strip()
     if not nombre:
@@ -93,6 +106,7 @@ def main() -> int:
     crudo = VOCAB.read_text(encoding="utf-8")
     vocab = json.loads(crudo)
     existentes = {c["Término en francés"].strip().lower() for c in vocab}
+    existentes_ascii = {solo_ascii(n) for n in existentes}
     temas = {c.get("categoría") for c in vocab if c.get("categoría")}
 
     nuevas, avisos = [], []
@@ -103,6 +117,8 @@ def main() -> int:
             avisos.append(f"bloque mal escrito: {bloque[:60]!r}")
             continue
         tarjeta, aviso = validar(datos, temas, fecha)
+        if aviso and solo_ascii(nombre_danado(datos)) in existentes_ascii:
+            continue  # bloque sin tildes de una palabra que ya está en la app (corregida a mano)
         if aviso:
             avisos.append(aviso)
             continue

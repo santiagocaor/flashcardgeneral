@@ -141,7 +141,9 @@ function applyFilter() {
 function setFilter(filter) {
     currentFilter = filter;
     document.querySelectorAll('.filter-btn').forEach(btn => {
-        btn.classList.toggle('active', btn.id === `filter-${filter}`);
+        const isActive = btn.id === `filter-${filter}`;
+        btn.classList.toggle('active', isActive);
+        btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
     });
     applyFilter();
 }
@@ -206,12 +208,12 @@ function showCard() {
                 ${cardReg ? `<span class="card-register-badge ${regClass}">${esc(cardReg)}</span>` : ''}
             </div>
             <div class="flashcard-actions">
-                <button class="card-action-btn speak-btn" onclick="event.stopPropagation(); speak(this.dataset.text, this)" data-text="${cleanWord}" title="Escuchar pronunciación">
+                <button class="card-action-btn speak-btn" onclick="event.stopPropagation(); speak(this.dataset.text, this)" data-text="${cleanWord}" title="Escuchar pronunciación" aria-label="Escuchar pronunciación">
                     <i data-lucide="volume-2" style="width:18px;height:18px;"></i>
                     ${equalizerHtml}
                 </button>
                 <button class="card-action-btn learned-toggle ${isLearned ? 'is-learned' : ''}" 
-                        onclick="event.stopPropagation(); toggleLearned(this.dataset.text)" data-text="${cleanWord}" title="${isLearned ? 'Aprendida' : 'Marcar como aprendida'}">
+                        onclick="event.stopPropagation(); toggleLearned(this.dataset.text)" data-text="${cleanWord}" title="${isLearned ? 'Aprendida' : 'Marcar como aprendida'}" aria-label="${isLearned ? 'Quitar de aprendidas' : 'Marcar como aprendida'}" aria-pressed="${isLearned}">
                     <i data-lucide="${isLearned ? 'check-circle' : 'circle'}" style="width:19px;height:19px;"></i>
                 </button>
             </div>
@@ -237,12 +239,12 @@ function showCard() {
                 ${cardReg ? `<span class="card-register-badge ${regClass}">${esc(cardReg)}</span>` : ''}
             </div>
             <div class="flashcard-actions">
-                <button class="card-action-btn speak-btn" onclick="event.stopPropagation(); speak(this.dataset.text, this)" data-text="${cleanWord}" title="Escuchar pronunciación">
+                <button class="card-action-btn speak-btn" onclick="event.stopPropagation(); speak(this.dataset.text, this)" data-text="${cleanWord}" title="Escuchar pronunciación" aria-label="Escuchar pronunciación">
                     <i data-lucide="volume-2" style="width:18px;height:18px;"></i>
                     ${equalizerHtml}
                 </button>
                 <button class="card-action-btn learned-toggle ${isLearned ? 'is-learned' : ''}" 
-                        onclick="event.stopPropagation(); toggleLearned(this.dataset.text)" data-text="${cleanWord}" title="${isLearned ? 'Aprendida' : 'Marcar como aprendida'}">
+                        onclick="event.stopPropagation(); toggleLearned(this.dataset.text)" data-text="${cleanWord}" title="${isLearned ? 'Aprendida' : 'Marcar como aprendida'}" aria-label="${isLearned ? 'Quitar de aprendidas' : 'Marcar como aprendida'}" aria-pressed="${isLearned}">
                     <i data-lucide="${isLearned ? 'check-circle' : 'circle'}" style="width:19px;height:19px;"></i>
                 </button>
             </div>
@@ -375,10 +377,17 @@ function speak(text, triggerEl = null) {
 
 // Atajos de teclado para navegación rápida
 document.addEventListener('keydown', (e) => {
-    if (document.activeElement === document.getElementById('searchInput')) return;
+    // No usar atajos mientras se escribe o se usa otro control (botón, lista)
+    const active = document.activeElement;
+    const cardEl = document.getElementById('flashcard');
+    if (active && active !== cardEl && active.matches('input, textarea, select, button, [contenteditable]')) return;
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    // En la vista de estadísticas no hay tarjeta
+    if (document.getElementById('studyContainer').style.display === 'none') return;
 
     switch (e.key) {
         case ' ':
+        case 'Enter':
             e.preventDefault();
             flipCard();
             break;
@@ -424,12 +433,14 @@ function toggleView() {
         study.style.display = 'none';
         stats.style.display = 'block';
         toggleBtn.innerHTML = '<i data-lucide="layout"></i>';
+        toggleBtn.setAttribute('aria-label', 'Volver a las tarjetas');
         lucide.createIcons();
         document.querySelector('.header').classList.remove('focus-mode');
     } else {
         study.style.display = 'block';
         stats.style.display = 'none';
         toggleBtn.innerHTML = '<i data-lucide="bar-chart-3"></i>';
+        toggleBtn.setAttribute('aria-label', 'Ver estadísticas');
         lucide.createIcons();
     }
 }

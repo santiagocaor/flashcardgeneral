@@ -3151,6 +3151,7 @@
         "Término en francés": "Trajet",
         "categoría": "Ciudad, Transporte y Viajes",
         "Registro": "Estándar",
+        "fecha": "2026-09-19",
         "definiciones": [
             {
                 "Término en español": "Trayecto / Recorrido",
@@ -3163,6 +3164,7 @@
         "Término en francés": "Régler",
         "categoría": "Acciones y Movimiento",
         "Registro": "Estándar",
+        "fecha": "2026-09-19",
         "definiciones": [
             {
                 "Término en español": "Pagar / Abonar (una cuenta o factura)",
@@ -3180,6 +3182,7 @@
         "Término en francés": "Colocataire",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-09-20",
         "definiciones": [
             {
                 "Término en español": "Compañero / Compañera de piso (o de apartamento)",
@@ -3192,6 +3195,7 @@
         "Término en francés": "Démarche",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-09-20",
         "definiciones": [
             {
                 "Término en español": "Trámite / Gestión administrativa",
@@ -3209,6 +3213,7 @@
         "Término en francés": "Coordonnées",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-09-21",
         "definiciones": [
             {
                 "Término en español": "Datos de contacto (teléfono, dirección, correo electrónico)",
@@ -3221,6 +3226,7 @@
         "Término en francés": "Dossier",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Estándar",
+        "fecha": "2026-09-21",
         "definiciones": [
             {
                 "Término en español": "Expediente / Carpeta de documentos",
@@ -3238,6 +3244,7 @@
         "Término en francés": "Déménager",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-09-22",
         "definiciones": [
             {
                 "Término en español": "Mudarse / Cambiar de vivienda",
@@ -3250,6 +3257,7 @@
         "Término en francés": "Échéance",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-09-22",
         "definiciones": [
             {
                 "Término en español": "Fecha límite / Vencimiento (de un plazo o pago)",
@@ -3267,6 +3275,7 @@
         "Término en francés": "Bail",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-09-23",
         "definiciones": [
             {
                 "Término en español": "Contrato de arrendamiento / Alquiler",
@@ -3279,6 +3288,7 @@
         "Término en francés": "Quotidien",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-09-23",
         "definiciones": [
             {
                 "Término en español": "Vida cotidiana / Rutina diaria",
@@ -3296,6 +3306,7 @@
         "Término en francés": "Quittance",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-09-24",
         "definiciones": [
             {
                 "Término en español": "Recibo / Comprobante de pago (de alquiler o servicio)",
@@ -3308,6 +3319,7 @@
         "Término en francés": "Pièce",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-09-24",
         "definiciones": [
             {
                 "Término en español": "Habitación / Cuarto (en una vivienda)",
@@ -3325,6 +3337,7 @@
         "Término en francés": "Télétravail",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Estándar",
+        "fecha": "2026-09-25",
         "definiciones": [
             {
                 "Término en español": "Teletrabajo / Trabajo a distancia",
@@ -3337,6 +3350,7 @@
         "Término en francés": "Prestation",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-09-25",
         "definiciones": [
             {
                 "Término en español": "Servicio / Prestación profesional",
@@ -3354,6 +3368,7 @@
         "Término en francés": "Résilier",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-09-26",
         "definiciones": [
             {
                 "Término en español": "Rescindir / Cancelar (un contrato o póliza)",
@@ -3366,6 +3381,7 @@
         "Término en francés": "Emplacement",
         "categoría": "Ciudad, Transporte y Viajes",
         "Registro": "Estándar",
+        "fecha": "2026-09-26",
         "definiciones": [
             {
                 "Término en español": "Ubicación / Localización",
@@ -3383,6 +3399,7 @@
         "Término en francés": "Facture",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Estándar",
+        "fecha": "2026-09-27",
         "definiciones": [
             {
                 "Término en español": "Factura / Cuenta",
@@ -3395,6 +3412,7 @@
         "Término en francés": "Avis",
         "categoría": "Salud, Bienestar y Emociones",
         "Registro": "Estándar",
+        "fecha": "2026-09-27",
         "definiciones": [
             {
                 "Término en español": "Opinión / Parecer",
@@ -3412,6 +3430,7 @@
         "Término en francés": "Attestation",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-09-28",
         "definiciones": [
             {
                 "Término en español": "Certificado / Constancia oficial",
@@ -3424,6 +3443,7 @@
         "Término en francés": "Glisser",
         "categoría": "Acciones y Movimiento",
         "Registro": "Estándar",
+        "fecha": "2026-09-28",
         "definiciones": [
             {
                 "Término en español": "Resbalar / Deslizarse",
@@ -3441,6 +3461,7 @@
         "Término en francés": "Courriel",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-09-29",
         "definiciones": [
             {
                 "Término en español": "Correo electrónico",
@@ -3453,6 +3474,7 @@
         "Término en francés": "Compte",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Estándar",
+        "fecha": "2026-09-29",
         "definiciones": [
             {
                 "Término en español": "Cuenta (bancaria o de usuario digital)",
@@ -3470,6 +3492,7 @@
         "Término en francés": "Abonnement",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Estándar",
+        "fecha": "2026-09-30",
         "definiciones": [
             {
                 "Término en español": "Suscripción / Abono",
@@ -3482,6 +3505,7 @@
         "Término en francés": "Menu",
         "categoría": "Alimentación y Gastronomía",
         "Registro": "Estándar",
+        "fecha": "2026-09-30",
         "definiciones": [
             {
                 "Término en español": "Menú / Carta de platos",
@@ -3499,6 +3523,7 @@
         "Término en francés": "Formulaire",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Estándar",
+        "fecha": "2026-10-01",
         "definiciones": [
             {
                 "Término en español": "Formulario",
@@ -3511,6 +3536,7 @@
         "Término en francés": "Bureau",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-10-01",
         "definiciones": [
             {
                 "Término en español": "Escritorio / Mesa de trabajo",
@@ -3528,6 +3554,7 @@
         "Término en francés": "Avenant",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-10-02",
         "definiciones": [
             {
                 "Término en español": "Enmienda / Cláusula adicional (a un contrato)",
@@ -3540,6 +3567,7 @@
         "Término en francés": "Course",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-10-02",
         "definiciones": [
             {
                 "Término en español": "Compra cotidiana / Recado",
@@ -3557,6 +3585,7 @@
         "Término en francés": "Rendez-vous",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-10-03",
         "definiciones": [
             {
                 "Término en español": "Cita / Encuentro programado",
@@ -3569,6 +3598,7 @@
         "Término en francés": "Arrêter",
         "categoría": "Acciones y Movimiento",
         "Registro": "Estándar",
+        "fecha": "2026-10-03",
         "definiciones": [
             {
                 "Término en español": "Detener / Parar (un movimiento o funcionamiento)",
@@ -3586,6 +3616,7 @@
         "Término en francés": "Horaire",
         "categoría": "Ciudad, Transporte y Viajes",
         "Registro": "Estándar",
+        "fecha": "2026-10-04",
         "definiciones": [
             {
                 "Término en español": "Horario / Itinerario de servicio",
@@ -3598,6 +3629,7 @@
         "Término en francés": "Clé",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-10-04",
         "definiciones": [
             {
                 "Término en español": "Llave (de una cerradura o candado)",
@@ -3615,6 +3647,7 @@
         "Término en francés": "Épicerie",
         "categoría": "Alimentación y Gastronomía",
         "Registro": "Estándar",
+        "fecha": "2026-10-05",
         "definiciones": [
             {
                 "Término en español": "Tienda de abarrotes / Supermercado de barrio",
@@ -3627,6 +3660,7 @@
         "Término en francés": "Bourse",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-10-05",
         "definiciones": [
             {
                 "Término en español": "Beca de estudios / Ayuda financiera",
@@ -3644,6 +3678,7 @@
         "Término en francés": "Livraison",
         "categoría": "Ciudad, Transporte y Viajes",
         "Registro": "Estándar",
+        "fecha": "2026-10-06",
         "definiciones": [
             {
                 "Término en español": "Entrega / Envío a domicilio",
@@ -3656,6 +3691,7 @@
         "Término en francés": "Note",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Estándar",
+        "fecha": "2026-10-06",
         "definiciones": [
             {
                 "Término en español": "Cuenta de consumo (en un restaurante o cafetería)",
@@ -3673,6 +3709,7 @@
         "Término en francés": "Reçu",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Estándar",
+        "fecha": "2026-10-07",
         "definiciones": [
             {
                 "Término en español": "Recibo / Comprobante de pago",
@@ -3685,6 +3722,7 @@
         "Término en francés": "Bordereau",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-10-08",
         "definiciones": [
             {
                 "Término en español": "Volante / Comprobante detallado (de entrega, depósito o envío)",
@@ -3697,6 +3735,7 @@
         "Término en francés": "Pharmacie",
         "categoría": "Salud, Bienestar y Emociones",
         "Registro": "Estándar",
+        "fecha": "2026-10-09",
         "definiciones": [
             {
                 "Término en español": "Farmacia",
@@ -3709,6 +3748,7 @@
         "Término en francés": "Carte",
         "categoría": "Ciudad, Transporte y Viajes",
         "Registro": "Estándar",
+        "fecha": "2026-10-09",
         "definiciones": [
             {
                 "Término en español": "Tarjeta / Carné (de transporte, bancaria o de acceso)",
@@ -3726,6 +3766,7 @@
         "Término en francés": "Remboursement",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Estándar",
+        "fecha": "2026-10-10",
         "definiciones": [
             {
                 "Término en español": "Reembolso / Devolución de dinero",
@@ -3738,6 +3779,7 @@
         "Término en francés": "Titre",
         "categoría": "Ciudad, Transporte y Viajes",
         "Registro": "Formal",
+        "fecha": "2026-10-10",
         "definiciones": [
             {
                 "Término en español": "Boleto / Título de transporte",
@@ -3755,6 +3797,7 @@
         "Término en francés": "Bailleur",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-10-11",
         "definiciones": [
             {
                 "Término en español": "Arrendador / Arrendadora (propietario en contrato de alquiler)",
@@ -3767,6 +3810,7 @@
         "Término en francés": "Ligne",
         "categoría": "Ciudad, Transporte y Viajes",
         "Registro": "Estándar",
+        "fecha": "2026-10-11",
         "definiciones": [
             {
                 "Término en español": "Línea (de transporte colectivo o telecomunicaciones)",
@@ -3784,6 +3828,7 @@
         "Término en francés": "Chauffage",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-10-12",
         "definiciones": [
             {
                 "Término en español": "Calefacción",
@@ -3796,6 +3841,7 @@
         "Término en francés": "Écran",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-10-12",
         "definiciones": [
             {
                 "Término en español": "Pantalla (de computadora, teléfono o televisor)",
@@ -3813,6 +3859,7 @@
         "Término en francés": "Virement",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Estándar",
+        "fecha": "2026-10-13",
         "definiciones": [
             {
                 "Término en español": "Transferencia bancaria",
@@ -3825,6 +3872,7 @@
         "Término en francés": "Prise",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-10-13",
         "definiciones": [
             {
                 "Término en español": "Toma de corriente / Enchufe",
@@ -3842,6 +3890,7 @@
         "Término en francés": "Cotisation",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-10-14",
         "definiciones": [
             {
                 "Término en español": "Cuota / Aporte reglamentario (social, sindical o profesional)",
@@ -3854,6 +3903,7 @@
         "Término en francés": "Station",
         "categoría": "Ciudad, Transporte y Viajes",
         "Registro": "Estándar",
+        "fecha": "2026-10-14",
         "definiciones": [
             {
                 "Término en español": "Estación (de metro, tren o autobús)",
@@ -3871,6 +3921,7 @@
         "Término en francés": "Candidature",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-10-15",
         "definiciones": [
             {
                 "Término en español": "Postulación / Candidatura laboral",
@@ -3883,6 +3934,7 @@
         "Término en francés": "Plaque",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-10-15",
         "definiciones": [
             {
                 "Término en español": "Placa de cocción / Hornilla",
@@ -3900,6 +3952,7 @@
         "Término en francés": "Courrier",
         "categoría": "Ciudad, Transporte y Viajes",
         "Registro": "Estándar",
+        "fecha": "2026-10-16",
         "definiciones": [
             {
                 "Término en español": "Correspondencia / Correo postal",
@@ -3912,6 +3965,7 @@
         "Término en francés": "Voie",
         "categoría": "Ciudad, Transporte y Viajes",
         "Registro": "Estándar",
+        "fecha": "2026-10-16",
         "definiciones": [
             {
                 "Término en español": "Carril / Vía de circulación vehicular",
@@ -3929,6 +3983,7 @@
         "Término en francés": "Passeport",
         "categoría": "Ciudad, Transporte y Viajes",
         "Registro": "Formal",
+        "fecha": "2026-10-17",
         "definiciones": [
             {
                 "Término en español": "Pasaporte / Documento oficial de viaje",
@@ -3941,6 +3996,7 @@
         "Término en francés": "Feu",
         "categoría": "Ciudad, Transporte y Viajes",
         "Registro": "Estándar",
+        "fecha": "2026-10-17",
         "definiciones": [
             {
                 "Término en español": "Semáforo / Luz de tráfico",
@@ -3958,6 +4014,7 @@
         "Término en francés": "Entente",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-10-18",
         "definiciones": [
             {
                 "Término en español": "Acuerdo / Convenio formal",
@@ -3970,6 +4027,7 @@
         "Término en francés": "Cour",
         "categoría": "Ciudad, Transporte y Viajes",
         "Registro": "Estándar",
+        "fecha": "2026-10-18",
         "definiciones": [
             {
                 "Término en español": "Patio (de una vivienda o escuela)",
@@ -3987,6 +4045,7 @@
         "Término en francés": "Préavis",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-10-19",
         "definiciones": [
             {
                 "Término en español": "Preaviso / Notificación previa",
@@ -3999,6 +4058,7 @@
         "Término en francés": "Banc",
         "categoría": "Ciudad, Transporte y Viajes",
         "Registro": "Estándar",
+        "fecha": "2026-10-19",
         "definiciones": [
             {
                 "Término en español": "Banco (asiento de parque o espacio público)",
@@ -4016,6 +4076,7 @@
         "Término en francés": "Boutique",
         "categoría": "Ciudad, Transporte y Viajes",
         "Registro": "Estándar",
+        "fecha": "2026-10-20",
         "definiciones": [
             {
                 "Término en español": "Tienda / Comercio minorista",
@@ -4028,6 +4089,7 @@
         "Término en francés": "Vol",
         "categoría": "Ciudad, Transporte y Viajes",
         "Registro": "Estándar",
+        "fecha": "2026-10-20",
         "definiciones": [
             {
                 "Término en español": "Vuelo (en avión o transporte aéreo)",
@@ -4045,6 +4107,7 @@
         "Término en francés": "Mandat",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-10-21",
         "definiciones": [
             {
                 "Término en español": "Mandato / Poder de representación formal",
@@ -4057,6 +4120,7 @@
         "Término en francés": "Revue",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-10-21",
         "definiciones": [
             {
                 "Término en español": "Revista / Publicación periódica",
@@ -4074,6 +4138,7 @@
         "Término en francés": "Chèque",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Estándar",
+        "fecha": "2026-10-22",
         "definiciones": [
             {
                 "Término en español": "Cheque (bancario)",
@@ -4086,6 +4151,7 @@
         "Término en francés": "Bouton",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-10-22",
         "definiciones": [
             {
                 "Término en español": "Botón (de una prenda de vestir)",
@@ -4103,6 +4169,7 @@
         "Término en francés": "Procuration",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-10-23",
         "definiciones": [
             {
                 "Término en español": "Poder notarial / Carta poder (autorización formal de representación)",
@@ -4115,6 +4182,7 @@
         "Término en francés": "Passage",
         "categoría": "Ciudad, Transporte y Viajes",
         "Registro": "Estándar",
+        "fecha": "2026-10-23",
         "definiciones": [
             {
                 "Término en español": "Paso peatonal / Cruce de peatones",
@@ -4132,6 +4200,7 @@
         "Término en francés": "Honoraires",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-10-24",
         "definiciones": [
             {
                 "Término en español": "Honorarios profesionales",
@@ -4144,6 +4213,7 @@
         "Término en francés": "Touche",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-10-24",
         "definiciones": [
             {
                 "Término en español": "Tecla (de un teclado o aparato)",
@@ -4161,6 +4231,7 @@
         "Término en francés": "Déchet",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-10-25",
         "definiciones": [
             {
                 "Término en español": "Residuo / Desecho",
@@ -4173,6 +4244,7 @@
         "Término en francés": "Cabinet",
         "categoría": "Salud, Bienestar y Emociones",
         "Registro": "Estándar",
+        "fecha": "2026-10-25",
         "definiciones": [
             {
                 "Término en español": "Consultorio (médico, dental o terapéutico)",
@@ -4190,6 +4262,7 @@
         "Término en francés": "Cautionnement",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-10-26",
         "definiciones": [
             {
                 "Término en español": "Fianza / Depósito de garantía",
@@ -4202,6 +4275,7 @@
         "Término en francés": "Verre",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-10-26",
         "definiciones": [
             {
                 "Término en español": "Vaso (recipiente para beber)",
@@ -4219,6 +4293,7 @@
         "Término en francés": "Pneu",
         "categoría": "Ciudad, Transporte y Viajes",
         "Registro": "Estándar",
+        "fecha": "2026-10-27",
         "definiciones": [
             {
                 "Término en español": "Neumático / Llanta",
@@ -4231,6 +4306,7 @@
         "Término en francés": "Point",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Estándar",
+        "fecha": "2026-10-27",
         "definiciones": [
             {
                 "Término en español": "Punto / Asunto (de una reunión u orden del día)",
@@ -4248,6 +4324,7 @@
         "Término en francés": "Délai",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-10-28",
         "definiciones": [
             {
                 "Término en español": "Plazo / Tiempo reglamentario asignado",
@@ -4260,6 +4337,7 @@
         "Término en francés": "Feuille",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-10-28",
         "definiciones": [
             {
                 "Término en español": "Hoja (de papel o documento)",
@@ -4277,6 +4355,7 @@
         "Término en francés": "Clause",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-10-29",
         "definiciones": [
             {
                 "Término en español": "Cláusula / Disposición contractual",
@@ -4289,6 +4368,7 @@
         "Término en francés": "Taille",
         "categoría": "Salud, Bienestar y Emociones",
         "Registro": "Estándar",
+        "fecha": "2026-10-29",
         "definiciones": [
             {
                 "Término en español": "Estatura / Altura (de una persona)",
@@ -4306,6 +4386,7 @@
         "Término en francés": "Colis",
         "categoría": "Ciudad, Transporte y Viajes",
         "Registro": "Estándar",
+        "fecha": "2026-10-30",
         "definiciones": [
             {
                 "Término en español": "Paquete / Encomienda",
@@ -4318,6 +4399,7 @@
         "Término en francés": "Poche",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-10-30",
         "definiciones": [
             {
                 "Término en español": "Bolsillo (de una prenda de vestir)",
@@ -4335,6 +4417,7 @@
         "Término en francés": "Manteau",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-10-31",
         "definiciones": [
             {
                 "Término en español": "Abrigo",
@@ -4347,6 +4430,7 @@
         "Término en francés": "Bouchon",
         "categoría": "Ciudad, Transporte y Viajes",
         "Registro": "Estándar",
+        "fecha": "2026-10-31",
         "definiciones": [
             {
                 "Término en español": "Atasco / Embotellamiento de tráfico",
@@ -4364,6 +4448,7 @@
         "Término en francés": "Indemnité",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-11-01",
         "definiciones": [
             {
                 "Término en español": "Compensación / Indemnización económica",
@@ -4376,6 +4461,7 @@
         "Término en francés": "Fenêtre",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-11-01",
         "definiciones": [
             {
                 "Término en español": "Ventana (de una vivienda o edificación)",
@@ -4393,6 +4479,7 @@
         "Término en francés": "Piéton",
         "categoría": "Ciudad, Transporte y Viajes",
         "Registro": "Estándar",
+        "fecha": "2026-11-02",
         "definiciones": [
             {
                 "Término en español": "Peatón / Peatona",
@@ -4405,6 +4492,7 @@
         "Término en francés": "Morceau",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-11-02",
         "definiciones": [
             {
                 "Término en español": "Pedazo / Trozo (de alimento u objeto sólido)",
@@ -4422,6 +4510,7 @@
         "Término en francés": "Récépissé",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-11-03",
         "definiciones": [
             {
                 "Término en español": "Acuse de recibo / Resguardo oficial de depósito",
@@ -4434,6 +4523,7 @@
         "Término en francés": "Pied",
         "categoría": "Salud, Bienestar y Emociones",
         "Registro": "Estándar",
+        "fecha": "2026-11-03",
         "definiciones": [
             {
                 "Término en español": "Pie (extremidad del cuerpo humano)",
@@ -4451,6 +4541,7 @@
         "Término en francés": "Ordonnance",
         "categoría": "Salud, Bienestar y Emociones",
         "Registro": "Formal",
+        "fecha": "2026-11-04",
         "definiciones": [
             {
                 "Término en español": "Receta médica / Prescripción médica",
@@ -4463,6 +4554,7 @@
         "Término en francés": "Siège",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-11-04",
         "definiciones": [
             {
                 "Término en español": "Asiento / Plaza (en un vehículo, teatro o sala)",
@@ -4480,6 +4572,7 @@
         "Término en francés": "Trottoir",
         "categoría": "Ciudad, Transporte y Viajes",
         "Registro": "Estándar",
+        "fecha": "2026-11-05",
         "definiciones": [
             {
                 "Término en español": "Acera / Banqueta",
@@ -4492,6 +4585,7 @@
         "Término en francés": "Billet",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Estándar",
+        "fecha": "2026-11-05",
         "definiciones": [
             {
                 "Término en español": "Billete de banco / Papel moneda",
@@ -4509,6 +4603,7 @@
         "Término en francés": "Chariot",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-11-06",
         "definiciones": [
             {
                 "Término en español": "Carrito (de compras o supermercado)",
@@ -4521,6 +4616,7 @@
         "Término en francés": "Quai",
         "categoría": "Ciudad, Transporte y Viajes",
         "Registro": "Estándar",
+        "fecha": "2026-11-06",
         "definiciones": [
             {
                 "Término en español": "Andén (de tren o metro)",
@@ -4538,6 +4634,7 @@
         "Término en francés": "Déclaration",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-11-07",
         "definiciones": [
             {
                 "Término en español": "Declaración oficial (tributaria o administrativa)",
@@ -4550,6 +4647,7 @@
         "Término en francés": "Porte",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-11-07",
         "definiciones": [
             {
                 "Término en español": "Puerta (de acceso a una vivienda, oficina o edificio)",
@@ -4567,6 +4665,7 @@
         "Término en francés": "Gare",
         "categoría": "Ciudad, Transporte y Viajes",
         "Registro": "Estándar",
+        "fecha": "2026-11-08",
         "definiciones": [
             {
                 "Término en español": "Estación de tren / Estación ferroviaria",
@@ -4579,6 +4678,7 @@
         "Término en francés": "Réglementation",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-11-09",
         "definiciones": [
             {
                 "Término en español": "Normativa / Reglamentación oficial",
@@ -4591,6 +4691,7 @@
         "Término en francés": "Panneau",
         "categoría": "Ciudad, Transporte y Viajes",
         "Registro": "Estándar",
+        "fecha": "2026-11-09",
         "definiciones": [
             {
                 "Término en español": "Señal de tráfico / Cartel vial",
@@ -4608,6 +4709,7 @@
         "Término en francés": "Ruelle",
         "categoría": "Ciudad, Transporte y Viajes",
         "Registro": "Estándar",
+        "fecha": "2026-11-10",
         "definiciones": [
             {
                 "Término en español": "Callejón / Callejuela",
@@ -4620,6 +4722,7 @@
         "Término en francés": "Chambre",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-11-10",
         "definiciones": [
             {
                 "Término en español": "Habitación / Dormitorio (de una casa, apartamento u hotel)",
@@ -4637,6 +4740,7 @@
         "Término en francés": "Adhésion",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-11-11",
         "definiciones": [
             {
                 "Término en español": "Afiliación / Membresía",
@@ -4649,6 +4753,7 @@
         "Término en francés": "Bouche",
         "categoría": "Salud, Bienestar y Emociones",
         "Registro": "Estándar",
+        "fecha": "2026-11-11",
         "definiciones": [
             {
                 "Término en español": "Boca (parte anatómica del cuerpo humano)",
@@ -4666,6 +4771,7 @@
         "Término en francés": "Écharpe",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-11-12",
         "definiciones": [
             {
                 "Término en español": "Bufanda",
@@ -4678,6 +4784,7 @@
         "Término en francés": "Tableau",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-11-12",
         "definiciones": [
             {
                 "Término en español": "Cuadro / Pintura artística (obra de arte)",
@@ -4695,6 +4802,7 @@
         "Término en francés": "Renouvellement",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-11-13",
         "definiciones": [
             {
                 "Término en español": "Renovación (de un contrato, permiso o suscripción)",
@@ -4707,6 +4815,7 @@
         "Término en francés": "Caisse",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-11-13",
         "definiciones": [
             {
                 "Término en español": "Caja registradora / Punto de pago (en un comercio)",
@@ -4724,6 +4833,7 @@
         "Término en francés": "Justificatif",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-11-14",
         "definiciones": [
             {
                 "Término en español": "Comprobante / Documento justificativo",
@@ -4736,6 +4846,7 @@
         "Término en francés": "Règle",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Estándar",
+        "fecha": "2026-11-14",
         "definiciones": [
             {
                 "Término en español": "Regla / Norma (de conducta o funcionamiento)",
@@ -4753,6 +4864,7 @@
         "Término en francés": "Relevé",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-11-15",
         "definiciones": [
             {
                 "Término en español": "Estado de cuenta / Extracto oficial",
@@ -4765,6 +4877,7 @@
         "Término en francés": "Solde",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Estándar",
+        "fecha": "2026-11-15",
         "definiciones": [
             {
                 "Término en español": "Saldo (cantidad disponible o pendiente en una cuenta)",
@@ -4782,6 +4895,7 @@
         "Término en francés": "Permis",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-11-16",
         "definiciones": [
             {
                 "Término en español": "Licencia / Permiso oficial (de conducir, trabajar o construir)",
@@ -4794,6 +4908,7 @@
         "Término en francés": "Quartier",
         "categoría": "Ciudad, Transporte y Viajes",
         "Registro": "Estándar",
+        "fecha": "2026-11-16",
         "definiciones": [
             {
                 "Término en español": "Barrio / Vecindario (zona de una ciudad)",
@@ -4811,6 +4926,7 @@
         "Término en francés": "Acompte",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-11-17",
         "definiciones": [
             {
                 "Término en español": "Anticipo / Abono inicial (pago parcial previo)",
@@ -4823,6 +4939,7 @@
         "Término en francés": "Entretien",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-11-17",
         "definiciones": [
             {
                 "Término en español": "Mantenimiento / Conservación (de un equipo, vehículo o edificio)",
@@ -4840,6 +4957,7 @@
         "Término en francés": "Étagère",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-11-18",
         "definiciones": [
             {
                 "Término en español": "Estante / Repisa",
@@ -4852,6 +4970,7 @@
         "Término en francés": "Taux",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-11-18",
         "definiciones": [
             {
                 "Término en español": "Tasa / Tipo de interés (porcentaje financiero)",
@@ -4869,6 +4988,7 @@
         "Término en francés": "Devis",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-11-19",
         "definiciones": [
             {
                 "Término en español": "Presupuesto / Cotización",
@@ -4881,6 +5001,7 @@
         "Término en francés": "Ampoule",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-11-19",
         "definiciones": [
             {
                 "Término en español": "Bombilla / Foco eléctrico",
@@ -4898,6 +5019,7 @@
         "Término en francés": "Annulation",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-11-20",
         "definiciones": [
             {
                 "Término en español": "Cancelación / Anulación",
@@ -4910,6 +5032,7 @@
         "Término en francés": "Rayon",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-11-20",
         "definiciones": [
             {
                 "Término en español": "Pasillo / Sección (en un supermercado o tienda)",
@@ -4927,6 +5050,7 @@
         "Término en francés": "Poubelle",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-11-21",
         "definiciones": [
             {
                 "Término en español": "Basurero / Bote de basura",
@@ -4939,6 +5063,7 @@
         "Término en francés": "Dépôt",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-11-21",
         "definiciones": [
             {
                 "Término en español": "Depósito bancario / Ingreso de dinero",
@@ -4956,6 +5081,7 @@
         "Término en francés": "Déneigement",
         "categoría": "Ciudad, Transporte y Viajes",
         "Registro": "Estándar",
+        "fecha": "2026-11-22",
         "definiciones": [
             {
                 "Término en español": "Despeje de nieve / Limpieza de nieve",
@@ -4968,6 +5094,7 @@
         "Término en francés": "Chaîne",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-11-22",
         "definiciones": [
             {
                 "Término en español": "Canal de televisión / Emisora",
@@ -4985,6 +5112,7 @@
         "Término en francés": "Subvention",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-11-23",
         "definiciones": [
             {
                 "Término en español": "Subvención / Ayuda económica pública",
@@ -4997,6 +5125,7 @@
         "Término en francés": "Grille",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-11-23",
         "definiciones": [
             {
                 "Término en español": "Reja / Verja (barrera o puerta metálica)",
@@ -5014,6 +5143,7 @@
         "Término en francés": "Verglas",
         "categoría": "Ciudad, Transporte y Viajes",
         "Registro": "Estándar",
+        "fecha": "2026-11-24",
         "definiciones": [
             {
                 "Término en español": "Hielo negro / Escarcha helada (en la vía pública)",
@@ -5026,6 +5156,7 @@
         "Término en francés": "Montant",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-11-24",
         "definiciones": [
             {
                 "Término en español": "Monto / Importe (suma total de dinero)",
@@ -5043,6 +5174,7 @@
         "Término en francés": "Loyer",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Estándar",
+        "fecha": "2026-11-25",
         "definiciones": [
             {
                 "Término en español": "Alquiler / Renta (pago periódico por una vivienda)",
@@ -5055,6 +5187,7 @@
         "Término en francés": "Rappel",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-11-25",
         "definiciones": [
             {
                 "Término en español": "Recordatorio / Aviso de seguimiento",
@@ -5072,6 +5205,7 @@
         "Término en francés": "Panne",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-11-26",
         "definiciones": [
             {
                 "Término en español": "Avería / Falla (mecánica, eléctrica o de servicio)",
@@ -5084,6 +5218,7 @@
         "Término en francés": "Prélèvement",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-11-26",
         "definiciones": [
             {
                 "Término en español": "Cargo automático / Débito bancario",
@@ -5101,6 +5236,7 @@
         "Término en francés": "Échéancier",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-11-27",
         "definiciones": [
             {
                 "Término en español": "Cronograma de pagos / Calendario de vencimientos",
@@ -5113,6 +5249,7 @@
         "Término en francés": "Coupure",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-11-27",
         "definiciones": [
             {
                 "Término en español": "Corte / Interrupción (de un servicio como electricidad, agua o internet)",
@@ -5130,6 +5267,7 @@
         "Término en francés": "Serrure",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-11-28",
         "definiciones": [
             {
                 "Término en español": "Cerradura (mecanismo de cierre de una puerta)",
@@ -5142,6 +5280,7 @@
         "Término en francés": "Plainte",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-11-28",
         "definiciones": [
             {
                 "Término en español": "Queja / Reclamo (por un servicio o situación)",
@@ -5159,6 +5298,7 @@
         "Término en francés": "Évier",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-11-29",
         "definiciones": [
             {
                 "Término en español": "Fregadero / Tarja (de la cocina)",
@@ -5171,6 +5311,7 @@
         "Término en francés": "Versement",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-11-29",
         "definiciones": [
             {
                 "Término en español": "Pago / Cuota / Desembolso (entrega periódica de dinero)",
@@ -5188,6 +5329,7 @@
         "Término en francés": "Tiroir",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-11-30",
         "definiciones": [
             {
                 "Término en español": "Cajón / Gaveta (de un mueble o escritorio)",
@@ -5200,6 +5342,7 @@
         "Término en francés": "Relance",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-11-30",
         "definiciones": [
             {
                 "Término en español": "Recordatorio formal / Requerimiento (de un pago o trámite pendiente)",
@@ -5217,6 +5360,7 @@
         "Término en francés": "Gant",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-12-01",
         "definiciones": [
             {
                 "Término en español": "Guante (prenda de vestir para las manos)",
@@ -5229,6 +5373,7 @@
         "Término en francés": "Recours",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Formal",
+        "fecha": "2026-12-01",
         "definiciones": [
             {
                 "Término en español": "Recurso legal / Apelación (impugnación formal ante una autoridad)",
@@ -5246,6 +5391,7 @@
         "Término en francés": "Épargne",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Estándar",
+        "fecha": "2026-12-02",
         "definiciones": [
             {
                 "Término en español": "Ahorro (dinero reservado para el futuro)",
@@ -5258,6 +5404,7 @@
         "Término en francés": "Covoiturage",
         "categoría": "Ciudad, Transporte y Viajes",
         "Registro": "Estándar",
+        "fecha": "2026-12-03",
         "definiciones": [
             {
                 "Término en español": "Viaje compartido en automóvil",
@@ -5270,6 +5417,7 @@
         "Término en francés": "Timbre",
         "categoría": "Ciudad, Transporte y Viajes",
         "Registro": "Estándar",
+        "fecha": "2026-12-03",
         "definiciones": [
             {
                 "Término en español": "Sello postal / Estampilla",
@@ -5287,6 +5435,7 @@
         "Término en francés": "Éclairage",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-12-04",
         "definiciones": [
             {
                 "Término en español": "Iluminación / Alumbrado",
@@ -5299,6 +5448,7 @@
         "Término en francés": "Couverture",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-12-04",
         "definiciones": [
             {
                 "Término en español": "Cobija / Manta (para abrigarse)",
@@ -5316,6 +5466,7 @@
         "Término en francés": "Cadenas",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-12-05",
         "definiciones": [
             {
                 "Término en español": "Candado",
@@ -5328,6 +5479,7 @@
         "Término en francés": "Congé",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Estándar",
+        "fecha": "2026-12-05",
         "definiciones": [
             {
                 "Término en español": "Día libre / Vacaciones / Licencia (permiso de ausencia laboral o escolar)",
@@ -5345,6 +5497,7 @@
         "Término en francés": "Parapluie",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-12-06",
         "definiciones": [
             {
                 "Término en español": "Paraguas",
@@ -5357,6 +5510,7 @@
         "Término en francés": "Pile",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-12-06",
         "definiciones": [
             {
                 "Término en español": "Pila / Batería (dispositivo de energía)",
@@ -5374,6 +5528,7 @@
         "Término en francés": "Rangement",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-12-07",
         "definiciones": [
             {
                 "Término en español": "Almacenamiento / Orden / Espacio para guardar",
@@ -5386,6 +5541,7 @@
         "Término en francés": "Consigne",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Estándar",
+        "fecha": "2026-12-07",
         "definiciones": [
             {
                 "Término en español": "Consigna / Instrucción / Indicación",
@@ -5403,6 +5559,7 @@
         "Término en francés": "Réservation",
         "categoría": "Ciudad, Transporte y Viajes",
         "Registro": "Estándar",
+        "fecha": "2026-12-08",
         "definiciones": [
             {
                 "Término en español": "Reserva / Reservación",
@@ -5415,6 +5572,7 @@
         "Término en francés": "Place",
         "categoría": "Ciudad, Transporte y Viajes",
         "Registro": "Estándar",
+        "fecha": "2026-12-08",
         "definiciones": [
             {
                 "Término en español": "Plaza pública (espacio abierto urbano)",
@@ -5432,6 +5590,7 @@
         "Término en francés": "Robinet",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-12-09",
         "definiciones": [
             {
                 "Término en español": "Grifo o llave de agua",
@@ -5444,6 +5603,7 @@
         "Término en francés": "Plafond",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-12-09",
         "definiciones": [
             {
                 "Término en español": "Techo (superficie interior superior de una habitación)",
@@ -5461,6 +5621,7 @@
         "Término en francés": "Balai",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-12-10",
         "definiciones": [
             {
                 "Término en español": "Escoba",
@@ -5473,6 +5634,7 @@
         "Término en francés": "Remise",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-12-10",
         "definiciones": [
             {
                 "Término en español": "Descuento o rebaja (en el precio de un artículo o servicio)",
@@ -5490,6 +5652,7 @@
         "Término en francés": "Pelle",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-12-11",
         "definiciones": [
             {
                 "Término en español": "Pala",
@@ -5502,6 +5665,7 @@
         "Término en francés": "Commande",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-12-11",
         "definiciones": [
             {
                 "Término en español": "Pedido o encargo (compra de productos o comida)",
@@ -5519,6 +5683,7 @@
         "Término en francés": "Escalier",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-12-12",
         "definiciones": [
             {
                 "Término en español": "Escalera (fija de un edificio o vivienda)",
@@ -5531,6 +5696,7 @@
         "Término en francés": "Étiquette",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-12-12",
         "definiciones": [
             {
                 "Término en español": "Etiqueta (tarjeta o adhesivo con información o precio de un producto)",
@@ -5548,6 +5714,7 @@
         "Término en francés": "Tapis",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-12-13",
         "definiciones": [
             {
                 "Término en español": "Alfombra o tapete",
@@ -5560,6 +5727,7 @@
         "Término en francés": "Panier",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "fecha": "2026-12-13",
         "definiciones": [
             {
                 "Término en español": "Cesta o canasta (recipiente para llevar compras u objetos)",

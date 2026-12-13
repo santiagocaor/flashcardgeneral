@@ -16,6 +16,10 @@ from pathlib import Path
 
 VOCAB = Path(__file__).resolve().parent.parent / "vocabulario.json"
 TEMA_POR_DEFECTO = "General"
+MESES = {m: i + 1 for i, m in enumerate(
+    "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split()
+)}
+FECHA = re.compile(r"(?<!\d)(\d{1,2}) de (\w+) de (\d{4})", re.IGNORECASE)
 REGISTROS = {"Estándar", "Formal", "Familiar"}
 CLAVES_DEF = ("Término en español", "Ejemplo en francés", "Ejemplo en español")
 
@@ -32,9 +36,16 @@ def leer_fuente(fuente: str) -> str:
 
 
 def bloques(texto: str):
-    """Devuelve cada bloque JSON {...} de primer nivel que aparece en el texto."""
-    profundidad, inicio = 0, None
+    """Devuelve (fecha, bloque) por cada bloque JSON {...} de primer nivel.
+
+    La fecha es la última línea "13 de diciembre de 2026" que aparece antes del bloque.
+    """
+    profundidad, inicio, fecha = 0, None, ""
     for i, ch in enumerate(texto):
+        if profundidad == 0 and ch.isdigit() and (i == 0 or not texto[i - 1].isdigit()):
+            m = FECHA.match(texto, i)
+            if m and m.group(2).lower() in MESES:
+                fecha = f"{m.group(3)}-{MESES[m.group(2).lower()]:02d}-{int(m.group(1)):02d}"
         if ch == "{":
             if profundidad == 0:
                 inicio = i
@@ -42,10 +53,10 @@ def bloques(texto: str):
         elif ch == "}" and profundidad > 0:
             profundidad -= 1
             if profundidad == 0:
-                yield texto[inicio : i + 1]
+                yield fecha, texto[inicio : i + 1]
 
 
-def validar(b: dict, temas: set) -> tuple[dict | None, str]:
+def validar(b: dict, temas: set, fecha: str) -> tuple[dict | None, str]:
     nombre = str(b.get("Término en francés", "")).strip()
     if not nombre:
         return None, "sin 'Término en francés' (¿claves sin tildes?)"
@@ -67,6 +78,8 @@ def validar(b: dict, temas: set) -> tuple[dict | None, str]:
     infinitivo = str(b.get("verbo_infinitivo", "")).strip()
     if infinitivo:
         tarjeta["verbo_infinitivo"] = infinitivo
+    if fecha:
+        tarjeta["fecha"] = fecha
     tarjeta["definiciones"] = limpias
     return tarjeta, ""
 
@@ -83,13 +96,13 @@ def main() -> int:
     temas = {c.get("categoría") for c in vocab if c.get("categoría")}
 
     nuevas, avisos = [], []
-    for bloque in bloques(texto):
+    for fecha, bloque in bloques(texto):
         try:
             datos = json.loads(bloque)
         except json.JSONDecodeError:
             avisos.append(f"bloque mal escrito: {bloque[:60]!r}")
             continue
-        tarjeta, aviso = validar(datos, temas)
+        tarjeta, aviso = validar(datos, temas, fecha)
         if aviso:
             avisos.append(aviso)
             continue

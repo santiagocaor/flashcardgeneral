@@ -10,6 +10,24 @@ let filteredFlashcards = [];
 let currentFilter = 'all';
 let currentCategory = 'all';
 let learnedTerms = JSON.parse(localStorage.getItem('learnedTerms')) || [];
+const RECIENTES = '__recientes';
+
+// Recordar dónde quedó (tarjeta, tema y filtro) entre visitas
+let estadoGuardado = null;
+try { estadoGuardado = JSON.parse(localStorage.getItem('estadoEstudio')); } catch (e) { estadoGuardado = null; }
+if (estadoGuardado) {
+    if (['all', 'pending', 'learned'].includes(estadoGuardado.filter)) currentFilter = estadoGuardado.filter;
+    if (typeof estadoGuardado.category === 'string') currentCategory = estadoGuardado.category;
+}
+
+function guardarEstado() {
+    const card = filteredFlashcards[currentFlashcardIndex];
+    localStorage.setItem('estadoEstudio', JSON.stringify({
+        filter: currentFilter,
+        category: currentCategory,
+        term: card ? card["Término en francés"] : null
+    }));
+}
 
 // Convierte un texto en algo seguro para mostrar dentro de la página
 function esc(value) {
@@ -67,7 +85,9 @@ document.addEventListener('DOMContentLoaded', () => {
             );
             
             populateCategorySelect();
-            applyFilter();
+            setFilter(currentFilter, false);
+            applyFilter(estadoGuardado && estadoGuardado.term);
+            initSwipe();
             lucide.createIcons(); // Inicializar iconos Lucide
         } catch (error) {
             console.error('Error cargando vocabulario:', error);
@@ -92,12 +112,21 @@ function populateCategorySelect() {
     const sortedCats = Object.keys(catCounts).sort((a, b) => a.localeCompare(b, 'es'));
 
     let html = `<option value="all">Todos los temas (${allFlashcards.length})</option>`;
+    const conFecha = allFlashcards.filter(card => card.fecha).length;
+    if (conFecha > 0) {
+        html += `<option value="${RECIENTES}">Recientes, la más nueva primero (${conFecha})</option>`;
+    }
     sortedCats.forEach(cat => {
         html += `<option value="${esc(cat)}">${esc(cat)} (${catCounts[cat]})</option>`;
     });
 
     select.innerHTML = html;
     select.value = currentCategory;
+    if (select.value !== currentCategory) {
+        // El tema guardado ya no existe
+        currentCategory = 'all';
+        select.value = 'all';
+    }
 }
 
 function onCategoryChange(cat) {
@@ -106,7 +135,7 @@ function onCategoryChange(cat) {
     document.querySelector('.header')?.classList.remove('focus-mode');
 }
 
-function applyFilter() {
+function applyFilter(termToKeep = null) {
     const query = (document.getElementById('searchInput')?.value || '').toLowerCase().trim();
     
     filteredFlashcards = allFlashcards.filter(card => {
@@ -120,7 +149,8 @@ function applyFilter() {
         ) : false;
 
         const matchesSearch = !query || termFr.includes(query) || definitionsMatch;
-        const matchesCategory = (currentCategory === 'all') || (card["categoría"] === currentCategory);
+        const matchesCategory = (currentCategory === 'all') ||
+            (currentCategory === RECIENTES ? Boolean(card.fecha) : card["categoría"] === currentCategory);
 
         const isLearned = learnedTerms.includes(card["Término en francés"]);
         let matchesStatus = true;
@@ -133,22 +163,55 @@ function applyFilter() {
         return matchesSearch && matchesCategory && matchesStatus;
     });
 
-    currentFlashcardIndex = 0;
+    if (currentCategory === RECIENTES) {
+        // La más nueva primero; mismo día en orden alfabético
+        filteredFlashcards.sort((a, b) => (b.fecha || '').localeCompare(a.fecha || '') ||
+            a["Término en francés"].localeCompare(b["Término en francés"]));
+    }
+
+    const keepIndex = termToKeep ? filteredFlashcards.findIndex(card => card["Término en francés"] === termToKeep) : -1;
+    currentFlashcardIndex = keepIndex >= 0 ? keepIndex : 0;
     updateCounter();
     showCard();
 }
 
-function setFilter(filter) {
+function setFilter(filter, refresh = true) {
     currentFilter = filter;
     document.querySelectorAll('.filter-btn').forEach(btn => {
         const isActive = btn.id === `filter-${filter}`;
         btn.classList.toggle('active', isActive);
         btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
     });
-    applyFilter();
+    if (refresh) applyFilter();
+}
+
+// Deslizar el dedo a la izquierda o derecha para cambiar de tarjeta
+let swipeJustHappened = false;
+function initSwipe() {
+    const wrapper = document.getElementById('flashcardWrapper');
+    if (!wrapper) return;
+    let startX = 0, startY = 0, tracking = false;
+    wrapper.addEventListener('touchstart', (e) => {
+        if (e.touches.length !== 1) { tracking = false; return; }
+        startX = e.touches[0].clientX;
+        startY = e.touches[0].clientY;
+        tracking = true;
+    }, { passive: true });
+    wrapper.addEventListener('touchend', (e) => {
+        if (!tracking) return;
+        tracking = false;
+        const dx = e.changedTouches[0].clientX - startX;
+        const dy = e.changedTouches[0].clientY - startY;
+        // Solo cuenta un gesto claramente horizontal (no el desplazamiento vertical)
+        if (Math.abs(dx) < 60 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+        swipeJustHappened = true;
+        setTimeout(() => { swipeJustHappened = false; }, 400);
+        if (dx < 0) nextCard(); else prevCard();
+    }, { passive: true });
 }
 
 function flipCard() {
+    if (swipeJustHappened) return;
     const card = document.getElementById('flashcard');
     if (!card) return;
     card.classList.toggle('flipped');
@@ -179,6 +242,7 @@ function showCard() {
         back.style.display = 'none';
         lucide.createIcons();
         updateCounter();
+        guardarEstado();
         return;
     }
 
@@ -297,6 +361,7 @@ function showCard() {
     cardElement.style.animation = 'slideIn 0.3s ease-out';
 
     updateCounter();
+    guardarEstado();
 }
 
 function nextCard() {

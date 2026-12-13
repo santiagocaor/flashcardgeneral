@@ -1128,3 +1128,24 @@ body::before {
     padding-left: 20px;
   }
 }
+
+/* ===== Accesibilidad ===== */
+/* Marca visible del elemento seleccionado con el teclado */
+button:focus-visible,
+select:focus-visible,
+input:focus-visible,
+.flashcard:focus-visible,
+.speakable:focus-visible {
+  outline: 3px solid var(--md-sys-color-primary);
+  outline-offset: 3px;
+}
+
+/* Menos animación para quien lo pide en su sistema */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

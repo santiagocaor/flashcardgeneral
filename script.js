@@ -11,6 +11,16 @@ let currentFilter = 'all';
 let currentCategory = 'all';
 let learnedTerms = JSON.parse(localStorage.getItem('learnedTerms')) || [];
 
+// Convierte un texto en algo seguro para mostrar dentro de la página
+function esc(value) {
+    return String(value ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+}
+
 document.addEventListener('DOMContentLoaded', () => {
     const searchInput = document.getElementById('searchInput');
     const clearSearchBtn = document.getElementById('clearSearchBtn');
@@ -35,13 +45,13 @@ document.addEventListener('DOMContentLoaded', () => {
         
         // Salir de modo foco al buscar
         document.querySelector('.header').classList.remove('focus-mode');
-        document.querySelector('.search-container').classList.remove('focus-mode');
     });
 
     clearSearchBtn.addEventListener('click', () => {
         searchInput.value = '';
         clearSearchBtn.style.display = 'none';
         applyFilter();
+        document.querySelector('.header').classList.remove('focus-mode');
         searchInput.focus();
     });
 
@@ -61,7 +71,7 @@ document.addEventListener('DOMContentLoaded', () => {
             lucide.createIcons(); // Inicializar iconos Lucide
         } catch (error) {
             console.error('Error cargando vocabulario:', error);
-            document.getElementById('flashcard').innerHTML = `<p class="no-data">Error al cargar datos.<br><small style="opacity:0.5">${error.message}</small></p>`;
+            document.getElementById('flashcard').innerHTML = `<p class="no-data">Error al cargar datos.<br><small style="opacity:0.5">${esc(error.message)}</small></p>`;
         }
     }
 
@@ -83,7 +93,7 @@ function populateCategorySelect() {
 
     let html = `<option value="all">Todos los temas (${allFlashcards.length})</option>`;
     sortedCats.forEach(cat => {
-        html += `<option value="${cat}">${cat} (${catCounts[cat]})</option>`;
+        html += `<option value="${esc(cat)}">${esc(cat)} (${catCounts[cat]})</option>`;
     });
 
     select.innerHTML = html;
@@ -131,7 +141,9 @@ function applyFilter() {
 function setFilter(filter) {
     currentFilter = filter;
     document.querySelectorAll('.filter-btn').forEach(btn => {
-        btn.classList.toggle('active', btn.id === `filter-${filter}`);
+        const isActive = btn.id === `filter-${filter}`;
+        btn.classList.toggle('active', isActive);
+        btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
     });
     applyFilter();
 }
@@ -176,7 +188,7 @@ function showCard() {
     const cardCat = card["categoría"] || card["categoria"] || 'General';
     const cardReg = card["Registro"] || 'Estándar';
     const regClass = cardReg.toLowerCase() === 'formal' ? 'badge-formal' : (cardReg.toLowerCase() === 'familiar' ? 'badge-familiar' : 'badge-estandar');
-    const cleanWord = (card["Término en francés"] || '').replace(/'/g, "\\'");
+    const cleanWord = esc(card["Término en francés"] || '');
 
     // Equalizer animado HTML
     const equalizerHtml = `
@@ -191,23 +203,23 @@ function showCard() {
             <div class="flashcard-badges">
                 <span class="card-category-badge">
                     <i data-lucide="bookmark" style="width:13px;height:13px;"></i>
-                    <span>${cardCat}</span>
+                    <span>${esc(cardCat)}</span>
                 </span>
-                ${cardReg ? `<span class="card-register-badge ${regClass}">${cardReg}</span>` : ''}
+                ${cardReg ? `<span class="card-register-badge ${regClass}">${esc(cardReg)}</span>` : ''}
             </div>
             <div class="flashcard-actions">
-                <button class="card-action-btn speak-btn" onclick="event.stopPropagation(); speak('${cleanWord}', this)" title="Escuchar pronunciación">
+                <button class="card-action-btn speak-btn" onclick="event.stopPropagation(); speak(this.dataset.text, this)" data-text="${cleanWord}" title="Escuchar pronunciación" aria-label="Escuchar pronunciación">
                     <i data-lucide="volume-2" style="width:18px;height:18px;"></i>
                     ${equalizerHtml}
                 </button>
                 <button class="card-action-btn learned-toggle ${isLearned ? 'is-learned' : ''}" 
-                        onclick="event.stopPropagation(); toggleLearned('${cleanWord}')" title="${isLearned ? 'Aprendida' : 'Marcar como aprendida'}">
+                        onclick="event.stopPropagation(); toggleLearned(this.dataset.text)" data-text="${cleanWord}" title="${isLearned ? 'Aprendida' : 'Marcar como aprendida'}" aria-label="${isLearned ? 'Quitar de aprendidas' : 'Marcar como aprendida'}" aria-pressed="${isLearned}">
                     <i data-lucide="${isLearned ? 'check-circle' : 'circle'}" style="width:19px;height:19px;"></i>
                 </button>
             </div>
         </div>
         <div class="word-fr-container">
-            <h1 class="word-fr speakable" onclick="event.stopPropagation(); speak('${cleanWord}', this)">${card["Término en francés"]}</h1>
+            <h1 class="word-fr speakable" onclick="event.stopPropagation(); speak(this.dataset.text, this)" data-text="${cleanWord}">${cleanWord}</h1>
             <div class="card-hint-flip">
                 <i data-lucide="rotate-cw" style="width:13px;height:13px;"></i>
                 <span>Toca la tarjeta para voltear</span>
@@ -216,46 +228,46 @@ function showCard() {
     `;
 
     // CARA POSTERIOR (Múltiples definiciones responsivas)
-    let verbHtml = card.verbo_infinitivo ? ` <span class="word-infinitive-inline">(${card.verbo_infinitivo})</span>` : '';
+    let verbHtml = card.verbo_infinitivo ? ` <span class="word-infinitive-inline">(${esc(card.verbo_infinitivo)})</span>` : '';
     let contentHtml = `
         <div class="flashcard-header">
             <div class="flashcard-badges">
                 <span class="card-category-badge subtle">
                     <i data-lucide="bookmark" style="width:12px;height:12px;"></i>
-                    <span>${cardCat}</span>
+                    <span>${esc(cardCat)}</span>
                 </span>
-                ${cardReg ? `<span class="card-register-badge ${regClass}">${cardReg}</span>` : ''}
+                ${cardReg ? `<span class="card-register-badge ${regClass}">${esc(cardReg)}</span>` : ''}
             </div>
             <div class="flashcard-actions">
-                <button class="card-action-btn speak-btn" onclick="event.stopPropagation(); speak('${cleanWord}', this)" title="Escuchar pronunciación">
+                <button class="card-action-btn speak-btn" onclick="event.stopPropagation(); speak(this.dataset.text, this)" data-text="${cleanWord}" title="Escuchar pronunciación" aria-label="Escuchar pronunciación">
                     <i data-lucide="volume-2" style="width:18px;height:18px;"></i>
                     ${equalizerHtml}
                 </button>
                 <button class="card-action-btn learned-toggle ${isLearned ? 'is-learned' : ''}" 
-                        onclick="event.stopPropagation(); toggleLearned('${cleanWord}')" title="${isLearned ? 'Aprendida' : 'Marcar como aprendida'}">
+                        onclick="event.stopPropagation(); toggleLearned(this.dataset.text)" data-text="${cleanWord}" title="${isLearned ? 'Aprendida' : 'Marcar como aprendida'}" aria-label="${isLearned ? 'Quitar de aprendidas' : 'Marcar como aprendida'}" aria-pressed="${isLearned}">
                     <i data-lucide="${isLearned ? 'check-circle' : 'circle'}" style="width:19px;height:19px;"></i>
                 </button>
             </div>
         </div>
         <div class="word-fr-small" style="display:flex; justify-content:center; align-items:center; gap:8px;">
-            <span class="speakable" onclick="event.stopPropagation(); speak('${cleanWord}', this)">${card["Término en francés"]}</span>${verbHtml}
+            <span class="speakable" onclick="event.stopPropagation(); speak(this.dataset.text, this)" data-text="${cleanWord}">${cleanWord}</span>${verbHtml}
         </div>`;
 
     if (card.definiciones && card.definiciones.length > 0) {
         contentHtml += card.definiciones.map(def => {
             const esTerm = def["Término en español"] || '';
-            const frEx = (def["Ejemplo en francés"] || '').replace(/'/g, "\\'");
+            const frEx = esc(def["Ejemplo en francés"] || '');
             const esEx = def["Ejemplo en español"] || '';
             const match = esTerm.match(/^(.*?)\s*\((.*?)\)\s*$/);
 
             let esTermHtml = '';
             if (match) {
                 esTermHtml = `
-                    <div class="word-es">${match[1].trim()}</div>
-                    <div class="word-es-sub">(${match[2].trim()})</div>
+                    <div class="word-es">${esc(match[1].trim())}</div>
+                    <div class="word-es-sub">(${esc(match[2].trim())})</div>
                 `;
             } else {
-                esTermHtml = `<div class="word-es">${esTerm}</div>`;
+                esTermHtml = `<div class="word-es">${esc(esTerm)}</div>`;
             }
 
             return `
@@ -265,11 +277,11 @@ function showCard() {
                     </div>
                     ${def["Ejemplo en francés"] ? `
                     <div class="sentence-group">
-                        <div class="sentence-fr-row speakable" onclick="event.stopPropagation(); speak('${frEx}', this)">
+                        <div class="sentence-fr-row speakable" onclick="event.stopPropagation(); speak(this.dataset.text, this)" data-text="${frEx}">
                             <i data-lucide="volume-2" class="sentence-audio-icon"></i>
-                            <span>${def["Ejemplo en francés"]}</span>
+                            <span>${frEx}</span>
                         </div>
-                        ${esEx ? `<div class="sentence-es">${esEx}</div>` : ''}
+                        ${esEx ? `<div class="sentence-es">${esc(esEx)}</div>` : ''}
                     </div>` : ''}
                 </div>
             `;
@@ -365,10 +377,17 @@ function speak(text, triggerEl = null) {
 
 // Atajos de teclado para navegación rápida
 document.addEventListener('keydown', (e) => {
-    if (document.activeElement === document.getElementById('searchInput')) return;
+    // No usar atajos mientras se escribe o se usa otro control (botón, lista)
+    const active = document.activeElement;
+    const cardEl = document.getElementById('flashcard');
+    if (active && active !== cardEl && active.matches('input, textarea, select, button, [contenteditable]')) return;
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    // En la vista de estadísticas no hay tarjeta
+    if (document.getElementById('studyContainer').style.display === 'none') return;
 
     switch (e.key) {
         case ' ':
+        case 'Enter':
             e.preventDefault();
             flipCard();
             break;
@@ -382,8 +401,6 @@ document.addEventListener('keydown', (e) => {
             break;
         case 's':
         case 'S':
-        case 'a':
-        case 'A':
             if (filteredFlashcards.length > 0) {
                 const card = filteredFlashcards[currentFlashcardIndex];
                 speak(card["Término en francés"]);
@@ -414,19 +431,24 @@ function toggleView() {
         study.style.display = 'none';
         stats.style.display = 'block';
         toggleBtn.innerHTML = '<i data-lucide="layout"></i>';
+        toggleBtn.setAttribute('aria-label', 'Volver a las tarjetas');
         lucide.createIcons();
         document.querySelector('.header').classList.remove('focus-mode');
     } else {
         study.style.display = 'block';
         stats.style.display = 'none';
         toggleBtn.innerHTML = '<i data-lucide="bar-chart-3"></i>';
+        toggleBtn.setAttribute('aria-label', 'Ver estadísticas');
         lucide.createIcons();
     }
 }
 
 function renderStats() {
     const total = allFlashcards.length;
-    const learned = learnedTerms.length;
+    // Solo cuenta palabras que todavía existen en el vocabulario
+    const existingTerms = new Set(allFlashcards.map(card => card["Término en francés"]));
+    const validLearned = learnedTerms.filter(t => existingTerms.has(t));
+    const learned = validLearned.length;
     const percentage = total > 0 ? Math.round((learned / total) * 100) : 0;
     
     const categories = {};
@@ -448,7 +470,7 @@ function renderStats() {
         categoriesHtml += `
             <div class="cat-item">
                 <div class="cat-info">
-                    <span>${name}</span>
+                    <span>${esc(name)}</span>
                     <span>${data.learned}/${data.total} (${catPerc}%)</span>
                 </div>
                 <div class="bar-container">
@@ -458,8 +480,8 @@ function renderStats() {
         `;
     }
 
-    const recentTerms = learnedTerms.slice(-6).reverse();
-    let recentHtml = recentTerms.map(t => `<span class="recent-tag">${t}</span>`).join('');
+    const recentTerms = validLearned.slice(-6).reverse();
+    let recentHtml = recentTerms.map(t => `<span class="recent-tag">${esc(t)}</span>`).join('');
 
     statsView.innerHTML = `
         <div class="stats-grid" style="margin-top: 20px;">

@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vocabulaire Français | Material Design 3</title>
+  <title>Vocabulaire Français | Tarjetas de estudio</title>
   <!-- Google Fonts: Plus Jakarta Sans & Roboto (Material Design 3) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,27 +14,27 @@
   <!-- Estilos Externos M3 -->
   <link rel="stylesheet" href="styles.css?v=3.0">
   <!-- Lucide Icons Library -->
-  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://unpkg.com/lucide@1.91.0/dist/umd/lucide.min.js"></script>
 </head>
 
 <body>
   <div class="header">
     <div class="filter-container">
-      <button class="filter-btn active" id="filter-all" onclick="setFilter('all')" title="Todas">
+      <button class="filter-btn active" id="filter-all" onclick="setFilter('all')" title="Todas" aria-label="Mostrar todas" aria-pressed="true">
         <i data-lucide="layers"></i>
       </button>
-      <button class="filter-btn" id="filter-pending" onclick="setFilter('pending')" title="Pendientes">
+      <button class="filter-btn" id="filter-pending" onclick="setFilter('pending')" title="Pendientes" aria-label="Mostrar pendientes" aria-pressed="false">
         <i data-lucide="clock"></i>
       </button>
-      <button class="filter-btn" id="filter-learned" onclick="setFilter('learned')" title="Aprendidas">
+      <button class="filter-btn" id="filter-learned" onclick="setFilter('learned')" title="Aprendidas" aria-label="Mostrar aprendidas" aria-pressed="false">
         <i data-lucide="check-circle-2"></i>
       </button>
     </div>
     <div class="header-actions">
-      <button class="header-btn" id="statsToggle" onclick="toggleView()" title="Estadísticas">
+      <button class="header-btn" id="statsToggle" onclick="toggleView()" title="Estadísticas" aria-label="Ver estadísticas">
         <i data-lucide="bar-chart-3"></i>
       </button>
-      <button class="theme-toggle" id="themeToggle" title="Tema">
+      <button class="theme-toggle" id="themeToggle" title="Tema" aria-label="Cambiar tema claro u oscuro">
         <i data-lucide="sun-moon"></i>
       </button>
     </div>
@@ -49,11 +49,11 @@
 
   <div class="container" id="studyContainer">
     <div class="search-container">
-      <input type="text" id="searchInput" placeholder="Buscar palabra (Fr o Es)..." autocomplete="off">
-      <button class="clear-search-btn" id="clearSearchBtn" title="Limpiar búsqueda" style="display: none;">
+      <input type="text" id="searchInput" placeholder="Buscar palabra (Fr o Es)..." aria-label="Buscar palabra en francés o español" autocomplete="off">
+      <button class="clear-search-btn" id="clearSearchBtn" title="Limpiar búsqueda" aria-label="Limpiar búsqueda" style="display: none;">
         <i data-lucide="x"></i>
       </button>
-      <i data-lucide="search" class="search-icon"></i>
+      <i data-lucide="search" class="search-icon" aria-hidden="true"></i>
     </div>
 
     <!-- Selector de Tema / Categoría -->
@@ -69,7 +69,8 @@
     </div>
 
     <div class="flashcard-wrapper" id="flashcardWrapper">
-      <div class="flashcard" id="flashcard" onclick="flipCard()">
+      <div class="flashcard" id="flashcard" onclick="flipCard()" role="button" tabindex="0"
+        aria-label="Tarjeta: pulse Enter o Espacio para voltear">
         <div class="flashcard-front" id="flashcardFront">
           <!-- Palabra en francés -->
         </div>
@@ -81,16 +82,16 @@
 
     <div class="controls">
       <div class="nav-buttons-container">
-        <button class="btn-action" onclick="prevCard()" title="Anterior">
+        <button class="btn-action" onclick="prevCard()" title="Anterior" aria-label="Tarjeta anterior">
           <i data-lucide="chevron-left"></i>
         </button>
-        <button class="btn-action" onclick="randomCard()" title="Aleatorio">
+        <button class="btn-action" onclick="randomCard()" title="Aleatorio" aria-label="Tarjeta al azar">
           <i data-lucide="shuffle"></i>
         </button>
-        <button class="btn-action" onclick="nextCard()" title="Siguiente">
+        <button class="btn-action" onclick="nextCard()" title="Siguiente" aria-label="Tarjeta siguiente">
           <i data-lucide="chevron-right"></i>
         </button>
-        <div class="counter-external" id="cardCounter">0 / 0</div>
+        <div class="counter-external" id="cardCounter" aria-live="polite">0 / 0</div>
       </div>
     </div>
 

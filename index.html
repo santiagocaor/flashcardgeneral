@@ -12,7 +12,7 @@
     href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Roboto:wght@400;500;700&display=swap"
     rel="stylesheet">
   <!-- Estilos Externos M3 -->
-  <link rel="stylesheet" href="styles.css?v=3.1">
+  <link rel="stylesheet" href="styles.css?v=3.2">
   <!-- Lucide Icons Library -->
   <script src="https://unpkg.com/lucide@1.91.0/dist/umd/lucide.min.js"></script>
 </head>
@@ -22,12 +22,15 @@
     <div class="filter-container">
       <button class="filter-btn active" id="filter-all" onclick="setFilter('all')" title="Todas" aria-label="Mostrar todas" aria-pressed="true">
         <i data-lucide="layers"></i>
+        <span class="filter-label">Todas</span>
       </button>
       <button class="filter-btn" id="filter-pending" onclick="setFilter('pending')" title="Pendientes" aria-label="Mostrar pendientes" aria-pressed="false">
         <i data-lucide="clock"></i>
+        <span class="filter-label">Pendientes</span>
       </button>
       <button class="filter-btn" id="filter-learned" onclick="setFilter('learned')" title="Aprendidas" aria-label="Mostrar aprendidas" aria-pressed="false">
         <i data-lucide="check-circle-2"></i>
+        <span class="filter-label">Aprendidas</span>
       </button>
     </div>
     <div class="header-actions">
@@ -98,7 +101,7 @@
   </div>
 
   <!-- Lógica Externa -->
-  <script src="script.js?v=3.1"></script>
+  <script src="script.js?v=3.2"></script>
 </body>
 
 </html>

@@ -205,7 +205,7 @@ body::before {
 }
 
 .header.focus-mode {
-  opacity: 0.25;
+  opacity: 0.6;
 }
 
 .header.focus-mode:hover {
@@ -1148,4 +1148,40 @@ input:focus-visible,
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+}
+
+/* ===== Botones de filtro con nombre ===== */
+.filter-btn {
+  width: auto;
+  min-width: 64px;
+  height: auto;
+  min-height: 48px;
+  padding: 4px 10px;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.filter-btn svg {
+  width: 18px;
+  height: 18px;
+}
+
+.filter-label {
+  font-size: 0.68rem;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.filter-container {
+  border-radius: 20px;
+}
+
+.filter-btn {
+  border-radius: 16px;
+}
+
+/* Evita que el navegador haga zoom o desplace al deslizar la tarjeta en horizontal */
+.flashcard-wrapper {
+  touch-action: pan-y;
 }

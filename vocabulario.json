@@ -90,6 +90,7 @@
         "Término en francés": "Aborde",
         "categoría": "Conectores y Expresiones",
         "Registro": "Estándar",
+        "verbo_infinitivo": "aborder",
         "definiciones": [
             {
                 "Término en español": "Aborda / Trata (un tema)",
@@ -245,6 +246,7 @@
         "Término en francés": "Apaise",
         "categoría": "Salud, Bienestar y Emociones",
         "Registro": "Estándar",
+        "verbo_infinitivo": "apaiser",
         "definiciones": [
             {
                 "Término en español": "Calma / Alivia",
@@ -388,6 +390,7 @@
         "Término en francés": "Atteint",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "verbo_infinitivo": "atteindre",
         "definiciones": [
             {
                 "Término en español": "Alcanzado / Llegado a",
@@ -576,6 +579,7 @@
         "Término en francés": "Bâille",
         "categoría": "Salud, Bienestar y Emociones",
         "Registro": "Estándar",
+        "verbo_infinitivo": "bâiller",
         "definiciones": [
             {
                 "Término en español": "Bosteza",
@@ -675,6 +679,7 @@
         "Término en francés": "Ça se passe bien",
         "categoría": "Conectores y Expresiones",
         "Registro": "Estándar",
+        "verbo_infinitivo": "se passer",
         "definiciones": [
             {
                 "Término en español": "Va bien / Marcha bien",
@@ -868,6 +873,7 @@
         "Término en francés": "Consomme",
         "categoría": "Alimentación y Gastronomía",
         "Registro": "Estándar",
+        "verbo_infinitivo": "consommer",
         "definiciones": [
             {
                 "Término en español": "Consume / Gasta (energía, recursos)",
@@ -936,6 +942,7 @@
         "Término en francés": "Cuit",
         "categoría": "Alimentación y Gastronomía",
         "Registro": "Estándar",
+        "verbo_infinitivo": "cuire",
         "definiciones": [
             {
                 "Término en español": "Cocido / Cocinado",
@@ -1011,6 +1018,7 @@
         "Término en francés": "Déchiré",
         "categoría": "Descripciones y Cualidades",
         "Registro": "Estándar",
+        "verbo_infinitivo": "déchirer",
         "definiciones": [
             {
                 "Término en español": "Roto / Rasgado",
@@ -1120,6 +1128,7 @@
         "Término en francés": "Devenu",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "verbo_infinitivo": "devenir",
         "definiciones": [
             {
                 "Término en español": "Convertido en / Vuelto",
@@ -1212,6 +1221,7 @@
         "Término en francés": "Échoué à",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Estándar",
+        "verbo_infinitivo": "échouer",
         "definiciones": [
             {
                 "Término en español": "Reprobado en / Fracasado en",
@@ -1224,6 +1234,7 @@
         "Término en francés": "Élu",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Estándar",
+        "verbo_infinitivo": "élire",
         "definiciones": [
             {
                 "Término en español": "Elegido / Electo",
@@ -1313,6 +1324,7 @@
         "Término en francés": "Encadre",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Estándar",
+        "verbo_infinitivo": "encadrer",
         "definiciones": [
             {
                 "Término en español": "Enmarca / Pone un marco",
@@ -1342,6 +1354,7 @@
         "Término en francés": "Entouré",
         "categoría": "Descripciones y Cualidades",
         "Registro": "Estándar",
+        "verbo_infinitivo": "entourer",
         "definiciones": [
             {
                 "Término en español": "Rodeado / Cercado",
@@ -1388,6 +1401,7 @@
         "Término en francés": "Éteint",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "verbo_infinitivo": "éteindre",
         "definiciones": [
             {
                 "Término en español": "Apagado",
@@ -1620,6 +1634,7 @@
         "Término en francés": "Il faut qu'il y ait",
         "categoría": "Conectores y Expresiones",
         "Registro": "Formal",
+        "verbo_infinitivo": "falloir",
         "definiciones": [
             {
                 "Término en español": "Es necesario que haya / Debe haber",
@@ -1668,6 +1683,7 @@
         "Término en francés": "Je me suis rendu compte (que/de)",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "verbo_infinitivo": "se rendre compte",
         "definiciones": [
             {
                 "Término en español": "Me di cuenta (de que/de)",
@@ -1680,6 +1696,7 @@
         "Término en francés": "Je veux bien",
         "categoría": "Conectores y Expresiones",
         "Registro": "Estándar",
+        "verbo_infinitivo": "vouloir",
         "definiciones": [
             {
                 "Término en español": "De acuerdo / Me gustaría / Con gusto",
@@ -1709,6 +1726,7 @@
         "Término en francés": "Joint",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "verbo_infinitivo": "joindre",
         "definiciones": [
             {
                 "Término en español": "Adjunto / Unido",
@@ -1893,6 +1911,7 @@
         "Término en francés": "Moi, ce qui m'a étonnée",
         "categoría": "Conectores y Expresiones",
         "Registro": "Estándar",
+        "verbo_infinitivo": "étonner",
         "definiciones": [
             {
                 "Término en español": "A mí, lo que me sorprendió / extrañó",
@@ -2323,6 +2342,7 @@
         "Término en francés": "Raturé",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Estándar",
+        "verbo_infinitivo": "raturer",
         "definiciones": [
             {
                 "Término en español": "Tachado / Enmendado",
@@ -2369,6 +2389,7 @@
         "Término en francés": "Réduite",
         "categoría": "Descripciones y Cualidades",
         "Registro": "Estándar",
+        "verbo_infinitivo": "réduire",
         "definiciones": [
             {
                 "Término en español": "Reducida / Disminuida",
@@ -2483,6 +2504,7 @@
         "Término en francés": "Repose sur",
         "categoría": "Conectores y Expresiones",
         "Registro": "Estándar",
+        "verbo_infinitivo": "reposer sur",
         "definiciones": [
             {
                 "Término en español": "Se apoya en / Descansa sobre (físicamente)",
@@ -2529,6 +2551,7 @@
         "Término en francés": "Retenu",
         "categoría": "Trabajo, Negocios y Legal",
         "Registro": "Estándar",
+        "verbo_infinitivo": "retenir",
         "definiciones": [
             {
                 "Término en español": "Seleccionado / Aceptado (candidato o propuesta)",
@@ -2580,6 +2603,7 @@
         "Término en francés": "Réveille",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Estándar",
+        "verbo_infinitivo": "réveiller",
         "definiciones": [
             {
                 "Término en español": "Despierta",
@@ -2592,6 +2616,7 @@
         "Término en francés": "Rigole",
         "categoría": "Vida Cotidiana y Hogar",
         "Registro": "Familiar",
+        "verbo_infinitivo": "rigoler",
         "definiciones": [
             {
                 "Término en español": "Se ríe / Bromea",
@@ -2638,6 +2663,7 @@
         "Término en francés": "Roule",
         "categoría": "Ciudad, Transporte y Viajes",
         "Registro": "Estándar",
+        "verbo_infinitivo": "rouler",
         "definiciones": [
             {
                 "Término en español": "Rueda / Conduce / Avanza",
@@ -2735,6 +2761,7 @@
         "Término en francés": "S'est mis à",
         "categoría": "Acciones y Movimiento",
         "Registro": "Estándar",
+        "verbo_infinitivo": "se mettre à",
         "definiciones": [
             {
                 "Término en español": "Se puso a / Comenzó a",
@@ -2846,6 +2873,7 @@
         "Término en francés": "Sent",
         "categoría": "Salud, Bienestar y Emociones",
         "Registro": "Estándar",
+        "verbo_infinitivo": "sentir",
         "definiciones": [
             {
                 "Término en español": "Huele (a algo)",
@@ -2863,6 +2891,7 @@
         "Término en francés": "Soulage",
         "categoría": "Salud, Bienestar y Emociones",
         "Registro": "Estándar",
+        "verbo_infinitivo": "soulager",
         "definiciones": [
             {
                 "Término en español": "Alivia / Calma el dolor",
@@ -2955,6 +2984,7 @@
         "Término en francés": "Tire",
         "categoría": "Acciones y Movimiento",
         "Registro": "Estándar",
+        "verbo_infinitivo": "tirer",
         "definiciones": [
             {
                 "Término en español": "Jala / Tira de (físicamente)",

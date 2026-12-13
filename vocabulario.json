@@ -1518,6 +1518,11 @@
                 "Término en español": "Helado",
                 "Ejemplo en francés": "Les enfants mangent une glace à la vanille.",
                 "Ejemplo en español": "Los niños comen un helado de vainilla."
+            },
+            {
+                "Término en español": "Espejo",
+                "Ejemplo en francés": "Elle a vérifié sa tenue devant la grande glace de l'entrée avant de sortir.",
+                "Ejemplo en español": "Ella revisó su atuendo frente al gran espejo de la entrada antes de salir."
             }
         ]
     },
@@ -2151,6 +2156,16 @@
                 "Término en español": "Plato (comida o vajilla)",
                 "Ejemplo en francés": "C'est un plat traditionnel très apprécié en hiver.",
                 "Ejemplo en español": "Es un plato tradicional muy apreciado en invierno."
+            },
+            {
+                "Término en español": "Plato preparado / Comida cocinada (en gastronomía)",
+                "Ejemplo en francés": "Le serveur nous a recommandé le plat du jour à base de poisson frais.",
+                "Ejemplo en español": "El mesero nos recomendó el plato del día a base de pescado fresco."
+            },
+            {
+                "Término en español": "Fuente / Plato para servir (vajilla de cocina)",
+                "Ejemplo en francés": "Déposez les légumes rôtis dans un grand plat de service au centre de la table.",
+                "Ejemplo en español": "Coloque las verduras asadas en una gran fuente de servir en el centro de la mesa."
             }
         ]
     },
@@ -3129,6 +3144,2432 @@
                 "Término en español": "Animado / Concurrido",
                 "Ejemplo en francés": "Le centre-ville devient très vivant lors des fins de semaine d'été.",
                 "Ejemplo en español": "El centro de la ciudad se vuelve muy animado durante los fines de semana de verano."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Trajet",
+        "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Trayecto / Recorrido",
+                "Ejemplo en francés": "Mon trajet quotidien pour aller au travail dure environ trente minutes.",
+                "Ejemplo en español": "Mi trayecto diario para ir al trabajo dura aproximadamente treinta minutos."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Régler",
+        "categoría": "Acciones y Movimiento",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Pagar / Abonar (una cuenta o factura)",
+                "Ejemplo en francés": "Je vais régler la facture d'électricité en ligne ce soir.",
+                "Ejemplo en español": "Voy a pagar la factura de electricidad en línea esta noche."
+            },
+            {
+                "Término en español": "Resolver / Solucionar (un problema o asunto)",
+                "Ejemplo en francés": "Nous devons régler ce problème technique avant la réunion de demain.",
+                "Ejemplo en español": "Debemos resolver este problema técnico antes de la reunión de mañana."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Colocataire",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Compañero / Compañera de piso (o de apartamento)",
+                "Ejemplo en francés": "Mon colocataire prépare le dîner pendant que je range le salon.",
+                "Ejemplo en español": "Mi compañero de piso prepara la cena mientras yo ordeno la sala."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Démarche",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Trámite / Gestión administrativa",
+                "Ejemplo en francés": "J'ai entrepris les démarches nécessaires pour renouveler ma carte d'assurance maladie.",
+                "Ejemplo en español": "Inicié los trámites necesarios para renovar mi tarjeta de seguro de salud."
+            },
+            {
+                "Término en español": "Enfoque / Planteamiento / Método",
+                "Ejemplo en francés": "L'équipe a adopté une démarche collaborative pour mener à bien le projet.",
+                "Ejemplo en español": "El equipo adoptó un enfoque colaborativo para llevar a buen término el proyecto."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Coordonnées",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Datos de contacto (teléfono, dirección, correo electrónico)",
+                "Ejemplo en francés": "Veuillez me transmettre vos coordonnées afin de mettre à jour votre dossier.",
+                "Ejemplo en español": "Por favor envíeme sus datos de contacto para actualizar su expediente."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Dossier",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Expediente / Carpeta de documentos",
+                "Ejemplo en francés": "J'ai rassemblé todos les documents nécessaires pour compléter le dossier.",
+                "Ejemplo en español": "Reuní todos los documentos necesarios para completar el expediente."
+            },
+            {
+                "Término en español": "Respaldo (de una silla o asiento)",
+                "Ejemplo en francés": "Le dossier de cette chaise de bureau offre un excellent soutien lombaire.",
+                "Ejemplo en español": "El respaldo de esta silla de oficina ofrece un excelente soporte lumbar."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Déménager",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Mudarse / Cambiar de vivienda",
+                "Ejemplo en francés": "Nous allons déménager dans un nouvel appartement à la fin du mois.",
+                "Ejemplo en español": "Nos vamos a mudar a un nuevo apartamento a finales de mes."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Échéance",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Fecha límite / Vencimiento (de un plazo o pago)",
+                "Ejemplo en francés": "La date d'échéance de cette factura est fixée au dernier jour du mois.",
+                "Ejemplo en español": "La fecha de vencimiento de esta factura está fijada para el último día del mes."
+            },
+            {
+                "Término en español": "Compromiso importante / Evento decisivo",
+                "Ejemplo en francés": "La présentation du budget annuel est une échéance majeure pour notre service.",
+                "Ejemplo en español": "La presentación del presupuesto anual es un compromiso importante para nuestro departamento."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Bail",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Contrato de arrendamiento / Alquiler",
+                "Ejemplo en francés": "Nous avons signé le bail de l'appartement pour une durée d'un an renouvelable.",
+                "Ejemplo en español": "Firmamos el contrato de arrendamiento del apartamento por una duración de un año renovable."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Quotidien",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Vida cotidiana / Rutina diaria",
+                "Ejemplo en francés": "La marche matinale fait désormais partie intégrante de mon quotidien.",
+                "Ejemplo en español": "La caminata matutina ahora forma parte integral de mi rutina diaria."
+            },
+            {
+                "Término en español": "Periódico diario",
+                "Ejemplo en francés": "Il lit son quotidien préféré chaque matin avant de commencer le travail.",
+                "Ejemplo en español": "Él lee su periódico diario favorito cada mañana antes de comenzar a trabajar."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Quittance",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Recibo / Comprobante de pago (de alquiler o servicio)",
+                "Ejemplo en francés": "Le propriétaire m'a transmis la quittance de loyer attestant le paiement du mes en cours.",
+                "Ejemplo en español": "El propietario me transmitió el recibo del alquiler certificando el pago del mes en curso."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Pièce",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Habitación / Cuarto (en una vivienda)",
+                "Ejemplo en francés": "Cet appartement lumineux comprend trois pièces principales et une grande cuisine.",
+                "Ejemplo en español": "Este apartamento luminoso consta de tres habitaciones principales y una cocina amplia."
+            },
+            {
+                "Término en español": "Moneda (de dinero en efectivo)",
+                "Ejemplo en francés": "Il me manque une pièce de monnaie pour utiliser le chariot du supermarché.",
+                "Ejemplo en español": "Me falta una moneda para utilizar el carrito del supermercado."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Télétravail",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Teletrabajo / Trabajo a distancia",
+                "Ejemplo en francés": "Notre employeur nous permet d'effectuer deux jours de télétravail par semana.",
+                "Ejemplo en español": "Nuestro empleador nos permite realizar dos días de teletrabajo por semana."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Prestation",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Servicio / Prestación profesional",
+                "Ejemplo en francés": "Cette entreprise propose des prestations spécialisées en gestion de projets.",
+                "Ejemplo en español": "Esta empresa ofrece servicios especializados en gestión de proyectos."
+            },
+            {
+                "Término en español": "Subsidio / Prestación económica o social",
+                "Ejemplo en francés": "Il a déposé une demande pour bénéficier des prestations d'aide financière du gouvernement.",
+                "Ejemplo en español": "Él presentó una solicitud para beneficiarse de las prestaciones de ayuda financiera del gobierno."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Résilier",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Rescindir / Cancelar (un contrato o póliza)",
+                "Ejemplo en francés": "J'ai envoyé un avis écrit pour résilier mon contrat de téléphonie mobile.",
+                "Ejemplo en español": "Envié un aviso por escrito para rescindir mi contrato de telefonía móvil."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Emplacement",
+        "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Ubicación / Localización",
+                "Ejemplo en francés": "Ce commerce bénéficie d'un excellent emplacement au centre-ville.",
+                "Ejemplo en español": "Este comercio goza de una excelente ubicación en el centro de la ciudad."
+            },
+            {
+                "Término en español": "Plaza / Espacio designado (de estacionamiento o acampada)",
+                "Ejemplo en francés": "Nous avons réservé un emplacement pour garer notre voiture près de l'immeuble.",
+                "Ejemplo en español": "Reservamos una plaza para estacionar nuestro automóvil cerca del edificio."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Facture",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Factura / Cuenta",
+                "Ejemplo en francés": "N'oubliez pas de télécharger votre facture pour conserver un justificatif de paiement.",
+                "Ejemplo en español": "No olvide descargar su factura para conservar un comprobante de pago."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Avis",
+        "categoría": "Salud, Bienestar y Emociones",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Opinión / Parecer",
+                "Ejemplo en francés": "Je souhaite connaître votre avis avant de valider la proposition.",
+                "Ejemplo en español": "Deseo conocer su opinión antes de validar la propuesta."
+            },
+            {
+                "Término en español": "Aviso / Notificación oficial",
+                "Ejemplo en francés": "Le facteur a laissé un avis de livraison dans notre boîte aux lettres.",
+                "Ejemplo en español": "El cartero dejó un aviso de entrega en nuestro buzón."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Attestation",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Certificado / Constancia oficial",
+                "Ejemplo en francés": "Mon employeur m'a délivré une attestation d'emploi pour compléter mon dossier de location.",
+                "Ejemplo en español": "Mi empleador me expidió una constancia de empleo para completar mi expediente de alquiler."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Glisser",
+        "categoría": "Acciones y Movimiento",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Resbalar / Deslizarse",
+                "Ejemplo en francés": "Il faut faire attention à ne pas glisser sur le trottoir mouillé par la pluie.",
+                "Ejemplo en español": "Hay que tener cuidado de no resbalar en la acera mojada por la lluvia."
+            },
+            {
+                "Término en español": "Deslizar / Introducir discretamente",
+                "Ejemplo en francés": "J'ai glissé la carte de transport dans ma poche avant de monter dans le bus.",
+                "Ejemplo en español": "Deslicé la tarjeta de transporte en mi bolsillo antes de subir al autobús."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Courriel",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Correo electrónico",
+                "Ejemplo en francés": "Je vous envoie un courriel de confirmation avec les détails de notre prochain rendez-vous.",
+                "Ejemplo en español": "Le envío un correo electrónico de confirmación con los detalles de nuestra próxima cita."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Compte",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Cuenta (bancaria o de usuario digital)",
+                "Ejemplo en francés": "J'ai consulté mon compte bancaire en ligne pour vérifier le versement du salaire.",
+                "Ejemplo en español": "Consulté mi cuenta bancaria en línea para verificar el depósito del salario."
+            },
+            {
+                "Término en español": "Cálculo / Conteo (de una cantidad)",
+                "Ejemplo en francés": "Après avoir fait le compte de nos dépenses mensuelles, nous avons respecté notre budget.",
+                "Ejemplo en español": "Después de hacer la cuenta de nuestros gastos mensuales, respetamos nuestro presupuesto."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Abonnement",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Suscripción / Abono",
+                "Ejemplo en francés": "J'ai souscrit un abonnement annuel pour avoir un accès illimité aux transports en commun.",
+                "Ejemplo en español": "Contraté una suscripción anual para tener acceso ilimitado al transporte público."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Menu",
+        "categoría": "Alimentación y Gastronomía",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Menú / Carta de platos",
+                "Ejemplo en francés": "Le serveur nous a présenté le menu du midi proposant plusieurs options locales.",
+                "Ejemplo en español": "El mesero nos presentó el menú del mediodía que ofrecía varias opciones locales."
+            },
+            {
+                "Término en español": "Menú de navegación / Opciones (en dispositivos o aplicaciones)",
+                "Ejemplo en francés": "Cliquez sur l'icône en haut à droite pour ouvrir le menu des paramètres de votre compte.",
+                "Ejemplo en español": "Haga clic en el ícono de arriba a la derecha para abrir el menú de configuración de su cuenta."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Formulaire",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Formulario",
+                "Ejemplo en francés": "Veuillez remplir ce formulaire en ligne pour mettre à jour vos renseignements personnels.",
+                "Ejemplo en español": "Por favor complete este formulario en línea para actualizar sus datos personales."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Bureau",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Escritorio / Mesa de trabajo",
+                "Ejemplo en francés": "J'ai installé une lampe ergonomique sur mon bureau pour travailler plus confortablement.",
+                "Ejemplo en español": "Instalé una lámpara ergonómica en mi escritorio para trabajar más cómodamente."
+            },
+            {
+                "Término en español": "Oficina / Lugar de trabajo",
+                "Ejemplo en francés": "Je me rends au bureau deux fois par semaine pour participer aux réunions d'équipe.",
+                "Ejemplo en español": "Voy a la oficina dos veces por semana para participar en las reuniones de equipo."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Avenant",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Enmienda / Cláusula adicional (a un contrato)",
+                "Ejemplo en francés": "Les deux parties ont signé un avenant pour prolonger la durée du contrat de travail.",
+                "Ejemplo en español": "Ambas partes firmaron una enmienda para prorrogar la duración del contrato de trabajo."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Course",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Compra cotidiana / Recado",
+                "Ejemplo en francés": "Je m'arrête à l'épicerie pour faire quelques courses avant de rentrer à la maison.",
+                "Ejemplo en español": "Me detengo en la tienda de abarrotes para hacer unas compras antes de volver a casa."
+            },
+            {
+                "Término en español": "Trayecto / Carrera (en taxi o transporte)",
+                "Ejemplo en francés": "Le prix de la course en taxi jusqu'à la gare centrale était très abordable.",
+                "Ejemplo en español": "El precio del trayecto en taxi hasta la estación central fue muy asequible."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Rendez-vous",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Cita / Encuentro programado",
+                "Ejemplo en francés": "J'ai fixé un rendez-vous avec mon conseiller financier pour faire le point sur mon budget.",
+                "Ejemplo en español": "Programé una cita con mi asesor financiero para revisar mi presupuesto."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Arrêter",
+        "categoría": "Acciones y Movimiento",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Detener / Parar (un movimiento o funcionamiento)",
+                "Ejemplo en francés": "Le chauffeur a dû arrêter le véhicule pour laisser traverser les piétons.",
+                "Ejemplo en español": "El conductor tuvo que detener el vehículo para dejar cruzar a los peatones."
+            },
+            {
+                "Término en español": "Fijar / Acordar (una fecha o decisión)",
+                "Ejemplo en francés": "Nous devons arrêter une date définitive pour la présentation du projet.",
+                "Ejemplo en español": "Debemos fijar una fecha definitiva para la presentación del proyecto."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Horaire",
+        "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Horario / Itinerario de servicio",
+                "Ejemplo en francés": "Je consulte l'horaire des autobus sur mon téléphone avant de partir travailler.",
+                "Ejemplo en español": "Consulto el horario de los autobuses en mi teléfono antes de salir a trabajar."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Clé",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Llave (de una cerradura o candado)",
+                "Ejemplo en francés": "N'oublie pas de prendre ta clé avant de fermer la porte de l'appartement.",
+                "Ejemplo en español": "No olvides llevar tu llave antes de cerrar la puerta del apartamento."
+            },
+            {
+                "Término en español": "Clave / Factor decisivo",
+                "Ejemplo en francés": "La rigueur et l'organisation sont la clé pour réussir cette formation professionnelle.",
+                "Ejemplo en español": "El rigor y la organización son la clave para tener éxito en esta capacitación profesional."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Épicerie",
+        "categoría": "Alimentación y Gastronomía",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Tienda de abarrotes / Supermercado de barrio",
+                "Ejemplo en francés": "Je m'arrête à l'épicerie pour acheter des fruits frais et du pain pour le déjeuner.",
+                "Ejemplo en español": "Me detengo en la tienda de abarrotes para comprar frutas frescas y pan para el almuerzo."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Bourse",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Beca de estudios / Ayuda financiera",
+                "Ejemplo en francés": "Elle a obtenu une bourse d'excellence pour poursuivre ses études à l'université.",
+                "Ejemplo en español": "Ella obtuvo una beca de excelencia para continuar sus estudios en la universidad."
+            },
+            {
+                "Término en español": "Bolsa de valores / Mercado financiero",
+                "Ejemplo en francés": "Les indices de la bourse ont progressé après la publication des résultats trimestriels.",
+                "Ejemplo en español": "Los índices de la bolsa de valores avanzaron tras la publicación de los resultados trimestrales."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Livraison",
+        "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Entrega / Envío a domicilio",
+                "Ejemplo en francés": "La livraison de ma commande est prévue pour demain matin avant midi.",
+                "Ejemplo en español": "La entrega de mi pedido está programada para mañana por la mañana antes del mediodía."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Note",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Cuenta de consumo (en un restaurante o cafetería)",
+                "Ejemplo en francés": "Le serveur a apporté la note à notre table après le café.",
+                "Ejemplo en español": "El mesero trajo la cuenta a nuestra mesa después del café."
+            },
+            {
+                "Término en español": "Calificación académica / Apunte escrito",
+                "Ejemplo en francés": "Elle a obtenu une excellente note à son examen de français.",
+                "Ejemplo en español": "Ella obtuvo una excelente calificación en su examen de francés."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Reçu",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Recibo / Comprobante de pago",
+                "Ejemplo en francés": "Gardez le reçu de votre achat pour pouvoir effectuer un échange en cas de besoin.",
+                "Ejemplo en español": "Guarde el recibo de su compra para poder realizar un cambio en caso de necesidad."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Bordereau",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Volante / Comprobante detallado (de entrega, depósito o envío)",
+                "Ejemplo en francés": "Veuillez joindre le bordereau d'expédition au colis avant de le déposer au bureau de poste.",
+                "Ejemplo en español": "Por favor adjunte el volante de envío al paquete antes de entregarlo en la oficina postal."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Pharmacie",
+        "categoría": "Salud, Bienestar y Emociones",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Farmacia",
+                "Ejemplo en francés": "Je dois passer à la pharmacie pour récupérer mes médicaments avant la fermeture.",
+                "Ejemplo en español": "Debo pasar por la farmacia para recoger mis medicamentos antes del cierre."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Carte",
+        "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Tarjeta / Carné (de transporte, bancaria o de acceso)",
+                "Ejemplo en francés": "J'ai validé ma carte de transport à la borne avant d'entrer dans la station de métro.",
+                "Ejemplo en español": "Validé mi tarjeta de transporte en el lector antes de entrar en la estación de metro."
+            },
+            {
+                "Término en español": "Mapa / Plano (geográfico o de carreteras)",
+                "Ejemplo en francés": "Nous avons consulté la carte de la ville pour repérer les principaux attraits touristiques.",
+                "Ejemplo en español": "Consultamos el mapa de la ciudad para ubicar los principales atractivos turísticos."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Remboursement",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Reembolso / Devolución de dinero",
+                "Ejemplo en francés": "J'ai soumis une demande de remboursement pour mes dépenses professionnelles de la semaine.",
+                "Ejemplo en español": "Presenté una solicitud de reembolso para mis gastos profesionales de la semana."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Titre",
+        "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Boleto / Título de transporte",
+                "Ejemplo en francés": "Vous devez présenter un titre de transport valide lors du contrôle dans le train.",
+                "Ejemplo en español": "Debe presentar un boleto de transporte válido durante el control en el tren."
+            },
+            {
+                "Término en español": "Título académico / Acreditación profesional",
+                "Ejemplo en francés": "Elle a obtenu son titre professionnel après avoir complété toutes les exigences du programme.",
+                "Ejemplo en español": "Ella obtuvo su título profesional tras completar todos los requisitos del programa."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Bailleur",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Arrendador / Arrendadora (propietario en contrato de alquiler)",
+                "Ejemplo en francés": "Le locataire doit aviser le bailleur par écrit au moins trois mois avant de quitter le logement.",
+                "Ejemplo en español": "El arrendatario debe notificar al arrendador por escrito al menos tres meses antes de dejar la vivienda."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Ligne",
+        "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Línea (de transporte colectivo o telecomunicaciones)",
+                "Ejemplo en francés": "Je prends la ligne jaune du métro pour traverser rapidement le fleuve.",
+                "Ejemplo en español": "Tomo la línea amarilla del metro para cruzar rápidamente el río."
+            },
+            {
+                "Término en español": "Renglón / Línea (de texto en un documento)",
+                "Ejemplo en francés": "Veuillez apposer votre signature sur la dernière ligne du formulaire d'adhésion.",
+                "Ejemplo en español": "Por favor estampe su firma en el último renglón del formulario de adhesión."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Chauffage",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Calefacción",
+                "Ejemplo en francés": "Le propriétaire a mis en marche le système de chauffage avant l'arrivée des températures froides.",
+                "Ejemplo en español": "El propietario puso en marcha el sistema de calefacción antes de la llegada de las temperaturas frías."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Écran",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Pantalla (de computadora, teléfono o televisor)",
+                "Ejemplo en francés": "Je passe plusieurs heures par jour devant l'écran pour effectuer mon travail de bureau.",
+                "Ejemplo en español": "Paso varias horas al día frente a la pantalla para realizar mi trabajo de oficina."
+            },
+            {
+                "Término en español": "Filtro / Barrera protectora",
+                "Ejemplo en francés": "Il est recommandé d'appliquer un écran solaire pour protéger sa peau lors des activités extérieures.",
+                "Ejemplo en español": "Se recomienda aplicar un protector solar para proteger la piel durante las actividades al aire libre."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Virement",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Transferencia bancaria",
+                "Ejemplo en francés": "J'ai effectué un virement bancaire pour régler le paiement de mon loyer.",
+                "Ejemplo en español": "Realicé una transferencia bancaria para pagar el alquiler de mi vivienda."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Prise",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Toma de corriente / Enchufe",
+                "Ejemplo en francés": "J'ai branché le chargeur de mon ordinateur portable dans la prise murale.",
+                "Ejemplo en español": "Conecté el cargador de mi computadora portátil en el enchufe de pared."
+            },
+            {
+                "Término en español": "Toma / Acción de tomar (notas o decisiones)",
+                "Ejemplo en francés": "La prise de notes pendant la réunion permet de garder une trace écrite des décisions.",
+                "Ejemplo en español": "La toma de notas durante la reunión permite mantener un registro escrito de las decisiones."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Cotisation",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Cuota / Aporte reglamentario (social, sindical o profesional)",
+                "Ejemplo en francés": "Chaque membre verse sa cotisation annuelle afin de maintenir son adhésion à l'ordre professionnel.",
+                "Ejemplo en español": "Cada miembro paga su cuota anual para mantener su afiliación al colegio profesional."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Station",
+        "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Estación (de metro, tren o autobús)",
+                "Ejemplo en francés": "Nous nous retrouverons devant la station de métro à dix-huit heures après le travail.",
+                "Ejemplo en español": "Nos encontraremos frente a la estación de metro a las dieciocho horas después del trabajo."
+            },
+            {
+                "Término en español": "Estación de servicio / Gasolinera",
+                "Ejemplo en francés": "Je dois m'arrêter à la station-service pour faire le plein d'essence avant de prendre la route.",
+                "Ejemplo en español": "Debo parar en la estación de servicio para llenar el tanque de gasolina antes de salir a la carretera."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Candidature",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Postulación / Candidatura laboral",
+                "Ejemplo en francés": "J'ai soumis ma candidature en ligne pour le poste de coordonnateur de projets.",
+                "Ejemplo en español": "Presenté mi postulación en línea para el puesto de coordinador de proyectos."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Plaque",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Placa de cocción / Hornilla",
+                "Ejemplo en francés": "Pensez à éteindre la plaque de cuisson après avoir préparé le repas.",
+                "Ejemplo en español": "Recuerde apagar la placa de cocción después de preparar la comida."
+            },
+            {
+                "Término en español": "Placa de matrícula / Matrícula vehicular",
+                "Ejemplo en francés": "Le numéro de la plaque d'immatriculation est clairement visible à l'arrière du véhicule.",
+                "Ejemplo en español": "El número de la placa de matrícula es claramente visible en la parte trasera del vehículo."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Courrier",
+        "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Correspondencia / Correo postal",
+                "Ejemplo en francés": "Le facteur dépose le courrier dans notre boîte aux lettres vers midi chaque jour ouvrable.",
+                "Ejemplo en español": "El cartero deposita la correspondencia en nuestro buzón hacia el mediodía cada día laborable."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Voie",
+        "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Carril / Vía de circulación vehicular",
+                "Ejemplo en francés": "Cette autoroute comporte trois voies dans chaque direction pour fluidifier la circulation.",
+                "Ejemplo en español": "Esta autopista cuenta con tres carriles en cada dirección para agilizar el tráfico."
+            },
+            {
+                "Término en español": "Vía de tren / Andén ferroviario",
+                "Ejemplo en francés": "Le train à destination de Québec partira de la voie numéro deux dans quinze minutes.",
+                "Ejemplo en español": "El tren con destino a Quebec saldrá de la vía número dos en quince minutos."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Passeport",
+        "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Pasaporte / Documento oficial de viaje",
+                "Ejemplo en francés": "Vérifiez la date d'expiration de votre passeport avant de planifier un voyage à l'étranger.",
+                "Ejemplo en español": "Verifique la fecha de vencimiento de su pasaporte antes de planificar un viaje al extranjero."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Feu",
+        "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Semáforo / Luz de tráfico",
+                "Ejemplo en francés": "Les automobilistes doivent s'arrêter dès que le feu passe au rouge.",
+                "Ejemplo en español": "Los automovilistas deben detenerse tan pronto como el semáforo cambia a rojo."
+            },
+            {
+                "Término en español": "Fuego / Llama",
+                "Ejemplo en francés": "Nous avons allumé un bon feu de bois dans la cheminée pour réchauffer le salon.",
+                "Ejemplo en español": "Encendimos un buen fuego de leña en la chimenea para calentar la sala."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Entente",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Acuerdo / Convenio formal",
+                "Ejemplo en francés": "Les deux organisations ont conclu une entente de partenariat pour une durée de deux ans.",
+                "Ejemplo en español": "Ambas organizaciones celebraron un convenio de colaboración por una duración de dos años."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Cour",
+        "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Patio (de una vivienda o escuela)",
+                "Ejemplo en francés": "Les enfants aiment jouer dans la cour arrière de la maison pendant la fin de semaine.",
+                "Ejemplo en español": "A los niños les gusta jugar en el patio trasero de la casa durante el fin de semana."
+            },
+            {
+                "Término en español": "Tribunal / Corte de justicia",
+                "Ejemplo en francés": "L'audience se tiendra devant la cour municipale dès demain matin.",
+                "Ejemplo en español": "La audiencia se celebrará ante el tribunal municipal a partir de mañana por la mañana."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Préavis",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Preaviso / Notificación previa",
+                "Ejemplo en francés": "L'employé doit respecter un préavis de deux semaines avant de quitter définitivement ses fonctions.",
+                "Ejemplo en español": "El empleado debe respetar un preaviso de dos semanas antes de dejar definitivamente sus funciones."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Banc",
+        "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Banco (asiento de parque o espacio público)",
+                "Ejemplo en francés": "Nous nous sommes assis sur un banc du parc pour profiter de la belle journée d'automne.",
+                "Ejemplo en español": "Nos sentamos en un banco del parque para disfrutar del hermoso día de otoño."
+            },
+            {
+                "Término en español": "Banco de trabajo / Mesa de taller",
+                "Ejemplo en francés": "L'artisan a disposé ses outils sur le banc de travail avant de commencer la réparation.",
+                "Ejemplo en español": "El artesano dispuso sus herramientas sobre el banco de trabajo antes de comenzar la reparación."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Boutique",
+        "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Tienda / Comercio minorista",
+                "Ejemplo en francés": "Je me rends dans une petite boutique du quartier pour acheter des produits locaux.",
+                "Ejemplo en español": "Voy a una pequeña tienda del barrio para comprar productos locales."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Vol",
+        "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Vuelo (en avión o transporte aéreo)",
+                "Ejemplo en francés": "Mon vol vers Toronto a été retardé d'une heure en raison des conditions météorologiques.",
+                "Ejemplo en español": "Mi vuelo hacia Toronto se retrasó una hora debido a las condiciones meteorológicas."
+            },
+            {
+                "Término en español": "Robo / Hurto",
+                "Ejemplo en francés": "Elle a signalé le vol de son vélo aux policiers du poste de quartier.",
+                "Ejemplo en español": "Ella denunció el robo de su bicicleta a los policías de la estación de barrio."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Mandat",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Mandato / Poder de representación formal",
+                "Ejemplo en francés": "J'ai confié un mandat de représentation à mon notaire pour conclure la transaction immobilière.",
+                "Ejemplo en español": "Le confié un poder de representación a mi notario para concluir la transacción inmobiliaria."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Revue",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Revista / Publicación periódica",
+                "Ejemplo en francés": "J'ai feuilleté une revue d'actualité dans la salle d'attente de la clinique.",
+                "Ejemplo en español": "Hojeé una revista de actualidad en la sala de espera de la clínica."
+            },
+            {
+                "Término en español": "Revisión / Examen detallado",
+                "Ejemplo en francés": "L'équipe effectue une revue complète des processus avant la fin du trimestre.",
+                "Ejemplo en español": "El equipo realiza una revisión completa de los procesos antes del fin del trimestre."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Chèque",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Cheque (bancario)",
+                "Ejemplo en francés": "L'employeur m'a demandé un spécimen de chèque pour configurer le dépôt direct de mon salaire.",
+                "Ejemplo en español": "El empleador me pidió un cheque anulado para configurar el depósito directo de mi salario."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Bouton",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Botón (de una prenda de vestir)",
+                "Ejemplo en francés": "Il a recousu un bouton sur son manteau avant de sortir affronter le froid.",
+                "Ejemplo en español": "Él cosió un botón en su abrigo antes de salir a enfrentar el frío."
+            },
+            {
+                "Término en español": "Botón / Pulsador (de un aparato o ascensor)",
+                "Ejemplo en francés": "Appuyez sur le bouton du troisième étage dès que vous entrez dans l'ascenseur.",
+                "Ejemplo en español": "Presione el botón del tercer piso apenas entre en el ascensor."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Procuration",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Poder notarial / Carta poder (autorización formal de representación)",
+                "Ejemplo en francés": "J'ai signé une procuration pour autoriser mon conjoint à récupérer le colis recommandé.",
+                "Ejemplo en español": "Firmé una carta poder para autorizar a mi cónyuge a recoger el paquete certificado."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Passage",
+        "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Paso peatonal / Cruce de peatones",
+                "Ejemplo en francés": "Il est plus sécuritaire de traverser la rue sur le passage pour piétons.",
+                "Ejemplo en español": "Es más seguro cruzar la calle por el paso para peatones."
+            },
+            {
+                "Término en español": "Pasaje / Fragmento de un texto o lectura",
+                "Ejemplo en francés": "Le professeur a demandé aux étudiants de relire attentivement ce passage du texte.",
+                "Ejemplo en español": "El profesor pidió a los estudiantes que relean atentamente este pasaje del texto."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Honoraires",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Honorarios profesionales",
+                "Ejemplo en francés": "Le notaire a transmis sa note d'honoraires pour la rédaction de l'acte de vente.",
+                "Ejemplo en español": "El notario envió su cuenta de honorarios por la redacción de la escritura de compraventa."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Touche",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Tecla (de un teclado o aparato)",
+                "Ejemplo en francés": "Appuyez sur la touche entrée de votre clavier pour valider votre saisie.",
+                "Ejemplo en español": "Presione la tecla enter de su teclado para confirmar lo que ingresó."
+            },
+            {
+                "Término en español": "Toque / Pincelada (detalle que aporta un matiz)",
+                "Ejemplo en francés": "Elle a ajouté une touche personnelle à la décoration de son nouvel appartement.",
+                "Ejemplo en español": "Ella añadió un toque personal a la decoración de su nuevo apartamento."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Déchet",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Residuo / Desecho",
+                "Ejemplo en francés": "Il est important de trier correctement ses déchets domestiques avant le ramassage municipal.",
+                "Ejemplo en español": "Es importante clasificar correctamente los residuos domésticos antes de la recolección municipal."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Cabinet",
+        "categoría": "Salud, Bienestar y Emociones",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Consultorio (médico, dental o terapéutico)",
+                "Ejemplo en francés": "J'ai rendez-vous au cabinet dentaire demain matin pour un examen de routine.",
+                "Ejemplo en español": "Tengo cita en el consultorio dental mañana por la mañana para una revisión de rutina."
+            },
+            {
+                "Término en español": "Despacho profesional / Firma (de abogados o contadores)",
+                "Ejemplo en francés": "Elle travaille comme conseillère juridique dans un grand cabinet d'avocats du centre-ville.",
+                "Ejemplo en español": "Ella trabaja como asesora jurídica en una gran firma de abogados del centro de la ciudad."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Cautionnement",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Fianza / Depósito de garantía",
+                "Ejemplo en francés": "Le versement d'un cautionnement peut être exigé pour garantir le respect des engagements contractuels.",
+                "Ejemplo en español": "El pago de una fianza puede ser exigido para garantizar el cumplimiento de los compromisos contractuales."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Verre",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Vaso (recipiente para beber)",
+                "Ejemplo en francés": "Il a bu un grand verre d'eau fraîche après sa séance d'entraînement.",
+                "Ejemplo en español": "Bebió un gran vaso de agua fresca después de su sesión de entrenamiento."
+            },
+            {
+                "Término en español": "Vidrio / Cristal (material transparente)",
+                "Ejemplo en francés": "La table basse du salon est fabriquée avec un plateau en verre trempé.",
+                "Ejemplo en español": "La mesa de centro de la sala está fabricada con una superficie de vidrio templado."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Pneu",
+        "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Neumático / Llanta",
+                "Ejemplo en francés": "Il est temps de prendre rendez-vous au garage pour faire poser les pneus d'hiver sur la voiture.",
+                "Ejemplo en español": "Es momento de pedir cita en el taller para hacer instalar los neumáticos de invierno en el automóvil."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Point",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Punto / Asunto (de una reunión u orden del día)",
+                "Ejemplo en francés": "Passons maintenant au point suivant de l'ordre du jour de notre rencontre.",
+                "Ejemplo en español": "Pasemos ahora al siguiente punto del orden del día de nuestra reunión."
+            },
+            {
+                "Término en español": "Punto / Puntuación (en un juego, deporte o evaluación)",
+                "Ejemplo en francés": "Notre équipe a accumulé suffisamment de points pour remporter la victoire.",
+                "Ejemplo en español": "Nuestro equipo acumuló suficientes puntos para conseguir la victoria."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Délai",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Plazo / Tiempo reglamentario asignado",
+                "Ejemplo en francés": "Le délai accordé pour transmettre les pièces justificatives est de trente jours ouvrables.",
+                "Ejemplo en español": "El plazo concedido para transmitir los documentos justificativos es de treinta días laborables."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Feuille",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Hoja (de papel o documento)",
+                "Ejemplo en francés": "Prenez une feuille blanche pour noter les points principaux de la présentation.",
+                "Ejemplo en español": "Tome una hoja en blanco para anotar los puntos principales de la presentación."
+            },
+            {
+                "Término en español": "Hoja (de árbol o planta)",
+                "Ejemplo en francés": "Les feuilles des arbres prennent de magnifiques couleurs rouges et orangées à cette période de l'année.",
+                "Ejemplo en español": "Las hojas de los árboles adquieren magníficos colores rojos y anaranjados en esta época del año."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Clause",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Cláusula / Disposición contractual",
+                "Ejemplo en francés": "Une clause de confidentialité a été insérée dans le contrat de travail pour protéger les données de l'entreprise.",
+                "Ejemplo en español": "Se insertó una cláusula de confidencialidad en el contrato de trabajo para proteger los datos de la empresa."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Taille",
+        "categoría": "Salud, Bienestar y Emociones",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Estatura / Altura (de una persona)",
+                "Ejemplo en francés": "Il est de taille moyenne et porte des lunettes de vue.",
+                "Ejemplo en español": "Él es de estatura media y usa lentes de aumento."
+            },
+            {
+                "Término en español": "Talla / Medida (de prendas de vestir)",
+                "Ejemplo en francés": "Je cherche ce manteau en taille moyenne pour affronter l'hiver.",
+                "Ejemplo en español": "Busco este abrigo en talla mediana para enfrentar el invierno."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Colis",
+        "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Paquete / Encomienda",
+                "Ejemplo en francés": "Le livreur a déposé le colis devant la porte d'entrée de notre immeuble.",
+                "Ejemplo en español": "El repartidor dejó el paquete frente a la puerta de entrada de nuestro edificio."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Poche",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Bolsillo (de una prenda de vestir)",
+                "Ejemplo en francés": "J'ai glissé mes clés de maison dans la poche intérieure de mon manteau.",
+                "Ejemplo en español": "Deslicé las llaves de mi casa en el bolsillo interior de mi abrigo."
+            },
+            {
+                "Término en español": "Bolsa / Saquito (de tela o plástico)",
+                "Ejemplo en francés": "N'oubliez pas d'apporter une poche réutilisable pour transporter vos achats à l'épicerie.",
+                "Ejemplo en español": "No olvide llevar una bolsa reutilizable para transportar sus compras en la tienda de abarrotes."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Manteau",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Abrigo",
+                "Ejemplo en francés": "N'oublie pas d'enfiler ton manteau chaud avant de sortir affronter le vent frais ce matin.",
+                "Ejemplo en español": "No olvides ponerte tu abrigo cálido antes de salir a enfrentar el viento fresco esta mañana."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Bouchon",
+        "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Atasco / Embotellamiento de tráfico",
+                "Ejemplo en francés": "Il y a un bouchon important sur le pont en direction du centre-ville ce matin.",
+                "Ejemplo en español": "Hay un embotellamiento importante en el puente en dirección al centro de la ciudad esta mañana."
+            },
+            {
+                "Término en español": "Tapón / Tapa (de una botella o envase)",
+                "Ejemplo en francés": "Pensez à bien revisser le bouchon de la bouteille pour éviter que le liquide ne se renverse.",
+                "Ejemplo en español": "Recuerde enroscar bien la tapa de la botella para evitar que el líquido se derrame."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Indemnité",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Compensación / Indemnización económica",
+                "Ejemplo en francés": "L'employeur verse une indemnité kilométrique aux employés qui utilisent leur véhicule personnel pour le travail.",
+                "Ejemplo en español": "El empleador paga una compensación por kilometraje a los empleados que utilizan su vehículo personal para el trabajo."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Fenêtre",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Ventana (de una vivienda o edificación)",
+                "Ejemplo en francés": "Pensez à bien fermer la fenêtre du salon avant de quitter la maison.",
+                "Ejemplo en español": "Recuerde cerrar bien la ventana de la sala antes de salir de casa."
+            },
+            {
+                "Término en español": "Ventana (en la pantalla de una computadora o dispositivo)",
+                "Ejemplo en francés": "Fermez les fenêtres inutilisées de votre navigateur pour améliorer les performances de votre ordinateur.",
+                "Ejemplo en español": "Cierre las ventanas no utilizadas de su navegador para mejorar el rendimiento de su computadora."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Piéton",
+        "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Peatón / Peatona",
+                "Ejemplo en francés": "Les automobilistes doivent toujours céder le passage aux piétons qui traversent sur les passages désignés.",
+                "Ejemplo en español": "Los automovilistas deben siempre ceder el paso a los peatones que cruzan por los pasos designados."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Morceau",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Pedazo / Trozo (de alimento u objeto sólido)",
+                "Ejemplo en francés": "Il a coupé un morceau de pain frais pour accompagner la soupe chaude.",
+                "Ejemplo en español": "Cortó un pedazo de pan fresco para acompañar la sopa caliente."
+            },
+            {
+                "Término en español": "Pieza musical / Canción",
+                "Ejemplo en francés": "Le pianiste a interprété un magnifique morceau de musique classique en fin de soirée.",
+                "Ejemplo en español": "El pianista interpretó una magnífica pieza de música clásica al final de la velada."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Récépissé",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Acuse de recibo / Resguardo oficial de depósito",
+                "Ejemplo en francés": "L'agent m'a remis un récépissé officiel attestant le dépôt de ma demande de permis.",
+                "Ejemplo en español": "El funcionario me entregó un acuse de recibo oficial que acredita la presentación de mi solicitud de permiso."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Pied",
+        "categoría": "Salud, Bienestar y Emociones",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Pie (extremidad del cuerpo humano)",
+                "Ejemplo en francés": "Je préfère me déplacer à pied pour faire mes courses dans le quartier.",
+                "Ejemplo en español": "Prefiero desplazarme a pie para hacer mis compras en el barrio."
+            },
+            {
+                "Término en español": "Pie / Base de apoyo (de un mueble o lámpara)",
+                "Ejemplo en francés": "Le pied de la lampe de salon est solide et assure une excellente stabilité.",
+                "Ejemplo en español": "La base de la lámpara de la sala es sólida y garantiza una excelente estabilidad."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Ordonnance",
+        "categoría": "Salud, Bienestar y Emociones",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Receta médica / Prescripción médica",
+                "Ejemplo en francés": "Le médecin m'a remis une ordonnance pour obtenir les antibiotiques à la pharmacie.",
+                "Ejemplo en español": "El médico me entregó una receta médica para obtener los antibióticos en la farmacia."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Siège",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Asiento / Plaza (en un vehículo, teatro o sala)",
+                "Ejemplo en francés": "J'ai réservé un siège côté fenêtre dans le train pour Montréal.",
+                "Ejemplo en español": "Reservé un asiento del lado de la ventana en el tren hacia Montreal."
+            },
+            {
+                "Término en español": "Sede central / Domicilio social (de una empresa)",
+                "Ejemplo en francés": "Le siège social de cette entreprise technologique est situé au centre-ville.",
+                "Ejemplo en español": "La sede central de esta empresa tecnológica está ubicada en el centro de la ciudad."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Trottoir",
+        "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Acera / Banqueta",
+                "Ejemplo en francés": "Il est important de déneiger le trottoir devant sa maison pour faciliter le passage des piétons.",
+                "Ejemplo en español": "Es importante despejar la nieve de la acera frente a la casa para facilitar el paso de los peatones."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Billet",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Billete de banco / Papel moneda",
+                "Ejemplo en francés": "J'ai retiré un billet de vingt dollars au guichet automatique de ma banque.",
+                "Ejemplo en español": "Retiré un billete de veinte dólares en el cajero automático de mi banco."
+            },
+            {
+                "Término en español": "Boleto / Pasaje (de transporte o evento)",
+                "Ejemplo en francés": "N'oubliez pas d'enregistrer votre billet de train sur votre téléphone avant le départ.",
+                "Ejemplo en español": "No olvide registrar su boleto de tren en su teléfono antes de la salida."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Chariot",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Carrito (de compras o supermercado)",
+                "Ejemplo en francés": "Prenez un chariot à l'entrée de l'épicerie pour transporter facilement vos provisions.",
+                "Ejemplo en español": "Tome un carrito en la entrada de la tienda de abarrotes para transportar fácilmente sus provisiones."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Quai",
+        "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Andén (de tren o metro)",
+                "Ejemplo en francés": "Les voyageurs attendent l'arrivée du train sur le quai en toute sécurité.",
+                "Ejemplo en español": "Los viajeros esperan la llegada del tren en el andén con total seguridad."
+            },
+            {
+                "Término en español": "Muelle (portuario o fluvial)",
+                "Ejemplo en francés": "Nous avons fait une agréable promenade le long des quais du Vieux-Port cet après-midi.",
+                "Ejemplo en español": "Dimos un agradable paseo a lo largo de los muelles del Viejo Puerto esta tarde."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Déclaration",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Declaración oficial (tributaria o administrativa)",
+                "Ejemplo en francés": "Il est essentiel de soumettre sa déclaration de revenus annuelle avant la date limite fixée par l'administration fiscale.",
+                "Ejemplo en español": "Es esencial presentar la declaración de impuestos anual antes de la fecha límite fijada por la administración tributaria."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Porte",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Puerta (de acceso a una vivienda, oficina o edificio)",
+                "Ejemplo en francés": "N'oubliez pas de bien verrouiller la porte d'entrée avant de quitter la maison.",
+                "Ejemplo en español": "No olvide cerrar bien con llave la puerta de entrada antes de salir de casa."
+            },
+            {
+                "Término en español": "Puerta de embarque (en un aeropuerto)",
+                "Ejemplo en francés": "Les passagers du vol pour Paris sont priés de se présenter à la porte numéro quatre.",
+                "Ejemplo en español": "Se solicita a los pasajeros del vuelo a París que se presenten en la puerta número cuatro."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Gare",
+        "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Estación de tren / Estación ferroviaria",
+                "Ejemplo en francés": "Nous devons arriver à la gare centrale au moins vingt minutes avant le départ de notre train.",
+                "Ejemplo en español": "Debemos llegar a la estación central al menos veinte minutos antes de la salida de nuestro tren."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Réglementation",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Normativa / Reglamentación oficial",
+                "Ejemplo en francés": "Les propriétaires doivent respecter la réglementation municipale concernant le déneigement des trottoirs.",
+                "Ejemplo en español": "Los propietarios deben respetar la normativa municipal relativa al despeje de nieve de las aceras."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Panneau",
+        "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Señal de tráfico / Cartel vial",
+                "Ejemplo en francés": "L'automobiliste a ralenti en apercevant le panneau d'arrêt obligatoire à l'intersection.",
+                "Ejemplo en español": "El automovilista redujo la velocidad al ver la señal de alto obligatorio en la intersección."
+            },
+            {
+                "Término en español": "Panel / Tablero (solar o de construcción)",
+                "Ejemplo en francés": "Ils ont installé des panneaux solaires sur le toit de leur maison pour produire de l'électricité.",
+                "Ejemplo en español": "Instalaron paneles solares en el techo de su casa para producir electricidad."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Ruelle",
+        "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Callejón / Callejuela",
+                "Ejemplo en francés": "Les résidents se mobilisent pour embellir la ruelle verte située derrière leurs immeubles.",
+                "Ejemplo en español": "Los residentes se organizan para embellecer el callejón verde ubicado detrás de sus edificios."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Chambre",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Habitación / Dormitorio (de una casa, apartamento u hotel)",
+                "Ejemplo en francés": "Nous avons réservé une chambre calme avec vue sur le jardin pour notre séjour.",
+                "Ejemplo en español": "Reservamos una habitación tranquila con vista al jardín para nuestra estadía."
+            },
+            {
+                "Término en español": "Cámara institucional o corporativa",
+                "Ejemplo en francés": "La Chambre de commerce régionale organise une conférence sur l'innovation technologique.",
+                "Ejemplo en español": "La Cámara de Comercio regional organiza una conferencia sobre innovación tecnológica."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Adhésion",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Afiliación / Membresía",
+                "Ejemplo en francés": "Le formulaire d'adhésion doit être signé et transmis avec les pièces requises pour compléter l'inscription.",
+                "Ejemplo en español": "El formulario de afiliación debe ser firmado y enviado con los documentos requeridos para completar la inscripción."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Bouche",
+        "categoría": "Salud, Bienestar y Emociones",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Boca (parte anatómica del cuerpo humano)",
+                "Ejemplo en francés": "Le médecin lui a demandé d'ouvrir la bouche pour examiner attentivement sa gorge.",
+                "Ejemplo en español": "El médico le pidió abrir la boca para examinar atentamente su garganta."
+            },
+            {
+                "Término en español": "Boca de acceso urbano (de metro o hidrante)",
+                "Ejemplo en francés": "Nous nous retrouverons directement devant la bouche de métro de la station centrale.",
+                "Ejemplo en español": "Nos encontraremos directamente frente a la boca de metro de la estación central."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Écharpe",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Bufanda",
+                "Ejemplo en francés": "Il a noué une écharpe en laine autour de son cou pour affronter le vent froid de novembre.",
+                "Ejemplo en español": "Se anudó una bufanda de lana alrededor del cuello para enfrentar el viento frío de noviembre."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Tableau",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Cuadro / Pintura artística (obra de arte)",
+                "Ejemplo en francés": "Ce magnifique tableau abstrait apporte beaucoup de couleur au salon.",
+                "Ejemplo en español": "Este magnífico cuadro abstracto aporta mucho color a la sala."
+            },
+            {
+                "Término en español": "Pizarra / Tablero (o tabla de información)",
+                "Ejemplo en francés": "Le professeur a écrit les directives du projet sur le tableau blanc de la classe.",
+                "Ejemplo en español": "El profesor escribió las instrucciones del proyecto en la pizarra blanca de la classe."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Renouvellement",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Renovación (de un contrato, permiso o suscripción)",
+                "Ejemplo en francés": "J'ai reçu un avis par la poste concernant le renouvellement automatique de mon permis de conduire.",
+                "Ejemplo en español": "Recibí un aviso por correo postal sobre la renovación automática de mi licencia de conducir."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Caisse",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Caja registradora / Punto de pago (en un comercio)",
+                "Ejemplo en francés": "Il y avait une longue file d'attente à la caisse du supermarché en fin d'après-midi.",
+                "Ejemplo en español": "Había una larga fila de espera en la caja del supermercado al final de la tarde."
+            },
+            {
+                "Término en español": "Caja / Cajón (recipiente para guardar o transportar objetos)",
+                "Ejemplo en francés": "Nous avons rangé tous les outils électriques dans une grande caisse en plastique.",
+                "Ejemplo en español": "Guardamos todas las herramientas eléctricas en una gran caja de plástico."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Justificatif",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Comprobante / Documento justificativo",
+                "Ejemplo en francés": "Veuillez fournir un justificatif de domicile récent pour finaliser l'ouverture de votre dossier.",
+                "Ejemplo en español": "Por favor proporcione un comprobante de domicilio reciente para finalizar la apertura de su expediente."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Règle",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Regla / Norma (de conducta o funcionamiento)",
+                "Ejemplo en francés": "Chaque employé doit respecter les règles de sécurité établies dans l'entrepôt.",
+                "Ejemplo en español": "Cada empleado debe respetar las reglas de seguridad establecidas en el almacén."
+            },
+            {
+                "Término en español": "Regla (instrumento de medición)",
+                "Ejemplo en francés": "J'ai utilisé une règle métallique pour tracer une ligne droite sur la planche.",
+                "Ejemplo en español": "Utilicé una regla metálica para trazar una línea recta sobre la tabla."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Relevé",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Estado de cuenta / Extracto oficial",
+                "Ejemplo en francés": "J'ai consulté mon relevé bancaire mensuel pour vérifier toutes les transactions récentes.",
+                "Ejemplo en español": "Consulté mi estado de cuenta bancario mensual para verificar todas las transacciones recientes."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Solde",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Saldo (cantidad disponible o pendiente en una cuenta)",
+                "Ejemplo en francés": "Le solde actuel de mon compte chèques est suffisant pour couvrir le paiement du loyer.",
+                "Ejemplo en español": "El saldo actual de mi cuenta corriente es suficiente para cubrir el pago del alquiler."
+            },
+            {
+                "Término en español": "Rebaja / Liquidación (venta de artículos a precio reducido)",
+                "Ejemplo en francés": "Nous avons profité des soldes d'hiver pour acheter de nouveaux manteaux à moitié prix.",
+                "Ejemplo en español": "Aprovechamos las rebajas de invierno para comprar nuevos abrigos a mitad de precio."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Permis",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Licencia / Permiso oficial (de conducir, trabajar o construir)",
+                "Ejemplo en francés": "N'oubliez pas d'apporter votre permis de conduire valide lorsque vous louez une voiture.",
+                "Ejemplo en español": "No olvide llevar su licencia de conducir válida cuando alquile un automóvil."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Quartier",
+        "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Barrio / Vecindario (zona de una ciudad)",
+                "Ejemplo en francés": "Nous habitons dans un quartier très calme avec plusieurs parcs et commerces à proximité.",
+                "Ejemplo en español": "Vivimos en un barrio muy tranquilo con varios parques y comercios cerca."
+            },
+            {
+                "Término en español": "Gajo / Cuarto (porción de una fruta o alimento redondeado)",
+                "Ejemplo en francés": "J'ai mangé quelques quartiers d'orange pour ma collation de l'après-midi.",
+                "Ejemplo en español": "Comí algunos gajos de naranja para mi merienda de la tarde."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Acompte",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Anticipo / Abono inicial (pago parcial previo)",
+                "Ejemplo en francés": "L'entrepreneur demande un acompte de trente pour cent avant de commencer les travaux de rénovation.",
+                "Ejemplo en español": "El contratista solicita un anticipo del treinta por ciento antes de comenzar los trabajos de renovación."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Entretien",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Mantenimiento / Conservación (de un equipo, vehículo o edificio)",
+                "Ejemplo en francés": "L'entretien régulier de votre véhicule assure votre sécurité sur la route en hiver.",
+                "Ejemplo en español": "El mantenimiento regular de su vehículo garantiza su seguridad en la carretera en invierno."
+            },
+            {
+                "Término en español": "Entrevista (laboral o reunión formal)",
+                "Ejemplo en francés": "J'ai un entretien d'embauche demain matin pour un poste de technicien.",
+                "Ejemplo en español": "Tengo una entrevista de trabajo mañana por la mañana para un puesto de técnico."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Étagère",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Estante / Repisa",
+                "Ejemplo en francés": "J'ai installé une nouvelle étagère murale dans le salon pour ranger mes livres.",
+                "Ejemplo en español": "Instalé una nueva repisa de pared en la sala para guardar mis libros."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Taux",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Tasa / Tipo de interés (porcentaje financiero)",
+                "Ejemplo en francés": "La banque propose un taux d'intérêt avantageux pour les prêts hypothécaires cette saison.",
+                "Ejemplo en español": "El banco ofrece una tasa de interés ventajosa para los préstamos hipotecarios esta temporada."
+            },
+            {
+                "Término en español": "Índice / Porcentaje (medida estadística o proporción)",
+                "Ejemplo en francés": "Le taux de participation aux élections municipales a augmenté par rapport à l'année dernière.",
+                "Ejemplo en español": "El índice de participación en las elecciones municipales aumentó en comparación con el año pasado."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Devis",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Presupuesto / Cotización",
+                "Ejemplo en francés": "L'artisan nous a envoyé un devis détaillé avant de commencer les travaux de plomberie.",
+                "Ejemplo en español": "El técnico nos envió una cotización detallada antes de comenzar los trabajos de plomería."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Ampoule",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Bombilla / Foco eléctrico",
+                "Ejemplo en francés": "J'ai remplacé l'ampoule grillée du couloir par une ampoule DEL plus économique.",
+                "Ejemplo en español": "Reemplacé la bombilla fundida del pasillo por una bombilla LED más económica."
+            },
+            {
+                "Término en español": "Ampolla (en la piel por roce o quemadura)",
+                "Ejemplo en francés": "Ses nouvelles chaussures de randonnée lui ont donné une ampoule au talon.",
+                "Ejemplo en español": "Sus nuevos zapatos de senderismo le provocaron una ampolla en el talón."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Annulation",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Cancelación / Anulación",
+                "Ejemplo en francés": "J'ai reçu un courriel confirmant l'annulation de mon rendez-vous médical sans frais.",
+                "Ejemplo en español": "Recibí un correo electrónico confirmando la cancelación de mi cita médica sin cargo."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Rayon",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Pasillo / Sección (en un supermercado o tienda)",
+                "Ejemplo en francés": "Vous trouverez les pâtes alimentaires dans le troisième rayon à gauche.",
+                "Ejemplo en español": "Encontrará las pastas alimenticias en el tercer pasillo a la izquierda."
+            },
+            {
+                "Término en español": "Rayo (de luz o sol)",
+                "Ejemplo en francés": "Un rayon de soleil a traversé les nuages juste avant le coucher du soleil.",
+                "Ejemplo en español": "Un rayo de sol atravesó las nubes justo antes de la puesta del sol."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Poubelle",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Basurero / Bote de basura",
+                "Ejemplo en francés": "N'oublie pas de sortir la poubelle sur le bord de la rue avant le passage du camion.",
+                "Ejemplo en español": "No olvides sacar el bote de basura a la orilla de la calle antes de que pase el camión."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Dépôt",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Depósito bancario / Ingreso de dinero",
+                "Ejemplo en francés": "J'ai configuré le dépôt direct pour recevoir mon salaire automatiquement dans mon compte.",
+                "Ejemplo en español": "Configuré el depósito directo para recibir mi salario automáticamente en mi cuenta."
+            },
+            {
+                "Término en español": "Presentación / Entrega formal (de una solicitud o expediente)",
+                "Ejemplo en francés": "Le dépôt de votre demande doit s'effectuer avant la date limite indiquée sur le formulaire.",
+                "Ejemplo en español": "La presentación de su solicitud debe realizarse antes de la fecha límite indicada en el formulario."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Déneigement",
+        "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Despeje de nieve / Limpieza de nieve",
+                "Ejemplo en francés": "La municipalité a publié l'horaire des opérations de déneigement pour notre secteur cette semaine.",
+                "Ejemplo en español": "El municipio publicó el horario de las operaciones de limpieza de nieve para nuestro sector esta semana."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Chaîne",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Canal de televisión / Emisora",
+                "Ejemplo en francés": "Je regarde souvent le bulletin de nouvelles du soir sur cette chaîne publique.",
+                "Ejemplo en español": "Suelo ver el noticiero de la noche en este canal público."
+            },
+            {
+                "Término en español": "Cadena (de eslabones metálicos o de tiendas comerciales)",
+                "Ejemplo en francés": "Il a attaché son vélo avec une chaîne robuste devant la bibliothèque.",
+                "Ejemplo en español": "Él amarró su bicicleta con una cadena resistente frente a la biblioteca."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Subvention",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Subvención / Ayuda económica pública",
+                "Ejemplo en francés": "L'organisme communautaire a reçu une subvention municipale pour financer ses activités hivernales.",
+                "Ejemplo en español": "La organización comunitaria recibió una subvención municipal para financiar sus actividades de invierno."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Grille",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Reja / Verja (barrera o puerta metálica)",
+                "Ejemplo en francés": "Le gardien ferme la grille principale du parc tous les soirs à vingt-deux heures.",
+                "Ejemplo en español": "El guardia cierra la reja principal del parque todas las noches a las veintidós horas."
+            },
+            {
+                "Término en español": "Tabla / Matriz (de tarifas, horarios o criterios)",
+                "Ejemplo en francés": "Veuillez consulter la grille tarifaire sur notre site Web pour connaître les coûts mensuels.",
+                "Ejemplo en español": "Por favor consulte la tabla de tarifas en nuestro sitio web para conocer los costos mensuales."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Verglas",
+        "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Hielo negro / Escarcha helada (en la vía pública)",
+                "Ejemplo en francés": "La prudence est de mise sur les routes ce matin en raison du verglas.",
+                "Ejemplo en español": "Se recomienda precaución en las carreteras esta mañana debido al hielo negro."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Montant",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Monto / Importe (suma total de dinero)",
+                "Ejemplo en francés": "Veuillez vérifier le montant total inscrit sur votre facture avant d'effectuer le paiement.",
+                "Ejemplo en español": "Por favor verifique el monto total indicado en su factura antes de realizar el pago."
+            },
+            {
+                "Término en español": "Jamba / Poste vertical (de una puerta, ventana o marco)",
+                "Ejemplo en francés": "Le menuisier a réparé le montant en bois de la porte d'entrée qui était fissuré.",
+                "Ejemplo en español": "El carpintero reparó la jamba de madera de la puerta de entrada que estaba agrietada."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Loyer",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Alquiler / Renta (pago periódico por una vivienda)",
+                "Ejemplo en francés": "Je paie mon loyer par virement automatique le premier jour de chaque mois.",
+                "Ejemplo en español": "Pago mi alquiler mediante transferencia automática el primer día de cada mes."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Rappel",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Recordatorio / Aviso de seguimiento",
+                "Ejemplo en francés": "La clinique m'a envoyé un rappel par courriel la veille de mon examen médical.",
+                "Ejemplo en español": "La clínica me envió un recordatorio por correo electrónico la víspera de mi examen médico."
+            },
+            {
+                "Término en español": "Retiro del mercado (aviso de seguridad sobre un producto)",
+                "Ejemplo en francés": "Le fabricant a publié un rappel volontaire concernant ce modèle d'appareil électrique.",
+                "Ejemplo en español": "El fabricante publicó un retiro voluntario del mercado respecto a este modelo de aparato eléctrico."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Panne",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Avería / Falla (mecánica, eléctrica o de servicio)",
+                "Ejemplo en francés": "Une panne d'électricité a privé plusieurs rues du quartier de chauffage pendant deux heures.",
+                "Ejemplo en español": "Una falla eléctrica dejó sin calefacción a varias calles del barrio durante dos horas."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Prélèvement",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Cargo automático / Débito bancario",
+                "Ejemplo en francés": "Le paiement mensuel de mon assurance auto s'effectue par prélèvement automatique.",
+                "Ejemplo en español": "El pago mensual de mi seguro de automóvil se realiza mediante cargo automático."
+            },
+            {
+                "Término en español": "Toma de muestra (análisis clínico o de laboratorio)",
+                "Ejemplo en francés": "L'infirmière a effectué un prélèvement sanguin tôt ce matin à la clinique.",
+                "Ejemplo en español": "La enfermera realizó una toma de muestra de sangre temprano esta mañana en la clínica."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Échéancier",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Cronograma de pagos / Calendario de vencimientos",
+                "Ejemplo en francés": "La banque nous a remis un échéancier détaillant le montant de chaque versement mensuel.",
+                "Ejemplo en español": "El banco nos entregó un cronograma de pagos que detalla el monto de cada cuota mensual."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Coupure",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Corte / Interrupción (de un servicio como electricidad, agua o internet)",
+                "Ejemplo en francés": "Une brève coupure de courant a interrompu la connexion Internet pendant quelques minutes.",
+                "Ejemplo en español": "Un breve corte de energía eléctrica interrumpió la conexión a internet durante unos minutos."
+            },
+            {
+                "Término en español": "Corte / Cortadura (herida leve en la piel)",
+                "Ejemplo en francés": "Il a désinfecté une petite coupure au doigt après avoir préparé le repas.",
+                "Ejemplo en español": "Desinfectó un pequeño corte en el dedo después de preparar la comida."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Serrure",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Cerradura (mecanismo de cierre de una puerta)",
+                "Ejemplo en francés": "Le serrurier a dû remplacer la serrure de la porte d'entrée après la perte des clés.",
+                "Ejemplo en español": "El cerrajero tuvo que reemplazar la cerradura de la puerta de entrada tras la pérdida de las llaves."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Plainte",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Queja / Reclamo (por un servicio o situación)",
+                "Ejemplo en francés": "Le client a déposé une plainte auprès du service à la clientèle concernant le retard de livraison.",
+                "Ejemplo en español": "El cliente presentó una queja ante el servicio de atención al cliente por el retraso en la entrega."
+            },
+            {
+                "Término en español": "Denuncia formal (ante la policía o autoridad judicial)",
+                "Ejemplo en francés": "Elle s'est rendue au poste de police pour porter plainte à la suite du vol de son portefeuille.",
+                "Ejemplo en español": "Ella acudió a la estación de policía para presentar una denuncia tras el robo de su billetera."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Évier",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Fregadero / Tarja (de la cocina)",
+                "Ejemplo en francés": "J'ai posé les assiettes propres à côté de l'évier pour les laisser sécher.",
+                "Ejemplo en español": "Coloqué los platos limpios al lado del fregadero para dejarlos secar."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Versement",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Pago / Cuota / Desembolso (entrega periódica de dinero)",
+                "Ejemplo en francés": "Le premier versement pour l'achat de l'équipement doit être effectué dès la signature du contrat.",
+                "Ejemplo en español": "El primer pago por la compra del equipo debe realizarse al momento de firmar el contrato."
+            },
+            {
+                "Término en español": "Depósito / Abono en cuenta (ingreso de fondos)",
+                "Ejemplo en francés": "La banque a confirmé le versement de la bourse directement sur le compte de l'étudiant.",
+                "Ejemplo en español": "El banco confirmó el depósito de la beca directamente en la cuenta del estudiante."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Tiroir",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Cajón / Gaveta (de un mueble o escritorio)",
+                "Ejemplo en francés": "J'ai rangé les factures importantes dans le premier tiroir de mon bureau.",
+                "Ejemplo en español": "Guardé las facturas importantes en el primer cajón de mi escritorio."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Relance",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Recordatorio formal / Requerimiento (de un pago o trámite pendiente)",
+                "Ejemplo en francés": "L'entreprise a envoyé une lettre de relance au client après trente jours de retard de paiement.",
+                "Ejemplo en español": "La empresa envió una carta de requerimiento al cliente después de treinta días de retraso en el pago."
+            },
+            {
+                "Término en español": "Reactivación / Impulso (de la economía o de un proyecto)",
+                "Ejemplo en francés": "Le gouvernement a annoncé de nouvelles mesures pour soutenir la relance économique de la région.",
+                "Ejemplo en español": "El gobierno anunció nuevas medidas para apoyar la reactivación económica de la región."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Gant",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Guante (prenda de vestir para las manos)",
+                "Ejemplo en francés": "J'ai acheté une paire de gants doublés pour garder mes mains au chaud pendant mes déplacements en décembre.",
+                "Ejemplo en español": "Compré un par de guantes con forro para mantener mis manos calientes durante mis desplazamientos en diciembre."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Recours",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "definiciones": [
+            {
+                "Término en español": "Recurso legal / Apelación (impugnación formal ante una autoridad)",
+                "Ejemplo en francés": "Le citoyen a déposé un recours administratif afin de contester la décision municipale.",
+                "Ejemplo en español": "El ciudadano presentó un recurso administrativo para impugnar la decisión municipal."
+            },
+            {
+                "Término en español": "Recurso / Opción disponible (medio al que se acude ante una necesidad)",
+                "Ejemplo en francés": "En cas de panne majeure, le générateur demeure notre dernier recours pour alimenter l'immeuble.",
+                "Ejemplo en español": "En caso de una falla mayor, el generador sigue siendo nuestro último recurso para alimentar el edificio."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Épargne",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Ahorro (dinero reservado para el futuro)",
+                "Ejemplo en francés": "J'ai ouvert un compte d'épargne pour mettre de l'argent de côté chaque mois.",
+                "Ejemplo en español": "Abrí una cuenta de ahorros para guardar dinero cada mes."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Covoiturage",
+        "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Viaje compartido en automóvil",
+                "Ejemplo en francés": "J'utilise une application de covoiturage pour me rendre à Québec à moindre coût durant la fin de semaine.",
+                "Ejemplo en español": "Utilizo una aplicación de viaje compartido en automóvil para ir a Quebec a menor costo durante el fin de semana."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Timbre",
+        "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Sello postal / Estampilla",
+                "Ejemplo en francés": "J'ai acheté des timbres au bureau de poste pour envoyer mes cartes de vœux.",
+                "Ejemplo en español": "Compré estampillas en la oficina de correos para enviar mis tarjetas de felicitación."
+            },
+            {
+                "Término en español": "Timbre de voz (cualidad sonora característica)",
+                "Ejemplo en francés": "Ce chanteur possède un timbre de voix chaleureux qui se reconnaît immédiatement.",
+                "Ejemplo en español": "Este cantante posee un timbre de voz cálido que se reconoce de inmediato."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Éclairage",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Iluminación / Alumbrado",
+                "Ejemplo en francés": "La ville a installé un nouvel éclairage public à faible consommation dans les rues du parc.",
+                "Ejemplo en español": "La ciudad instaló un nuevo alumbrado público de bajo consumo en las calles del parque."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Couverture",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Cobija / Manta (para abrigarse)",
+                "Ejemplo en francés": "J'ai posé une couverture en laine bien chaude sur le canapé pour les soirées d'hiver.",
+                "Ejemplo en español": "Puse una cobija de lana bien abrigada sobre el sofá para las noches de invierno."
+            },
+            {
+                "Término en español": "Cobertura (de un seguro, red móvil o noticia)",
+                "Ejemplo en francés": "Ce forfait de téléphonie offre une excellente couverture réseau partout dans la province.",
+                "Ejemplo en español": "Este plan de telefonía ofrece una excelente cobertura de red en toda la provincia."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Cadenas",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Candado",
+                "Ejemplo en francés": "J'ai acheté un cadenas à combinaison pour sécuriser mon casier au centre sportif.",
+                "Ejemplo en español": "Compré un candado de combinación para asegurar mi casillero en el centro deportivo."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Congé",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Día libre / Vacaciones / Licencia (permiso de ausencia laboral o escolar)",
+                "Ejemplo en francés": "J'ai posé deux jours de congé pour passer les fêtes de fin d'année en famille.",
+                "Ejemplo en español": "Pedí dos días libres para pasar las fiestas de fin de año en familia."
+            },
+            {
+                "Término en español": "Aviso de terminación (notificación de fin de contrato laboral o de alquiler)",
+                "Ejemplo en francés": "Le locataire a donné son congé au propriétaire trois mois avant la fin du bail.",
+                "Ejemplo en español": "El inquilino dio su aviso de terminación al propietario tres meses antes del fin del contrato de alquiler."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Parapluie",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Paraguas",
+                "Ejemplo en francés": "N'oubliez pas votre parapluie avant de sortir, car la météo annonce de la pluie toute la journée.",
+                "Ejemplo en español": "No olvide su paraguas antes de salir, ya que el pronóstico del tiempo anuncia lluvia todo el día."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Pile",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Pila / Batería (dispositivo de energía)",
+                "Ejemplo en francés": "J'ai dû changer les piles de la télécommande du téléviseur hier soir.",
+                "Ejemplo en español": "Tuve que cambiar las pilas del control remoto del televisor anoche."
+            },
+            {
+                "Término en español": "Pila / Montón (conjunto ordenado de objetos apilados)",
+                "Ejemplo en francés": "Il a laissé une grande pile de dossiers à classer sur son bureau.",
+                "Ejemplo en español": "Dejó una gran pila de expedientes por archivar sobre su escritorio."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Rangement",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Almacenamiento / Orden / Espacio para guardar",
+                "Ejemplo en francés": "Cet appartement offre beaucoup de rangement grâce aux grands placards intégrés dans les chambres.",
+                "Ejemplo en español": "Este apartamento ofrece mucho espacio de almacenamiento gracias a los grandes armarios empotrados en las habitaciones."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Consigne",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Consigna / Instrucción / Indicación",
+                "Ejemplo en francés": "Veuillez lire attentivement les consignes de sécurité avant d'utiliser cet appareil électrique.",
+                "Ejemplo en español": "Por favor lea atentamente las instrucciones de seguridad antes de utilizar este aparato eléctrico."
+            },
+            {
+                "Término en español": "Depósito reembolsable (por envases) / Guardaequipaje",
+                "Ejemplo en francés": "En achetant cette bouteille en verre, vous payez une petite consigne qui vous est remboursée au retour.",
+                "Ejemplo en español": "Al comprar esta botella de vidrio, paga un pequeño depósito que se le reembolsa al devolverla."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Réservation",
+        "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Reserva / Reservación",
+                "Ejemplo en francés": "J'ai confirmé ma réservation pour deux personnes dans ce restaurant italien pour vendredi soir.",
+                "Ejemplo en español": "Confirmé mi reserva para dos personas en este restaurante italiano para el viernes por la noche."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Place",
+        "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Plaza pública (espacio abierto urbano)",
+                "Ejemplo en francés": "Le marché de Noël s'est installé sur la place centrale de la ville cette semaine.",
+                "Ejemplo en español": "El mercado navideño se instaló en la plaza central de la ciudad esta semana."
+            },
+            {
+                "Término en español": "Asiento / Lugar disponible / Espacio (para sentarse o estacionar)",
+                "Ejemplo en francés": "Il ne reste plus aucune place libre dans le stationnement près de la gare.",
+                "Ejemplo en español": "Ya no queda ningún lugar libre en el estacionamiento cerca de la estación."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Robinet",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Grifo o llave de agua",
+                "Ejemplo en francés": "Le robinet de la cuisine fuit depuis ce matin, il faut appeler le plombier.",
+                "Ejemplo en español": "El grifo de la cocina gotea desde esta mañana, hay que llamar al plomero."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Plafond",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Techo (superficie interior superior de una habitación)",
+                "Ejemplo en francés": "Nous devons repeindre le plafond du salon avant l'arrivée des invités.",
+                "Ejemplo en español": "Tenemos que volver a pintar el techo de la sala antes de que lleguen los invitados."
+            },
+            {
+                "Término en español": "Límite máximo o tope (de gastos, ingresos o crédito)",
+                "Ejemplo en francés": "J'ai atteint le plafond de ma carte de crédit pendant les achats des fêtes.",
+                "Ejemplo en español": "Alcancé el límite máximo de mi tarjeta de crédito durante las compras navideñas."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Balai",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Escoba",
+                "Ejemplo en francés": "J'ai passé le balai dans l'entrée pour enlever le sel et le sable ramenés de la rue.",
+                "Ejemplo en español": "Pasé la escoba en la entrada para quitar la sal y la arena traídas de la calle."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Remise",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Descuento o rebaja (en el precio de un artículo o servicio)",
+                "Ejemplo en francés": "Le magasin offre une remise de vingt pour cent sur les bottes d'hiver cette semaine.",
+                "Ejemplo en español": "La tienda ofrece un descuento del veinte por ciento en las botas de invierno esta semana."
+            },
+            {
+                "Término en español": "Entrega formal (de llaves, un documento o un premio)",
+                "Ejemplo en francés": "La remise des clés de notre nouvel appartement aura lieu vendredi matin.",
+                "Ejemplo en español": "La entrega de las llaves de nuestro nuevo apartamento tendrá lugar el viernes por la mañana."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Pelle",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Pala",
+                "Ejemplo en francés": "J'ai acheté une pelle à neige légère pour dégager l'entrée de la maison.",
+                "Ejemplo en español": "Compré una pala para nieve ligera para despejar la entrada de la casa."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Commande",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Pedido o encargo (compra de productos o comida)",
+                "Ejemplo en francés": "Ma commande de livres a été expédiée ce matin et arrivera demain.",
+                "Ejemplo en español": "Mi pedido de libros fue enviado esta mañana y llegará mañana."
+            },
+            {
+                "Término en español": "Control o mando (botón o mecanismo para accionar un aparato)",
+                "Ejemplo en francés": "Les commandes du chauffage se trouvent sur le panneau de droite.",
+                "Ejemplo en español": "Los controles de la calefacción se encuentran en el panel de la derecha."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Escalier",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Escalera (fija de un edificio o vivienda)",
+                "Ejemplo en francés": "L'ascenseur est en entretien aujourd'hui, nous devons donc prendre l'escalier jusqu'au troisième étage.",
+                "Ejemplo en español": "El ascensor está en mantenimiento hoy, así que debemos tomar la escalera hasta el tercer piso."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Étiquette",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Etiqueta (tarjeta o adhesivo con información o precio de un producto)",
+                "Ejemplo en francés": "L'étiquette indique que ce pull est fabriqué en laine mérinos et qu'il doit être lavé à l'eau froide.",
+                "Ejemplo en español": "La etiqueta indica que este suéter está hecho de lana merino y que debe lavarse con agua fría."
+            },
+            {
+                "Término en español": "Etiqueta o protocolo (normas de cortesía y comportamiento formal)",
+                "Ejemplo en francés": "Il connaît bien les règles d'étiquette à respecter lors d'un dîner officiel.",
+                "Ejemplo en español": "Conoce bien las reglas de etiqueta que se deben respetar durante una cena oficial."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Tapis",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Alfombra o tapete",
+                "Ejemplo en francés": "J'ai posé un tapis antidérapant devant la porte d'entrée pour essuyer nos bottes.",
+                "Ejemplo en español": "Puse un tapete antideslizante frente a la puerta de entrada para limpiarnos las botas."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Panier",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "definiciones": [
+            {
+                "Término en español": "Cesta o canasta (recipiente para llevar compras u objetos)",
+                "Ejemplo en francés": "J'ai pris un panier à l'épicerie parce que je n'avais que quelques articles à acheter.",
+                "Ejemplo en español": "Tomé una cesta en la tienda de abarrotes porque solo tenía unos pocos artículos por comprar."
+            },
+            {
+                "Término en español": "Carrito de compras en línea (sección de compra en un sitio web)",
+                "Ejemplo en francés": "J'ai ajouté un nouveau manteau à mon panier avant de passer à la caisse en ligne.",
+                "Ejemplo en español": "Agregué un abrigo nuevo a mi carrito de compras antes de pasar a pagar en línea."
             }
         ]
     }

@@ -1185,3 +1185,24 @@ input:focus-visible,
 .flashcard-wrapper {
   touch-action: pan-y;
 }
+
+/* ===== Modo inverso (español → francés) ===== */
+.reverse-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--md-sys-color-on-surface-variant);
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.word-es-front {
+  font-size: clamp(1.4rem, 5.5vw, 2.2rem);
+  line-height: 1.3;
+  text-align: center;
+}
+
+#reverseToggle.active {
+  background-color: var(--md-sys-color-secondary-container);
+  color: var(--md-sys-color-on-secondary-container);
+}

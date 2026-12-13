@@ -11,6 +11,22 @@ let currentFilter = 'all';
 let currentCategory = 'all';
 let learnedTerms = JSON.parse(localStorage.getItem('learnedTerms')) || [];
 const RECIENTES = '__recientes';
+let reverseMode = localStorage.getItem('modoInverso') === '1';
+
+function updateReverseButton() {
+    const btn = document.getElementById('reverseToggle');
+    if (!btn) return;
+    btn.classList.toggle('active', reverseMode);
+    btn.setAttribute('aria-pressed', reverseMode ? 'true' : 'false');
+    btn.title = reverseMode ? 'Volver a francés → español' : 'Cambiar a español → francés';
+}
+
+function toggleReverse() {
+    reverseMode = !reverseMode;
+    localStorage.setItem('modoInverso', reverseMode ? '1' : '0');
+    updateReverseButton();
+    showCard();
+}
 
 // Recordar dónde quedó (tarjeta, tema y filtro) entre visitas
 let estadoGuardado = null;
@@ -44,15 +60,25 @@ document.addEventListener('DOMContentLoaded', () => {
     const clearSearchBtn = document.getElementById('clearSearchBtn');
     const themeToggle = document.getElementById('themeToggle');
 
-    // Inicializar Tema
-    if (localStorage.getItem('theme') === 'light') {
-        document.documentElement.setAttribute('data-theme', 'light');
+    // Inicializar Tema: lo que eligió la persona; si no eligió, el del celular o computador
+    const systemLight = window.matchMedia ? window.matchMedia('(prefers-color-scheme: light)') : null;
+    const applyTheme = (theme) => {
+        document.documentElement.setAttribute('data-theme', theme);
+        const meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute('content', theme === 'light' ? '#fdf8fd' : '#121318');
+    };
+    const savedTheme = localStorage.getItem('theme');
+    applyTheme(savedTheme || (systemLight && systemLight.matches ? 'light' : 'dark'));
+    if (systemLight && systemLight.addEventListener) {
+        systemLight.addEventListener('change', (e) => {
+            if (!localStorage.getItem('theme')) applyTheme(e.matches ? 'light' : 'dark');
+        });
     }
 
     themeToggle.addEventListener('click', () => {
         const isLight = document.documentElement.getAttribute('data-theme') === 'light';
         const newTheme = isLight ? 'dark' : 'light';
-        document.documentElement.setAttribute('data-theme', newTheme);
+        applyTheme(newTheme);
         localStorage.setItem('theme', newTheme);
     });
 
@@ -88,6 +114,7 @@ document.addEventListener('DOMContentLoaded', () => {
             setFilter(currentFilter, false);
             applyFilter(estadoGuardado && estadoGuardado.term);
             initSwipe();
+            updateReverseButton();
             lucide.createIcons(); // Inicializar iconos Lucide
         } catch (error) {
             console.error('Error cargando vocabulario:', error);
@@ -163,7 +190,21 @@ function applyFilter(termToKeep = null) {
         return matchesSearch && matchesCategory && matchesStatus;
     });
 
-    if (currentCategory === RECIENTES) {
+    if (query) {
+        // Primero las que coinciden por la palabra en francés, luego por el significado, luego por los ejemplos
+        const rank = (card) => {
+            const fr = (card["Término en francés"] || '').toLowerCase();
+            if (fr === query) return 0;
+            if (fr.startsWith(query)) return 1;
+            if (fr.includes(query)) return 2;
+            const es = (card.definiciones || []).some(d => (d["Término en español"] || '').toLowerCase().includes(query));
+            return es ? 3 : 4;
+        };
+        filteredFlashcards = filteredFlashcards
+            .map((card, i) => ({ card, i, r: rank(card) }))
+            .sort((a, b) => a.r - b.r || a.i - b.i)
+            .map(x => x.card);
+    } else if (currentCategory === RECIENTES) {
         // La más nueva primero; mismo día en orden alfabético
         filteredFlashcards.sort((a, b) => (b.fecha || '').localeCompare(a.fecha || '') ||
             a["Término en francés"].localeCompare(b["Término en francés"]));
@@ -261,8 +302,31 @@ function showCard() {
         </span>
     `;
 
+    // Significados en español (sin la aclaración entre paréntesis) para el modo inverso
+    const spanishMeanings = (card.definiciones || []).map(d => (d["Término en español"] || '').replace(/\s*\(.*?\)\s*$/, '').trim()).filter(Boolean);
+
     // CARA FRONTAL
-    front.innerHTML = `
+    if (reverseMode) {
+        front.innerHTML = `
+        <div class="flashcard-header">
+            <div class="flashcard-badges">
+                <span class="card-category-badge">
+                    <i data-lucide="bookmark" style="width:13px;height:13px;"></i>
+                    <span>${esc(cardCat)}</span>
+                </span>
+                ${cardReg ? `<span class="card-register-badge ${regClass}">${esc(cardReg)}</span>` : ''}
+            </div>
+        </div>
+        <div class="word-fr-container">
+            <div class="reverse-label">¿Cómo se dice en francés?</div>
+            <h1 class="word-fr word-es-front">${spanishMeanings.map(esc).join('<br>')}</h1>
+            <div class="card-hint-flip">
+                <i data-lucide="rotate-cw" style="width:13px;height:13px;"></i>
+                <span>Toca la tarjeta para ver la respuesta</span>
+            </div>
+        </div>
+    `;
+    } else front.innerHTML = `
         <div class="flashcard-header">
             <div class="flashcard-badges">
                 <span class="card-category-badge">
@@ -565,4 +629,11 @@ function renderStats() {
         </div>
         ${recentTerms.length > 0 ? `<div class="recent-mastery"><div class="recent-list">${recentHtml}</div></div>` : ''}
     `;
+}
+
+// Permite instalar la app y usarla sin internet
+if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+    window.addEventListener('load', () => {
+        navigator.serviceWorker.register('sw.js').catch(err => console.warn('Sin modo sin internet:', err));
+    });
 }

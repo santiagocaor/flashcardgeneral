@@ -57,7 +57,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     async function init() {
         try {
-            const response = await fetch('vocabulario.json');
+            const response = await fetch('vocabulario.json', { cache: 'no-cache' });
             if (!response.ok) throw new Error('Network response was not ok');
             const data = await response.json();
             

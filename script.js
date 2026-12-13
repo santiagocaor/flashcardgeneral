@@ -45,13 +45,13 @@ document.addEventListener('DOMContentLoaded', () => {
         
         // Salir de modo foco al buscar
         document.querySelector('.header').classList.remove('focus-mode');
-        document.querySelector('.search-container').classList.remove('focus-mode');
     });
 
     clearSearchBtn.addEventListener('click', () => {
         searchInput.value = '';
         clearSearchBtn.style.display = 'none';
         applyFilter();
+        document.querySelector('.header').classList.remove('focus-mode');
         searchInput.focus();
     });
 
@@ -401,8 +401,6 @@ document.addEventListener('keydown', (e) => {
             break;
         case 's':
         case 'S':
-        case 'a':
-        case 'A':
             if (filteredFlashcards.length > 0) {
                 const card = filteredFlashcards[currentFlashcardIndex];
                 speak(card["Término en francés"]);

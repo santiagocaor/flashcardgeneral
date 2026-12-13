@@ -1,0 +1,33 @@
+name: Actualizar vocabulario desde el documento diario
+
+on:
+  schedule:
+    # Todos los días a las 13:00 UTC; se puede cambiar la hora
+    - cron: "0 13 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Agregar palabras nuevas
+        env:
+          DOC_ID: ${{ secrets.VOCAB_DOC_ID }}
+        run: |
+          if [ -z "$DOC_ID" ]; then echo "Falta el secreto VOCAB_DOC_ID"; exit 1; fi
+          python tools/actualizar_vocabulario.py "$DOC_ID"
+      - name: Guardar cambios
+        run: |
+          if git diff --quiet vocabulario.json; then echo "Sin cambios"; exit 0; fi
+          git config user.name "actualizador-vocabulario"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add vocabulario.json
+          git commit -m "chore: palabras nuevas del documento diario"
+          git push

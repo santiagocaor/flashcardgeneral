@@ -2,8 +2,11 @@ name: Actualizar vocabulario desde el documento diario
 
 on:
   schedule:
-    # Todos los días a las 13:00 UTC; se puede cambiar la hora
-    - cron: "0 13 * * *"
+    # Dos veces al día por si GitHub se salta una (a veces lo hace).
+    # Si la primera ya agregó las palabras, la segunda no hace nada.
+    # Minutos distintos de :00 porque a esa hora GitHub está más ocupado y se salta más tareas.
+    - cron: "17 13 * * *"   # 13:17 UTC
+    - cron: "47 19 * * *"   # 19:47 UTC
   workflow_dispatch: {}
 
 permissions:

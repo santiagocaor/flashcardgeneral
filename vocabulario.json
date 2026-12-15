@@ -5740,5 +5740,36 @@
                 "Ejemplo en español": "Agregué un abrigo nuevo a mi carrito de compras antes de pasar a pagar en línea."
             }
         ]
+    },
+    {
+        "Término en francés": "Épice",
+        "categoría": "Alimentación y Gastronomía",
+        "Registro": "Estándar",
+        "fecha": "2026-12-14",
+        "definiciones": [
+            {
+                "Término en español": "Especia (condimento aromático para cocinar)",
+                "Ejemplo en francés": "J'ajoute toujours un peu de cannelle et d'autres épices dans la soupe d'hiver.",
+                "Ejemplo en español": "Siempre añado un poco de canela y otras especias en la sopa de invierno."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Emprunter",
+        "categoría": "Acciones y Movimiento",
+        "Registro": "Estándar",
+        "fecha": "2026-12-14",
+        "definiciones": [
+            {
+                "Término en español": "Pedir prestado (un objeto o dinero de forma temporal)",
+                "Ejemplo en francés": "J'ai emprunté deux romans à la bibliothèque municipale pour les lire pendant les vacances.",
+                "Ejemplo en español": "Pedí prestadas dos novelas en la biblioteca municipal para leerlas durante las vacaciones."
+            },
+            {
+                "Término en español": "Tomar o seguir (un camino, calle o ruta)",
+                "Ejemplo en francés": "Nous devons emprunter le pont Champlain pour rejoindre le centre-ville ce matin.",
+                "Ejemplo en español": "Debemos tomar el puente Champlain para llegar al centro de la ciudad esta mañana."
+            }
+        ]
     }
 ]

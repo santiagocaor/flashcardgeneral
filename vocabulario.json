@@ -5802,5 +5802,36 @@
                 "Ejemplo en español": "Ella me dio la noticia sin rodeos desde el comienzo de nuestra conversación."
             }
         ]
+    },
+    {
+        "Término en francés": "Hebdomadaire",
+        "categoría": "Tiempo y Frecuencia",
+        "Registro": "Formal",
+        "fecha": "2026-12-16",
+        "definiciones": [
+            {
+                "Término en español": "Semanal (que ocurre o se realiza cada semana)",
+                "Ejemplo en francés": "Nous avons une réunion hebdomadaire chaque lundi matin pour planifier les tâches de l'équipe.",
+                "Ejemplo en español": "Tenemos una reunión semanal cada lunes por la mañana para planificar las tareas del equipo."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Propre",
+        "categoría": "Descripciones y Cualidades",
+        "Registro": "Estándar",
+        "fecha": "2026-12-16",
+        "definiciones": [
+            {
+                "Término en español": "Limpio o aseado (libre de suciedad)",
+                "Ejemplo en francés": "La cuisine est toujours propre et bien rangée après le repas du soir.",
+                "Ejemplo en español": "La cocina siempre está limpia y bien ordenada después de la cena."
+            },
+            {
+                "Término en español": "Propio o particular (que pertenece a alguien o es característico)",
+                "Ejemplo en francés": "Chacun a sa propre méthode pour organiser ses notes de cours.",
+                "Ejemplo en español": "Cada uno tiene su propio método para organizar sus apuntes de clase."
+            }
+        ]
     }
 ]

@@ -5771,5 +5771,36 @@
                 "Ejemplo en español": "Debemos tomar el puente Champlain para llegar al centro de la ciudad esta mañana."
             }
         ]
+    },
+    {
+        "Término en francés": "Fatigué",
+        "categoría": "Salud, Bienestar y Emociones",
+        "Registro": "Estándar",
+        "fecha": "2026-12-15",
+        "definiciones": [
+            {
+                "Término en español": "Cansado o agotado",
+                "Ejemplo en francés": "Je suis un peu fatigué ce soir parce que j'ai travaillé toute la journée sans pause.",
+                "Ejemplo en español": "Estoy un poco cansado esta noche porque trabajé todo el día sin pausa."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Détour",
+        "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
+        "fecha": "2026-12-15",
+        "definiciones": [
+            {
+                "Término en español": "Desvío o rodeo (camino alternativo más largo)",
+                "Ejemplo en francés": "Les travaux routiers nous obligent à faire un détour de dix minutes pour rejoindre l'autoroute.",
+                "Ejemplo en español": "Las obras viales nos obligan a hacer un desvío de diez minutos para llegar a la autopista."
+            },
+            {
+                "Término en español": "Rodeo al hablar (forma indirecta de expresar algo)",
+                "Ejemplo en francés": "Elle m'a annoncé la nouvelle sans détour dès le début de notre conversation.",
+                "Ejemplo en español": "Ella me dio la noticia sin rodeos desde el comienzo de nuestra conversación."
+            }
+        ]
     }
 ]

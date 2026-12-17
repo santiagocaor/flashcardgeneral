@@ -5833,5 +5833,36 @@
                 "Ejemplo en español": "Cada uno tiene su propio método para organizar sus apuntes de clase."
             }
         ]
+    },
+    {
+        "Término en francés": "Cependant",
+        "categoría": "Conectores y Expresiones",
+        "Registro": "Formal",
+        "fecha": "2026-12-17",
+        "definiciones": [
+            {
+                "Término en español": "Sin embargo o no obstante",
+                "Ejemplo en francés": "Le temps est très froid aujourd'hui ; cependant, nous sommes sortis faire une promenade au parc.",
+                "Ejemplo en español": "El clima está muy frío hoy; sin embargo, salimos a dar un paseo por el parque."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Facteur",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Estándar",
+        "fecha": "2026-12-17",
+        "definiciones": [
+            {
+                "Término en español": "Cartero (persona que reparte el correo postal)",
+                "Ejemplo en francés": "Le facteur passe généralement vers midi pour distribuer le courrier dans notre rue.",
+                "Ejemplo en español": "El cartero pasa generalmente hacia el mediodía para repartir el correo en nuestra calle."
+            },
+            {
+                "Término en español": "Factor o elemento (causa que influye en un resultado)",
+                "Ejemplo en francés": "La météo est un facteur important à considérer avant de planifier un voyage en voiture.",
+                "Ejemplo en español": "El clima es un factor importante a considerar antes de planificar un viaje en automóvil."
+            }
+        ]
     }
 ]

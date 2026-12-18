@@ -5864,5 +5864,36 @@
                 "Ejemplo en español": "El clima es un factor importante a considerar antes de planificar un viaje en automóvil."
             }
         ]
+    },
+    {
+        "Término en francés": "Casserole",
+        "categoría": "Alimentación y Gastronomía",
+        "Registro": "Estándar",
+        "fecha": "2026-12-18",
+        "definiciones": [
+            {
+                "Término en español": "Olla o cacerola",
+                "Ejemplo en francés": "J'ai mis les légumes à cuire dans une grande casserole avec un peu d'eau salée.",
+                "Ejemplo en español": "Puse las verduras a cocer en una olla grande con un poco de agua con sal."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Soulever",
+        "categoría": "Acciones y Movimiento",
+        "Registro": "Estándar",
+        "fecha": "2026-12-18",
+        "definiciones": [
+            {
+                "Término en español": "Levantar o alzar (un objeto o peso)",
+                "Ejemplo en francés": "Peux-tu m'aider à soulever cette boîte lourde pour la poser sur la table ?",
+                "Ejemplo en español": "¿Puedes ayudarme a levantar esta caja pesada para ponerla sobre la mesa?"
+            },
+            {
+                "Término en español": "Plantear o sacar a relucir (una cuestión, duda o problema)",
+                "Ejemplo en francés": "Il a soulevé un point très intéressant pendant la réunion de ce matin.",
+                "Ejemplo en español": "Planteó un punto muy interesante durante la reunión de esta mañana."
+            }
+        ]
     }
 ]

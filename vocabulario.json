@@ -5895,5 +5895,36 @@
                 "Ejemplo en español": "Planteó un punto muy interesante durante la reunión de esta mañana."
             }
         ]
+    },
+    {
+        "Término en francés": "Sommeil",
+        "categoría": "Salud, Bienestar y Emociones",
+        "Registro": "Estándar",
+        "fecha": "2026-12-19",
+        "definiciones": [
+            {
+                "Término en español": "Sueño (acto o estado de dormir)",
+                "Ejemplo en francés": "Un sommeil régulier et profond est essentiel pour rester concentré toute la journée.",
+                "Ejemplo en español": "Un sueño regular y profundo es esencial para mantenerse concentrado todo el día."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Chemin",
+        "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
+        "fecha": "2026-12-19",
+        "definiciones": [
+            {
+                "Término en español": "Camino o sendero (vía para desplazarse)",
+                "Ejemplo en francés": "Nous avons suivi un petit chemin bordé d'arbres pour rejoindre la rivière.",
+                "Ejemplo en español": "Seguimos un pequeño camino bordeado de árboles para llegar al río."
+            },
+            {
+                "Término en español": "Camino o manera (forma de actuar para lograr un objetivo)",
+                "Ejemplo en francés": "La patience est souvent le meilleur chemin pour résoudre un différend.",
+                "Ejemplo en español": "La paciencia es a menudo el mejor camino para resolver un desacuerdo."
+            }
+        ]
     }
 ]

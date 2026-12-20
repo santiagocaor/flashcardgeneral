@@ -5926,5 +5926,36 @@
                 "Ejemplo en español": "La paciencia es a menudo el mejor camino para resolver un desacuerdo."
             }
         ]
+    },
+    {
+        "Término en francés": "Tôt",
+        "categoría": "Tiempo y Frecuencia",
+        "Registro": "Estándar",
+        "fecha": "2026-12-20",
+        "definiciones": [
+            {
+                "Término en español": "Temprano o pronto (al inicio de un período o antes de lo previsto)",
+                "Ejemplo en francés": "Je me suis levé très tôt ce matin pour profiter du calme avant le début de la journée.",
+                "Ejemplo en español": "Me levanté muy temprano esta mañana para aprovechar la calma antes del inicio del día."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Sérieux",
+        "categoría": "Descripciones y Cualidades",
+        "Registro": "Estándar",
+        "fecha": "2026-12-20",
+        "definiciones": [
+            {
+                "Término en español": "Serio o responsable (que actúa con rigor y formalidad)",
+                "Ejemplo en francés": "C'est un collègue sérieux sur lequel toute l'équipe peut compter.",
+                "Ejemplo en español": "Es un colega serio con el que todo el equipo puede contar."
+            },
+            {
+                "Término en español": "Grave o importante (que requiere atención)",
+                "Ejemplo en francés": "Il faut consulter un médecin si le problème de santé devient plus sérieux.",
+                "Ejemplo en español": "Hay que consultar a un médico si el problema de salud se vuelve más grave."
+            }
+        ]
     }
 ]

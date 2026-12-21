@@ -5957,5 +5957,36 @@
                 "Ejemplo en español": "Hay que consultar a un médico si el problema de salud se vuelve más grave."
             }
         ]
+    },
+    {
+        "Término en francés": "Pourtant",
+        "categoría": "Conectores y Expresiones",
+        "Registro": "Estándar",
+        "fecha": "2026-12-21",
+        "definiciones": [
+            {
+                "Término en español": "Sin embargo o a pesar de eso",
+                "Ejemplo en francés": "J'ai mis mon manteau le plus chaud ; pourtant, j'ai encore froid dehors.",
+                "Ejemplo en español": "Me puse mi abrigo más caliente; sin embargo, todavía tengo frío afuera."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Charge",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Estándar",
+        "fecha": "2026-12-21",
+        "definiciones": [
+            {
+                "Término en español": "Carga o gasto (obligación financiera o costo)",
+                "Ejemplo en francés": "Les charges mensuelles de l'entreprise incluent le loyer et l'électricité.",
+                "Ejemplo en español": "Los gastos mensuales de la empresa incluyen el alquiler y la electricidad."
+            },
+            {
+                "Término en español": "Cargo o responsabilidad (tarea o deber asignado)",
+                "Ejemplo en francés": "Elle est en charge de la coordination des nouveaux projets depuis le mois dernier.",
+                "Ejemplo en español": "Ella está a cargo de la coordinación de los nuevos proyectos desde el mes pasado."
+            }
+        ]
     }
 ]

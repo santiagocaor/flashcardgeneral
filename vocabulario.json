@@ -5988,5 +5988,36 @@
                 "Ejemplo en español": "Ella está a cargo de la coordinación de los nuevos proyectos desde el mes pasado."
             }
         ]
+    },
+    {
+        "Término en francés": "Cuillère",
+        "categoría": "Alimentación y Gastronomía",
+        "Registro": "Estándar",
+        "fecha": "2026-12-22",
+        "definiciones": [
+            {
+                "Término en español": "Cuchara (utensilio de mesa o cocina)",
+                "Ejemplo en francés": "J'utilise une grande cuillère en bois pour remuer la sauce sur le feu.",
+                "Ejemplo en español": "Utilizo una cuchara grande de madera para revolver la salsa sobre el fuego."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Serviette",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "fecha": "2026-12-22",
+        "definiciones": [
+            {
+                "Término en español": "Toalla (de baño o cocina)",
+                "Ejemplo en francés": "J'ai accroché une serviette propre près du lavabo de la salle de bain.",
+                "Ejemplo en español": "Colgué una toalla limpia cerca del lavabo del baño."
+            },
+            {
+                "Término en español": "Servilleta (de mesa)",
+                "Ejemplo en francés": "N'oublie pas de mettre des serviettes en tissu à côté des assiettes pour le souper.",
+                "Ejemplo en español": "No olvides poner servilletas de tela al lado de los platos para la cena."
+            }
+        ]
     }
 ]

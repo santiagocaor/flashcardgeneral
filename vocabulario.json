@@ -6019,5 +6019,36 @@
                 "Ejemplo en español": "No olvides poner servilletas de tela al lado de los platos para la cena."
             }
         ]
+    },
+    {
+        "Término en francés": "Ralentir",
+        "categoría": "Acciones y Movimiento",
+        "Registro": "Estándar",
+        "fecha": "2026-12-23",
+        "definiciones": [
+            {
+                "Término en español": "Reducir la velocidad o frenar poco a poco",
+                "Ejemplo en francés": "Le conducteur doit ralentir lorsqu'il neige abondamment sur l'autoroute.",
+                "Ejemplo en español": "El conductor debe reducir la velocidad cuando nieva abundantemente en la autopista."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Sourire",
+        "categoría": "Salud, Bienestar y Emociones",
+        "Registro": "Estándar",
+        "fecha": "2026-12-23",
+        "definiciones": [
+            {
+                "Término en español": "Sonrisa (expresión facial de alegría o amabilidad)",
+                "Ejemplo en francés": "Son sourire chaleureux met immédiatement tout le monde à l'aise.",
+                "Ejemplo en español": "Su sonrisa cálida hace que todos se sientan cómodos de inmediato."
+            },
+            {
+                "Término en español": "Sonreír (mostrar alegría o simpatía con el rostro)",
+                "Ejemplo en francés": "Elle a commencé à sourire en lisant la carte de vœux de ses amis.",
+                "Ejemplo en español": "Ella empezó a sonreír al leer la tarjeta de felicitación de sus amigos."
+            }
+        ]
     }
 ]

@@ -6050,5 +6050,36 @@
                 "Ejemplo en español": "Ella empezó a sonreír al leer la tarjeta de felicitación de sus amigos."
             }
         ]
+    },
+    {
+        "Término en francés": "Souvent",
+        "categoría": "Tiempo y Frecuencia",
+        "Registro": "Estándar",
+        "fecha": "2026-12-24",
+        "definiciones": [
+            {
+                "Término en español": "A menudo o con frecuencia",
+                "Ejemplo en francés": "Nous préparons souvent un chocolat chaud après une promenade dans la neige.",
+                "Ejemplo en español": "A menudo preparamos un chocolate caliente después de un paseo por la nieve."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Pont",
+        "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
+        "fecha": "2026-12-24",
+        "definiciones": [
+            {
+                "Término en español": "Puente (estructura para cruzar un río o vía)",
+                "Ejemplo en francés": "Nous traversons le pont tous les matins pour aller en ville.",
+                "Ejemplo en español": "Cruzamos el puente todas las mañanas para ir a la ciudad."
+            },
+            {
+                "Término en español": "Puente festivo (día libre entre un feriado y el fin de semana)",
+                "Ejemplo en francés": "Plusieurs collègues font le pont cette semaine pour profiter des fêtes en famille.",
+                "Ejemplo en español": "Varios colegas hacen puente esta semana para disfrutar de las fiestas en familia."
+            }
+        ]
     }
 ]

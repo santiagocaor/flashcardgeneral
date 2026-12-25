@@ -6081,5 +6081,36 @@
                 "Ejemplo en español": "Varios colegas hacen puente esta semana para disfrutar de las fiestas en familia."
             }
         ]
+    },
+    {
+        "Término en francés": "Chaleureux",
+        "categoría": "Descripciones y Cualidades",
+        "Registro": "Estándar",
+        "fecha": "2026-12-25",
+        "definiciones": [
+            {
+                "Término en español": "Cálido o acogedor (que transmite afecto y amabilidad)",
+                "Ejemplo en francés": "Nous avons passé un repas de Noël très chaleureux avec toute la famille.",
+                "Ejemplo en español": "Pasamos una comida de Navidad muy cálida con toda la familia."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Accueil",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Estándar",
+        "fecha": "2026-12-25",
+        "definiciones": [
+            {
+                "Término en español": "Recepción o bienvenida (acto de recibir a alguien)",
+                "Ejemplo en francés": "L'accueil à l'hôtel était vraiment attentif dès notre arrivée.",
+                "Ejemplo en español": "La recepción en el hotel fue realmente atenta desde nuestra llegada."
+            },
+            {
+                "Término en español": "Página de inicio (pantalla principal de un sitio web o aplicación)",
+                "Ejemplo en francés": "Cliquez sur le logo en haut à gauche pour revenir à la page d'accueil du site.",
+                "Ejemplo en español": "Haga clic en el logotipo de arriba a la izquierda para volver a la página de inicio del sitio."
+            }
+        ]
     }
 ]

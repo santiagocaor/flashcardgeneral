@@ -6112,5 +6112,36 @@
                 "Ejemplo en español": "Haga clic en el logotipo de arriba a la izquierda para volver a la página de inicio del sitio."
             }
         ]
+    },
+    {
+        "Término en francés": "Néanmoins",
+        "categoría": "Conectores y Expresiones",
+        "Registro": "Formal",
+        "fecha": "2026-12-26",
+        "definiciones": [
+            {
+                "Término en español": "No obstante o sin embargo",
+                "Ejemplo en francés": "La route était glissante ce matin ; néanmoins, nous sommes arrivés à l'heure à notre rendez-vous.",
+                "Ejemplo en español": "La carretera estaba resbaladiza esta mañana; no obstante, llegamos a tiempo a nuestra cita."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Recette",
+        "categoría": "Alimentación y Gastronomía",
+        "Registro": "Estándar",
+        "fecha": "2026-12-26",
+        "definiciones": [
+            {
+                "Término en español": "Receta de cocina (instrucciones para preparar un plato)",
+                "Ejemplo en francés": "J'ai suivi la recette de ma grand-mère pour préparer ce gâteau aux pommes.",
+                "Ejemplo en español": "Seguí la receta de mi abuela para preparar este pastel de manzana."
+            },
+            {
+                "Término en español": "Ingresos o recaudación (dinero obtenido por una venta o actividad)",
+                "Ejemplo en francés": "La recette de la vente de biscuits a été versée à l'école du quartier.",
+                "Ejemplo en español": "La recaudación de la venta de galletas fue donada a la escuela del barrio."
+            }
+        ]
     }
 ]

@@ -6143,5 +6143,18 @@
                 "Ejemplo en español": "La recaudación de la venta de galletas fue donada a la escuela del barrio."
             }
         ]
+    },
+    {
+        "Término en francés": "Couloir",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "fecha": "2026-12-27",
+        "definiciones": [
+            {
+                "Término en español": "Pasillo o corredor (espacio alargado que conecta habitaciones)",
+                "Ejemplo en francés": "Nous avons accroché des photos de famille tout le long du couloir principal.",
+                "Ejemplo en español": "Colgamos fotos familiares a lo largo del pasillo principal."
+            }
+        ]
     }
 ]

@@ -6156,5 +6156,36 @@
                 "Ejemplo en español": "Colgamos fotos familiares a lo largo del pasillo principal."
             }
         ]
+    },
+    {
+        "Término en francés": "Rond-point",
+        "categoría": "Ciudad, Transporte y Viajes",
+        "Registro": "Estándar",
+        "fecha": "2026-12-28",
+        "definiciones": [
+            {
+                "Término en español": "Rotonda o glorieta (intersección circular de tránsito)",
+                "Ejemplo en francés": "Au prochain rond-point, prenez la deuxième sortie pour rejoindre le centre commercial.",
+                "Ejemplo en español": "En la próxima rotonda, tome la segunda salida para llegar al centro comercial."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Calme",
+        "categoría": "Salud, Bienestar y Emociones",
+        "Registro": "Estándar",
+        "fecha": "2026-12-28",
+        "definiciones": [
+            {
+                "Término en español": "Calma o tranquilidad (ausencia de ruido, agitación o estrés)",
+                "Ejemplo en francés": "J'apprécie le calme de la maison tôt le matin avant que tout le monde se réveille.",
+                "Ejemplo en español": "Aprecio la calma de la casa temprano por la mañana antes de que todos se despierten."
+            },
+            {
+                "Término en español": "Tranquilo o sereno (que mantiene la compostura)",
+                "Ejemplo en francés": "Il est resté très calme malgré le retard important de son vol.",
+                "Ejemplo en español": "Él se mantuvo muy tranquilo a pesar del gran retraso de su vuelo."
+            }
+        ]
     }
 ]

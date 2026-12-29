@@ -6187,5 +6187,36 @@
                 "Ejemplo en español": "Él se mantuvo muy tranquilo a pesar del gran retraso de su vuelo."
             }
         ]
+    },
+    {
+        "Término en francés": "Bientôt",
+        "categoría": "Tiempo y Frecuencia",
+        "Registro": "Estándar",
+        "fecha": "2026-12-29",
+        "definiciones": [
+            {
+                "Término en español": "Pronto o dentro de poco tiempo",
+                "Ejemplo en francés": "Nous allons bientôt commencer les préparatifs pour le réveillon du Nouvel An.",
+                "Ejemplo en español": "Pronto vamos a comenzar los preparativos para la víspera de Año Nuevo."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Pratique",
+        "categoría": "Descripciones y Cualidades",
+        "Registro": "Estándar",
+        "fecha": "2026-12-29",
+        "definiciones": [
+            {
+                "Término en español": "Práctico o útil (fácil de usar o conveniente)",
+                "Ejemplo en francés": "Cette application est très pratique pour suivre mes dépenses quotidiennes.",
+                "Ejemplo en español": "Esta aplicación es muy práctica para seguir mis gastos diarios."
+            },
+            {
+                "Término en español": "Práctica o costumbre (actividad habitual o ejercicio repetido)",
+                "Ejemplo en francés": "La pratique régulière de la lecture améliore rapidement le vocabulaire.",
+                "Ejemplo en español": "La práctica regular de la lectura mejora rápidamente el vocabulario."
+            }
+        ]
     }
 ]

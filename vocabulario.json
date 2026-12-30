@@ -6218,5 +6218,36 @@
                 "Ejemplo en español": "La práctica regular de la lectura mejora rápidamente el vocabulario."
             }
         ]
+    },
+    {
+        "Término en francés": "Surtout",
+        "categoría": "Conectores y Expresiones",
+        "Registro": "Estándar",
+        "fecha": "2026-12-30",
+        "definiciones": [
+            {
+                "Término en español": "Sobre todo o especialmente",
+                "Ejemplo en francés": "Habille-toi chaudement ce soir, surtout si tu prévois de rentrer à pied.",
+                "Ejemplo en español": "Abrígate bien esta noche, sobre todo si planeas volver a pie."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Bilan",
+        "categoría": "Trabajo, Negocios y Legal",
+        "Registro": "Formal",
+        "fecha": "2026-12-30",
+        "definiciones": [
+            {
+                "Término en español": "Balance o informe general (resumen de resultados o situación)",
+                "Ejemplo en francés": "L'équipe présentera le bilan annuel des activités lors de la réunion de janvier.",
+                "Ejemplo en español": "El equipo presentará el balance anual de las actividades durante la reunión de enero."
+            },
+            {
+                "Término en español": "Balance contable (estado financiero de activos y pasivos)",
+                "Ejemplo en francés": "Le comptable a vérifié le bilan de l'entreprise avant la clôture de l'exercice.",
+                "Ejemplo en español": "El contador verificó el balance contable de la empresa antes del cierre del ejercicio."
+            }
+        ]
     }
 ]

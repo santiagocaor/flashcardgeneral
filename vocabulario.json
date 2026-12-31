@@ -6249,5 +6249,36 @@
                 "Ejemplo en español": "El contador verificó el balance contable de la empresa antes del cierre del ejercicio."
             }
         ]
+    },
+    {
+        "Término en francés": "Rideau",
+        "categoría": "Vida Cotidiana y Hogar",
+        "Registro": "Estándar",
+        "fecha": "2026-12-31",
+        "definiciones": [
+            {
+                "Término en español": "Cortina (tela que cubre una ventana)",
+                "Ejemplo en francés": "J'ouvre toujours les rideaux dès le matin pour laisser entrer la lumière naturelle.",
+                "Ejemplo en español": "Siempre abro las cortinas desde la mañana para dejar entrar la luz natural."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Fourchette",
+        "categoría": "Alimentación y Gastronomía",
+        "Registro": "Estándar",
+        "fecha": "2026-12-31",
+        "definiciones": [
+            {
+                "Término en español": "Tenedor (utensilio de mesa)",
+                "Ejemplo en francés": "J'ai posé une fourchette et un couteau à côté de chaque assiette avant le repas.",
+                "Ejemplo en español": "Puse un tenedor y un cuchillo al lado de cada plato antes de la comida."
+            },
+            {
+                "Término en español": "Rango o margen (intervalo estimado, por ejemplo de precios o edades)",
+                "Ejemplo en francés": "Le magasin propose des manteaux dans une fourchette de prix très raisonnable.",
+                "Ejemplo en español": "La tienda ofrece abrigos en un rango de precios muy razonable."
+            }
+        ]
     }
 ]

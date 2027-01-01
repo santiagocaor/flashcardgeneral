@@ -6280,5 +6280,36 @@
                 "Ejemplo en español": "La tienda ofrece abrigos en un rango de precios muy razonable."
             }
         ]
+    },
+    {
+        "Término en francés": "Vœu",
+        "categoría": "Salud, Bienestar y Emociones",
+        "Registro": "Estándar",
+        "fecha": "2027-01-01",
+        "definiciones": [
+            {
+                "Término en español": "Deseo o buen augurio (expresión de buenos deseos o propósito personal)",
+                "Ejemplo en francés": "Je vous adresse mes meilleurs vœux de santé et de réussite pour cette nouvelle année.",
+                "Ejemplo en español": "Le envío mis mejores deseos de salud y éxito para este nuevo año."
+            }
+        ]
+    },
+    {
+        "Término en francés": "Déplacer",
+        "categoría": "Acciones y Movimiento",
+        "Registro": "Estándar",
+        "fecha": "2027-01-01",
+        "definiciones": [
+            {
+                "Término en español": "Mover o cambiar de lugar (un objeto o mueble)",
+                "Ejemplo en francés": "Nous devons déplacer le canapé pour installer la nouvelle étagère contre le mur.",
+                "Ejemplo en español": "Debemos mover el sofá para instalar la nueva repisa contra la pared."
+            },
+            {
+                "Término en español": "Reprogramar o posponer (una reunión o cita)",
+                "Ejemplo en francés": "Le médecin m'a appelé pour déplacer mon rendez-vous de vendredi à lundi matin.",
+                "Ejemplo en español": "El médico me llamó para posponer mi cita del viernes al lunes por la mañana."
+            }
+        ]
     }
 ]
